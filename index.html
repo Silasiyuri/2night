@@ -1114,7 +1114,7 @@
     });
 </script>
 
-<!-- BLOQUE_17_DE_20 | INCISO_1_DE_3: SUPABASE Y BASE DE PIZZAS -->
+<!-- BLOQUE_17_DE_20 | INCISO_1_DE_4: SUPABASE Y PIZZAS 1 A 16 CON CAMPO IMG -->
 <script>
     const SUPABASE_URL = "https://supabase.co";
     const SUPABASE_KEY = "sb_publishable_XMm1hlrSBzm8iyLWM1iqCA__qBE79B3";
@@ -1130,47 +1130,43 @@
     let tipoDeEnvioSeleccionadoCart = '';
     let OBJETO_PRODUCTO_ACTIVO = { nombre: "", precioBase: 0, precioAcumulado: 0, extras: {}, es5Kivansag: false };
 
-    const IMG_P1 = "https://unsplash.com";
-    const IMG_P2 = "https://unsplash.com";
-    const IMG_P3 = "https://unsplash.com";
-    const IMG_P4 = "https://unsplash.com";
-    const IMG_P5 = "https://unsplash.com";
-
+    // AQUÍ PONES EL NOMBRE DE TU FOTO EN CADA PIZZA (Ejemplo: img: "imagen/tu_foto.jpg")
     const CATALOGO_PIZZAS_BASE = [
-        { id: "5kivansag", nombre: "5 kívánság Pizza", alergenos: "", desc: "Rakd össze a saját pizzád! Válassz méretet és 5 feltétet!", p30: 3499, p32: 3999, p36: 6099, p46: 11099, img: IMG_P3, es5Kivansag: true },
-        { id: "amerikai", nombre: "Amerikai pizza", alergenos: "Allergének: 1, 7", desc: "BBQ alap, tejföl, mozzarella, lilahagyma, pritamin paprika, szalámi, pirított csirke csíkok", p30: 3799, p32: 3999, p36: 5799, p46: 10799, img: IMG_P4 },
-        { id: "arizona", nombre: "Arizona Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, gomba, kukorica, sonka", p30: 3699, p32: 3899, p36: 5799, p46: 10799, img: IMG_P1 },
-        { id: "bolognai", nombre: "Bolognai Pizza", alergenos: "Allergének: 1, 7", desc: "bolognai ragu, mozzarella, pepperoni paprika", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: IMG_P2 },
-        { id: "california", nombre: "California City pizza", alergenos: "Allergének: 1, 7", desc: "tejfölös-juhtúrós alap, mozzarella, gomba, pirított csirke csíkok, sonka, bacon", p30: 3799, p32: 3999, p36: 5799, p46: 10799, img: IMG_P5 },
-        { id: "colombiana", nombre: "Colombiana pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, bacon szalonna, gomba, kukorica, pikáns olasz szalámi, gorgonzola sajt", p30: 3799, p32: 3999, p36: 6099, p46: 11099, img: IMG_P3 },
-        { id: "colorado", nombre: "Colorado Pizza", alergenos: "Allergének: 1, 3, 7", desc: "paradicsomos alap, mozzarella, hegyes erős paprika, pikáns olasz szalámi, tükörtojás, lilahagyma", p30: 3599, p32: 3899, p36: 5899, p46: 10899, img: IMG_P4 },
-        { id: "csirkes", nombre: "Csirkés Pizza", alergenos: "Allergének: 1, 7", desc: "sajtkrémes alap, mozzarella, kukorica, pirított csirke csíkok, póréhagyma, sonka", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: IMG_P5 },
-        { id: "fegyver", nombre: "Fegyver pizza", alergenos: "Allergének: 1, 7", desc: "fokhagymás-tejfölös alap, mozzarella, sonka, bacon szalonna, kolbász, füstölt sajt, lilahagyma, pepperoni paprika", p30: 3799, p32: 3999, p36: 6099, p46: 11099, img: IMG_P2 },
-        { id: "florida", nombre: "Florida pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, tejfölös húsos ragu, pikáns olasz szalámi, pepperoni paprika, bacon", p30: 3699, p32: 3899, p36: 5799, p46: 10799, img: IMG_P3 },
-        { id: "hawaii", nombre: "Hawai Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, ananász, kukorica, sonka", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: IMG_P4 },
-        { id: "las_vegas", nombre: "Las Vegas Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, kukorica, pirított csirke csíkok, pepperoni paprika, gomba", p30: 3699, p32: 3899, p36: 5799, p46: 10799, img: IMG_P5 },
-        { id: "madona", nombre: "Madona pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, padlizsán, fekete oliva, gomba, paradicsom, cukkini", p30: 3599, p32: 3799, p36: 6299, p46: 10799, img: IMG_P1 },
-        { id: "magyaros", nombre: "Magyaros Pizza", alergenos: "Allergének: 1, 2, 4, 7", desc: "paradicsomos alap, mozzarella, szalámi, kolbász, hegyes erős paprika, bacon, lilahagyma, füstölt sajt", p30: 3799, p32: 3999, p36: 6099, p46: 11099, img: IMG_P2 },
-        { id: "margherita", nombre: "Margherita Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, paradicsomkarika", p30: 3499, p32: 3699, p36: 5499, p46: 10499, img: IMG_P1 },
-        { id: "mexikoi", nombre: "Mexikói Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, jalapeno paprika, lilahagyma, pikáns olasz szalámi, kukorica, vörösbab", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: IMG_P3 },
-        { id: "miami", nombre: "Miami City Pizza", alergenos: "Allergének: 1, 3, 7, 10", desc: "mustáros-tejfölös alap, mozzarella, szalámi, csemege uborka, főtt tojás, lila hagyma, bacon", p30: 3699, p32: 3999, p36: 5799, p46: 10799, img: IMG_P4 },
-        { id: "new_york", nombre: "New York special Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, sonka, zöld olajbogyó, csemege uborka, tejföl, camembert sajt", p30: 3499, p32: 3799, p36: 5799, p46: 10799, img: IMG_P5 },
-        { id: "onion", nombre: "Onion pizza", alergenos: "Allergének: 1, 7", desc: "fokhagymás-tejfölös alap, mozzarella, pirított csirke csíkok, csemege uborka, lilahagyma, fetasajt", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: IMG_P3 },
-        { id: "pepperoni", nombre: "Pepperoni Pizza", alergenos: "Allergének: 1, 7", desc: "csípős paradicsomos alap, mozzarella, pirított csirke csíkok, pepperoni paprika, pikáns olasz szalámi", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: IMG_P2 },
-        { id: "quattro", nombre: "Quattro stagioni pizza (négy sajtos)", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, trappista sajt, gorgonzola sajt, füstölt sajt", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: IMG_P1 },
-        { id: "sonkas_gombas", nombre: "Sonkás gombás Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, gomba, sonka", p30: 3599, p32: 3899, p36: 5699, p46: 10699, img: IMG_P4 },
-        { id: "sonkas", nombre: "Sonkás Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, sonka", p30: 3499, p32: 3699, p36: 5599, p46: 10599, img: IMG_P5 },
-        { id: "szalamis", nombre: "Szalámis Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, paprikás szalámi", p30: 3499, p32: 3799, p36: 5599, p46: 10599, img: IMG_P2 },
-        { id: "toscana", nombre: "Toscana pizza", alergenos: "Allergének: 1, 7", desc: "tejfölös alap, mozzarella, sonka, csemege uborka, zöld olivaboggyó, feta sajt", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: IMG_P3 },
-        { id: "tunight", nombre: "Tú Night special Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, pikáns olasz szalámi, pirított csirke csíkok, sonka, bacon", p30: 3699, p32: 3999, p36: 5799, p46: 10799, img: IMG_P4 },
-        { id: "tuna", nombre: "Tuna Pizza", alergenos: "Allergének: 1, 4, 7", desc: "paradicsomos alap, mozzarella, lilahagyma, fekete oliva, tonhal", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: IMG_P1 },
-        { id: "valentini", nombre: "Valentini Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, sonka, kukorica, bacon, rukkola, paradicsom", p30: 3799, p32: 3999, p36: 5799, p46: 10799, img: IMG_P5 },
-        { id: "vegetarian", nombre: "Vegetarian Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, paradicsom, gomba, brokkoli, articsóka, kukorica, pritamin paprika", p30: 3799, p32: 3999, p36: 5799, p46: 10799, img: IMG_P1 },
-        { id: "venisera", nombre: "Venisera Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, szalámi, bacon, lilahagyma, füstölt sajt", p30: 3699, p32: 3899, p36: 5799, p46: 10799, img: IMG_P2 },
-        { id: "virslis", nombre: "Virslis Pizza", alergenos: "Allergének: 1, 7", desc: "sajtkrémes alap, mozzarella, virsli, kukorica", p30: 3499, p32: 3699, p36: 5799, p46: 10799, img: IMG_P3 },
-        { id: "washington", nombre: "Washington City pizza", alergenos: "Allergének: 1, 7", desc: "fokhagymás-tejfölös alap, mozzarella póréhagyma, pirított csirke csíkok, juhtúró, bacon", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: IMG_P4 }
+        { id: "5kivansag", nombre: "5 kívánság Pizza", alergenos: "", desc: "Rakd össze a saját pizzád! Válassz méretet és 5 feltétet!", p30: 3499, p32: 3999, p36: 6099, p46: 11099, img: "imagen/5kivansag.jpg", es5Kivansag: true },
+        { id: "amerikai", nombre: "Amerikai pizza", alergenos: "Allergének: 1, 7", desc: "BBQ alap, tejföl, mozzarella, lilahagyma, pritamin paprika, szalámi, pirított csirke csíkok", p30: 3799, p32: 3999, p36: 5799, p46: 10799, img: "imagen/amerikai.jpg" },
+        { id: "arizona", nombre: "Arizona Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, gomba, kukorica, sonka", p30: 3699, p32: 3899, p36: 5799, p46: 10799, img: "imagen/arizona.jpg" },
+        { id: "bolognai", nombre: "Bolognai Pizza", alergenos: "Allergének: 1, 7", desc: "bolognai ragu, mozzarella, pepperoni paprika", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: "imagen/bolognai.jpg" },
+        { id: "california", nombre: "California City pizza", alergenos: "Allergének: 1, 7", desc: "tejfölös-juhtúrós alap, mozzarella, gomba, pirított csirke csíkok, sonka, bacon", p30: 3799, p32: 3999, p36: 5799, p46: 10799, img: "imagen/california.jpg" },
+        { id: "colombiana", nombre: "Colombiana pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, bacon szalonna, gomba, kukorica, pikáns olasz szalámi, gorgonzola sajt", p30: 3799, p32: 3999, p36: 6099, p46: 11099, img: "imagen/colombiana.jpg" },
+        { id: "colorado", nombre: "Colorado Pizza", alergenos: "Allergének: 1, 3, 7", desc: "paradicsomos alap, mozzarella, hegyes erős paprika, pikáns olasz szalámi, tükörtojás, lilahagyma", p30: 3599, p32: 3899, p36: 5899, p46: 10899, img: "imagen/colorado.jpg" },
+        { id: "csirkes", nombre: "Csirkés Pizza", alergenos: "Allergének: 1, 7", desc: "sajtkrémes alap, mozzarella, kukorica, pirított csirke csíkok, póréhagyma, sonka", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: "imagen/csirkes.jpg" },
+        { id: "fegyver", nombre: "Fegyver pizza", alergenos: "Allergének: 1, 7", desc: "fokhagymás-tejfölös alap, mozzarella, sonka, bacon szalonna, kolbász, füstölt sajt, lilahagyma, pepperoni paprika", p30: 3799, p32: 3999, p36: 6099, p46: 11099, img: "imagen/fegyver.jpg" },
+        { id: "florida", nombre: "Florida pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, tejfölös húsos ragu, pikáns olasz szalámi, pepperoni paprika, bacon", p30: 3699, p32: 3899, p36: 5799, p46: 10799, img: "imagen/florida.jpg" },
+        { id: "hawaii", nombre: "Hawai Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, ananász, kukorica, sonka", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: "imagen/hawaii.jpg" },
+        { id: "las_vegas", nombre: "Las Vegas Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, kukorica, pirított csirke csíkok, pepperoni paprika, gomba", p30: 3699, p32: 3899, p36: 5799, p46: 10799, img: "imagen/las_vegas.jpg" },
+        { id: "madona", nombre: "Madona pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, padlizsán, fekete oliva, gomba, paradicsom, cukkini", p30: 3599, p32: 3799, p36: 6299, p46: 10799, img: "imagen/madona.jpg" },
+        { id: "magyaros", nombre: "Magyaros Pizza", alergenos: "Allergének: 1, 2, 4, 7", desc: "paradicsomos alap, mozzarella, szalámi, kolbász, hegyes erős paprika, bacon, lilahagyma, füstölt sajt", p30: 3799, p32: 3999, p36: 6099, p46: 11099, img: "imagen/magyaros.jpg" },
+        { id: "margherita", nombre: "Margherita Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, paradicsomkarika", p30: 3499, p32: 3699, p36: 5499, p46: 10499, img: "imagen/margherita.jpg" },
+        { id: "mexikoi", nombre: "Mexikói Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, jalapeno paprika, lilahagyma, pikáns olasz szalámi, kukorica, vörösbab", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: "imagen/mexikoi.jpg" },
+// BLOQUE_17_DE_20 | INCISO_2_DE_4: PIZZAS 17 A 32 CON CAMPO IMG
+        { id: "miami", nombre: "Miami City Pizza", alergenos: "Allergének: 1, 3, 7, 10", desc: "mustáros-tejfölös alap, mozzarella, szalámi, csemege uborka, főtt tojás, lila hagyma, bacon", p30: 3699, p32: 3999, p36: 5799, p46: 10799, img: "imagen/miami.jpg" },
+        { id: "new_york", nombre: "New York special Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, sonka, zöld olajbogyó, csemege uborka, tejföl, camembert sajt", p30: 3499, p32: 3799, p36: 5799, p46: 10799, img: "imagen/new_york.jpg" },
+        { id: "onion", nombre: "Onion pizza", alergenos: "Allergének: 1, 7", desc: "fokhagymás-tejfölös alap, mozzarella, pirított csirke csíkok, csemege uborka, lilahagyma, fetasajt", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: "imagen/onion.jpg" },
+        { id: "pepperoni", nombre: "Pepperoni Pizza", alergenos: "Allergének: 1, 7", desc: "csípős paradicsomos alap, mozzarella, pirított csirke csíkok, pepperoni paprika, pikáns olasz szalámi", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: "imagen/pepperoni.jpg" },
+        { id: "quattro", nombre: "Quattro stagioni pizza (négy sajtos)", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, trappista sajt, gorgonzola sajt, füstölt sajt", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: "imagen/quattro.jpg" },
+        { id: "sonkas_gombas", nombre: "Sonkás gombás Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, gomba, sonka", p30: 3599, p32: 3899, p36: 5699, p46: 10699, img: "imagen/sonkas_gombas.jpg" },
+        { id: "sonkas", nombre: "Sonkás Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, sonka", p30: 3499, p32: 3699, p36: 5599, p46: 10599, img: "imagen/sonkas.jpg" },
+        { id: "szalamis", nombre: "Szalámis Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, paprikás szalámi", p30: 3499, p32: 3799, p36: 5599, p46: 10599, img: "imagen/szalamis.jpg" },
+        { id: "toscana", nombre: "Toscana pizza", alergenos: "Allergének: 1, 7", desc: "tejfölös alap, mozzarella, sonka, csemege uborka, zöld olivaboggyó, feta sajt", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: "imagen/toscana.jpg" },
+        { id: "tunight", nombre: "Tú Night special Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, pikáns olasz szalámi, pirított csirke csíkok, sonka, bacon", p30: 3699, p32: 3999, p36: 5799, p46: 10799, img: "imagen/tunight.jpg" },
+        { id: "tuna", nombre: "Tuna Pizza", alergenos: "Allergének: 1, 4, 7", desc: "paradicsomos alap, mozzarella, lilahagyma, fekete oliva, tonhal", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: "imagen/tuna.jpg" },
+        { id: "valentini", nombre: "Valentini Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, sonka, kukorica, bacon, rukkola, paradicsom", p30: 3799, p32: 3999, p36: 5799, p46: 10799, img: "imagen/valentini.jpg" },
+        { id: "vegetarian", nombre: "Vegetarian Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, paradicsom, gomba, brokkoli, articsóka, kukorica, pritamin paprika", p30: 3799, p32: 3999, p36: 5799, p46: 10799, img: "imagen/vegetarian.jpg" },
+        { id: "venisera", nombre: "Venisera Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, szalámi, bacon, lilahagyma, füstölt sajt", p30: 3699, p32: 3899, p36: 5799, p46: 10799, img: "imagen/venisera.jpg" },
+        { id: "virslis", nombre: "Virslis Pizza", alergenos: "Allergének: 1, 7", desc: "sajtkrémes alap, mozzarella, virsli, kukorica", p30: 3499, p32: 3699, p36: 5799, p46: 10799, img: "imagen/virslis.jpg" },
+        { id: "washington", nombre: "Washington City pizza", alergenos: "Allergének: 1, 7", desc: "fokhagymás-tejfölös alap, mozzarella póréhagyma, pirított csirke csíkok, juhtúró, bacon", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: "imagen/washington.jpg" }
     ];
-// BLOQUE_17_DE_20 | INCISO_2_DE_3: LOS 39 INGREDIENTES EXTRAS
+// BLOQUE_17_DE_20 | INCISO_3_DE_4: LOS 39 INGREDIENTES EXTRAS
     const EXTRAS_PIZZAS_BASE = [
         { id: "ex_ananas", nombre: "Ananász", p30: 990, p32: 990, p36: 1270, p46: 1770 },
         { id: "ex_articsoka", nombre: "Articsóka", p30: 1090, p32: 1090, p36: 1370, p46: 1870 },
@@ -1212,25 +1208,26 @@
         { id: "ex_zold_oliva", nombre: "Zöld olívabogyó", p30: 990, p32: 990, p36: 1270, p46: 1770 },
         { id: "ex_zoldborso", nombre: "Zöldborsó", p30: 890, p32: 890, p36: 1170, p46: 1670 }
     ];
-// BLOQUE_17_DE_20 | INCISO_3_DE_3: BEBIDAS, EXTRAS OTROS Y NAVEGACIÓN BASE
+// BLOQUE_17_DE_20 | INCISO_4_DE_4: BEBIDAS CON CAMPO IMG Y NAVEGACIÓN BASE
+    // AQUÍ PONES EL NOMBRE DE TU FOTO EN CADA BEBIDA (Ejemplo: img: "imagen/pepsi.jpg")
     const CATALOGO_BEBIDAS_BASE = [
-        { id: "beb_7up_05", cat: "Üdítőital", nombre: "7 Up (0,5l)", desc: "Frissítő, szénsavas üdítő, citromos ízvilággal, tökéletes választás forró napokra.", precio: 1299 },
-        { id: "beb_canada_05", cat: "Üdítőital", nombre: "Canada Dry (0,5l)", desc: "A Canada Dry Ginger Ale a ropogós, frissítő gyömbér ízével készült páratlan klasszikus.", precio: 1299 },
-        { id: "beb_cappy_narancs_1", cat: "Üdítőital", nombre: "Cappy 100% narancslé gyümölcshússal 1 l", desc: "Narancslé. Sűrítményből készült. Gyümölcstartalom: 100%", precio: 1499 },
-        { id: "beb_cappy_barack_1", cat: "Üdítőital", nombre: "Cappy őszibarack ital 1 l", desc: "Őszibarackital. Gyümölcstartalom: min. 46%", precio: 1499 },
-        { id: "beb_lipton_barack_05", cat: "Üdítőital", nombre: "Lipton barack Ice Tea (0,5l)", desc: "Üdítőital teakivonattal, baracklével, cukorral és édesítőszerrel.", precio: 1299 },
-        { id: "beb_lipton_barack_15", cat: "Üdítőital", nombre: "Lipton barack Ice Tea (1,5l)", desc: "Üdítőital teakivonattal, baracklével, cukorral és édesítőszerrel.", precio: 1499 },
-        { id: "beb_lipton_green_05", cat: "Üdítőital", nombre: "Lipton Green Tea (0,5l)", desc: "Lipton Green Ice Tea szénsavmentes üdítőital cukorral és édesítőszerrel.", precio: 1299 },
-        { id: "beb_lipton_green_15", cat: "Üdítőital", nombre: "Lipton Green Tea (1,5l)", desc: "Lipton Green Ice Tea szénsavmentes üdítőital cukorral és édesítőszerrel.", precio: 1499 },
-        { id: "beb_lipton_lemon_05", cat: "Üdítőital", nombre: "Lipton lemon Ice Tea (0,5l)", desc: "Üdítőital teakivonattal, citromlével, cukorral és édesítőszerrel.", precio: 1299 },
-        { id: "beb_lipton_lemon_15", cat: "Üdítőital", nombre: "Lipton lemon Ice Tea (1,5l)", desc: "Üdítőital teakivonattal, citromlével, cukorral és édesítőszerrel.", precio: 1499 },
-        { id: "beb_pepsi_05", cat: "Üdítőital", nombre: "Pepsi Cola (0,5l)", desc: "A Pepsi Cola új receptúrája, a cukor mellett már édesítőszert is tartalmaz.", precio: 1299 },
-        { id: "beb_pepsi_1", cat: "Üdítőital", nombre: "Pepsi Cola (1l)", desc: "A Pepsi Cola új receptúrája, a cukor mellett már édesítőszert is tartalmaz.", precio: 1399 },
-        { id: "beb_viz_savas_05", cat: "Üdítőital", nombre: "Szénsavas ásvánvíz (0,5l)", desc: "Frissítő, buborékos ásványvíz, tökéletes választás étkezésekhez vagy szomjoltáshoz.", precio: 999 },
-        { id: "beb_viz_mentes_05", cat: "Üdítőital", nombre: "Szénsavmentes ásványvíz (0,5l)", desc: "Frissítő, buborékos ásványvíz, tökéletes választás minden étkezéshez vagy szomjoltáshoz.", precio: 999 },
-        { id: "beb_pepsi_light_05", cat: "Üdítőital", nombre: "Pepsi Cola Light (0,5l)", desc: "Frissítő, szénsavas üdítő, édes ízével és alacsony kalóriatartalmával népszerű választás.", precio: 1299 },
-        { id: "beb_schweppes_1", cat: "Üdítőital", nombre: "Schweppes narancs (1l)", desc: "A narancs és a vérnarancs klasszikus, frissítő keveréke. Egyszerre kiegyensúlyozott és intenzív. Friss, savanykás ízzel.", precio: 1399 },
-        { id: "beb_dreher_05", cat: "Alkoholos ital", nombre: "Dreher (0,5l)", desc: "A tisztán árpamalátából, gondosan válogatott komlókból és kristálytiszta vízből készülő, karakteres ízvilág egyedülálló élményt kínál!", precio: 1299 }
+        { id: "beb_7up_05", cat: "Üdítőital", nombre: "7 Up (0,5l)", desc: "Frissítő, szénsavas üdítő, citromos ízvilággal, tökéletes választás forró napokra.", precio: 1299, img: "imagen/7up.jpg" },
+        { id: "beb_canada_05", cat: "Üdítőital", nombre: "Canada Dry (0,5l)", desc: "A Canada Dry Ginger Ale a ropogós, frissítő gyömbér ízével készült páratlan klasszikus.", precio: 1299, img: "imagen/canada_dry.jpg" },
+        { id: "beb_cappy_narancs_1", cat: "Üdítőital", nombre: "Cappy 100% narancslé gyümölcshússal 1 l", desc: "Narancslé. Sűrítményből készült. Gyümölcstartalom: 100%", precio: 1499, img: "imagen/cappy_narancs.jpg" },
+        { id: "beb_cappy_barack_1", cat: "Üdítőital", nombre: "Cappy őszibarack ital 1 l", desc: "Őszibarackital. Gyümölcstartalom: min. 46%", precio: 1499, img: "imagen/cappy_barack.jpg" },
+        { id: "beb_lipton_barack_05", cat: "Üdítőital", nombre: "Lipton barack Ice Tea (0,5l)", desc: "Üdítőital teakivonattal, baracklével, cukorral és édesítőszerrel.", precio: 1299, img: "imagen/lipton_barack.jpg" },
+        { id: "beb_lipton_barack_15", cat: "Üdítőital", nombre: "Lipton barack Ice Tea (1,5l)", desc: "Üdítőital teakivonattal, baracklével, cukorral és édesítőszerrel.", precio: 1499, img: "imagen/lipton_barack.jpg" },
+        { id: "beb_lipton_green_05", cat: "Üdítőital", nombre: "Lipton Green Tea (0,5l)", desc: "Lipton Green Ice Tea szénsavmentes üdítőital cukorral és édesítőszerrel.", precio: 1299, img: "imagen/lipton_green.jpg" },
+        { id: "beb_lipton_green_15", cat: "Üdítőital", nombre: "Lipton Green Tea (1,5l)", desc: "Lipton Green Ice Tea szénsavmentes üdítőital cukorral és édesítőszerrel.", precio: 1499, img: "imagen/lipton_green.jpg" },
+        { id: "beb_lipton_lemon_05", cat: "Üdítőital", nombre: "Lipton lemon Ice Tea (0,5l)", desc: "Üdítőital teakivonattal, citromlével, cukorral és édesítőszerrel.", precio: 1299, img: "imagen/lipton_lemon.jpg" },
+        { id: "beb_lipton_lemon_15", cat: "Üdítőital", nombre: "Lipton lemon Ice Tea (1,5l)", desc: "Üdítőital teakivonattal, citromlével, cukorral és édesítőszerrel.", precio: 1499, img: "imagen/lipton_lemon.jpg" },
+        { id: "beb_pepsi_05", cat: "Üdítőital", nombre: "Pepsi Cola (0,5l)", desc: "A Pepsi Cola új receptúrája, a cukor mellett már édesítőszert is tartalmaz.", precio: 1299, img: "imagen/pepsi.jpg" },
+        { id: "beb_pepsi_1", cat: "Üdítőital", nombre: "Pepsi Cola (1l)", desc: "A Pepsi Cola új receptúrája, a cukor mellett már édesítőszert is tartalmaz.", precio: 1399, img: "imagen/pepsi.jpg" },
+        { id: "beb_viz_savas_05", cat: "Üdítőital", nombre: "Szénsavas ásvánvíz (0,5l)", desc: "Frissítő, buborékos ásványvíz, tökéletes választás étkezésekhez vagy szomjoltáshoz.", precio: 999, img: "imagen/viz_savas.jpg" },
+        { id: "beb_viz_mentes_05", cat: "Üdítőital", nombre: "Szénsavmentes ásványvíz (0,5l)", desc: "Frissítő, buborékos ásványvíz, tökéletes választás minden étkezéshez vagy szomjoltáshoz.", precio: 999, img: "imagen/viz_mentes.jpg" },
+        { id: "beb_pepsi_light_05", cat: "Üdítőital", nombre: "Pepsi Cola Light (0,5l)", desc: "Frissítő, szénsavas üdítő, édes ízével és alacsony kalóriatartalmával népszerű választás.", precio: 1299, img: "imagen/pepsi_light.jpg" },
+        { id: "beb_schweppes_1", cat: "Üdítőital", nombre: "Schweppes narancs (1l)", desc: "A narancs és a vérnarancs klasszikus, frissítő keveréke. Egyszerre kiegyensúlyozott és intenzív. Friss, savanykás ízzel.", precio: 1399, img: "imagen/schweppes.jpg" },
+        { id: "beb_dreher_05", cat: "Alkoholos ital", nombre: "Dreher (0,5l)", desc: "A tisztán árpamalátából, gondosan válogatott komlókból és kristálytiszta vízből készülő, karakteres ízvilág egyedülálló élményt kínál!", precio: 1299, img: "imagen/dreher.jpg" }
     ];
 
     const CONFIG_EXTRAS_OTROS = {
@@ -1412,8 +1409,11 @@
 
     function obtenerOcultosAdmin() {
         try { 
-            const data = JSON.parse(localStorage.getItem('2night_ocultos_admin') || '{"pizzas":[],"extras":[],"bebidas":[]}');
-            if (!data.bebidas) data.bebidas = [];
+            const raw = localStorage.getItem('2night_ocultos_admin');
+            const data = raw ? JSON.parse(raw) : { pizzas: [], extras: [], bebidas: [] };
+            if (!Array.isArray(data.pizzas)) data.pizzas = [];
+            if (!Array.isArray(data.extras)) data.extras = [];
+            if (!Array.isArray(data.bebidas)) data.bebidas = [];
             return data;
         } catch(e) { return { pizzas: [], extras: [], bebidas: [] }; }
     }
@@ -1431,13 +1431,13 @@
     function crearTarjetaHTMLPizza(p, cm, precio) {
         const nombreConTamano = `${p.nombre} (${cm} cm)`;
         const badgeAlergeno = p.alergenos 
-            ? `<span style="display:inline-block; background:rgba(184,134,11,0.1); color:#b8860b; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">${p.alergenos}</span>` 
+            ? `<span style="display:inline-block; background:rgba(154,116,44,0.12); color:#9a742c; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">${p.alergenos}</span>` 
             : `<span style="display:inline-block; background:#ecfdf5; color:#047857; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">✨ 5 szabadon választott feltét</span>`;
 
         return `
         <div class="producto-card" data-search="${(nombreConTamano + ' ' + p.desc).toLowerCase()}">
+            <img src="${p.img}" onerror="this.onerror=null; this.src='foto.jpg';" class="producto-card-img" alt="${nombreConTamano}" loading="lazy">
             <div class="producto-info">
-                <img src="${p.img}" class="producto-card-img" alt="${nombreConTamano}" style="border-radius: 10px; margin-bottom: 12px;">
                 <h3 style="margin-bottom:4px !important;">${nombreConTamano}</h3>
                 <div>${badgeAlergeno}</div>
                 <p>${p.desc}</p>
@@ -1473,7 +1473,7 @@
         cont46.innerHTML = h46;
         configurarBotonesTienda();
     }
-// BLOQUE_20_DE_20 | INCISO_2_DE_7: RENDERIZADO BEBIDAS, BUSCADOR Y BOTONES TIENDA
+// BLOQUE_20_DE_20 | INCISO_2_DE_7: RENDERIZADO BEBIDAS Y BUSCADOR
     function renderizarCatalogoBebidas() {
         const contBebidas = document.getElementById('cat-edito');
         if (!contBebidas) return;
@@ -1486,10 +1486,11 @@
 
             const badgeCat = b.cat === "Alkoholos ital"
                 ? `<span style="display:inline-block; background:#fef2f2; color:#b91c1c; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">🍺 Alkoholos ital (18+)</span>`
-                : `<span style="display:inline-block; background:rgba(184,134,11,0.1); color:#b8860b; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">🥤 Üdítőital</span>`;
+                : `<span style="display:inline-block; background:rgba(154,116,44,0.12); color:#9a742c; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">🥤 Üdítőital</span>`;
 
             htmlBebidas += `
             <div class="producto-card" data-search="${(b.nombre + ' ' + b.desc + ' ' + b.cat).toLowerCase()}">
+                <img src="${b.img}" onerror="this.onerror=null; this.src='M.jpg';" class="producto-card-img" alt="${b.nombre}" loading="lazy">
                 <div class="producto-info">
                     <h3 style="margin-bottom:4px !important;">${b.nombre}</h3>
                     <div>${badgeCat}</div>
@@ -1528,6 +1529,7 @@
             }
         });
     }
+
 // BLOQUE_20_DE_20 | INCISO_3_DE_7: MODAL DE EXTRAS Y LÓGICA 5 KÍVÁNSÁG
     function inicializarVentanaExtras(nombreProducto, precioProducto) {
         const es5Kivansag = nombreProducto.toLowerCase().includes("5 kívánság");
