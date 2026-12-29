@@ -479,12 +479,12 @@
         </div>
     </div>
 <!-- BLOQUE_17_DE_35 -->
-    <div id="pestaModalExtrasIndependiente" onclick="if(event.target === this) this.style.display='none';" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(38, 33, 29, 0.68); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); z-index:2147483647;">
-        <div class="caja-extras-dinamica" style="position:fixed; top:50%; left:50%; transform:translate(-50%, -50%); width:92%; max-width:460px; max-height:86vh; overflow-y:auto; background:#f7f4ef; border:2px solid #9a742c; border-radius:20px; padding:26px 22px; box-shadow:0 25px 60px rgba(0,0,0,0.45); box-sizing:border-box; z-index:2147483647;">
+    <div id="pestaModalExtrasIndependiente" onclick="if(event.target === this) this.style.display='none';" style="display:none; position:fixed; inset:0; width:100vw; height:100dvh; background:rgba(38, 33, 29, 0.72); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); z-index:2147483647; align-items:center; justify-content:center; padding:16px; box-sizing:border-box;">
+        <div class="caja-extras-dinamica" style="position:relative; width:100%; max-width:450px; max-height:85dvh; overflow-y:auto; background:#f7f4ef; border:2px solid #9a742c; border-radius:20px; padding:26px 22px; box-shadow:0 25px 60px rgba(0,0,0,0.45); box-sizing:border-box; margin:0 auto;">
             <span onclick="event.stopPropagation(); document.getElementById('pestaModalExtrasIndependiente').style.display='none';" style="position:absolute; top:12px; right:16px; color:#5e554d; font-size:1.8rem; cursor:pointer; line-height:1;">&times;</span>
             <h3 id="txtNombrePizzaModal" class="titulo-pizza-modal" style="margin-top:4px;">Pizza</h3>
             <p style="text-align:center; color:#5e554d; font-size:0.88rem; margin-top:0; margin-bottom:16px;">Válasszon extra feltéteket ehhez a termékhez:</p>
-            <div id="contenedorListaExtrasDinamicos" style="max-height:240px; overflow-y:auto; margin-bottom:18px; border-top:1px solid rgba(38,33,29,0.08);"></div>
+            <div id="contenedorListaExtrasDinamicos" style="max-height:230px; overflow-y:auto; margin-bottom:18px; border-top:1px solid rgba(38,33,29,0.08);"></div>
             <div style="border-top:1px solid rgba(38, 33, 29, 0.12); padding-top:14px; display:flex; justify-content:space-between; align-items:center;">
                 <span style="font-size:1.15rem; font-weight:800; color:#26211d;">Ár: <span id="txtPrecioPizzaModal" style="color:#9a742c;">0</span> Ft</span>
                 <button onclick="confirmarYAgregarAlCarrito()" style="background:#9a742c; color:#ffffff; border:none; padding:11px 24px; font-weight:700; font-size:13px; border-radius:10px; cursor:pointer; text-transform:uppercase;">Kosárba tesz</button>
@@ -492,8 +492,8 @@
         </div>
     </div>
 
-    <div id="modalLegalOverlay" onclick="if(event.target === this) this.style.display='none'" style="display:none; position:fixed; top:0; left:0; width:100%; height:100vh; background:rgba(38, 33, 29, 0.55); backdrop-filter:blur(8px); z-index:2147483647; align-items:center; justify-content:center; padding:18px; box-sizing:border-box;">
-        <div style="background:#f7f4ef; border:1.5px solid #9a742c; border-radius:20px; width:100%; max-width:520px; max-height:85vh; display:flex; flex-direction:column; padding:28px; box-sizing:border-box; position:relative;">
+    <div id="modalLegalOverlay" onclick="if(event.target === this) this.style.display='none'" style="display:none; position:fixed; inset:0; width:100vw; height:100dvh; background:rgba(38, 33, 29, 0.55); backdrop-filter:blur(8px); z-index:2147483647; align-items:center; justify-content:center; padding:18px; box-sizing:border-box;">
+        <div style="background:#f7f4ef; border:1.5px solid #9a742c; border-radius:20px; width:100%; max-width:520px; max-height:85dvh; display:flex; flex-direction:column; padding:28px; box-sizing:border-box; position:relative;">
             <span onclick="document.getElementById('modalLegalOverlay').style.display='none'" style="position:absolute; top:14px; right:18px; font-size:1.8rem; color:#5e554d; cursor:pointer; line-height:1;">&times;</span>
             <h3 id="tituloModalLegal" style="font-family:'Playfair Display',Georgia,serif; color:#9a742c; font-size:1.45rem; margin:0 0 14px 0; text-transform:uppercase;">Impresszum</h3>
             <div id="contenidoModalLegal" style="overflow-y:auto; color:#26211d; font-size:0.92rem; line-height:1.65; text-align:left; padding-right:6px;"></div>
@@ -1021,7 +1021,9 @@
             });
         }
         document.getElementById('contenedorListaExtrasDinamicos').innerHTML = htmlLista; 
-        modal.style.setProperty('display', 'block', 'important');
+        modal.style.setProperty('display', 'flex', 'important');
+        modal.style.setProperty('align-items', 'center', 'important');
+        modal.style.setProperty('justify-content', 'center', 'important');
     }
 
     function operarExtra(idItem, c) {
@@ -1061,7 +1063,6 @@
     }
 
     function eliminarDelCarrito(index) { carritoItems.splice(index, 1); actualizarRenderCarrito(); }
-
 
 // BLOQUE_30_DE_35
     const bKupon = document.getElementById('btnAplicarKupon');
