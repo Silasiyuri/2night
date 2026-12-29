@@ -482,10 +482,17 @@
             <span class="btn-cerrar-ventana" onclick="ocultarTodasLasSecciones(); const vp=document.getElementById('vp'); if(vp){vp.style.setProperty('display','flex','important');}">&times;</span>
             <h2 style="font-family:'Playfair Display',serif; color:#9a742c; margin-bottom:12px;">Kapcsolat</h2>
             <p style="font-size:0.95rem; color:#26211d; line-height:1.7; margin-bottom:14px;">
-                <strong>📍 Cím:</strong> 1085 Budapest, Kőfaragó u. 15.<br>
-                <strong>📞 Telefon:</strong> (06 1) 781 0538<br>
-                <strong>✉️ E-mail:</strong> ciao@pestabudapest.hu<br>
-                <strong>🌙 Nyitvatartás:</strong> Hétfő – Vasárnap: 18:00 – 04:00
+                <!-- NOTA: Escribe aquí tu dirección física en Budapest -->
+                <strong>📍 Székhely és üzlet:</strong> ...<br>
+                
+                <!-- NOTA: Escribe aquí tu número de teléfono de atención al cliente -->
+                <strong>📞 Telefonszám:</strong> ...<br>
+                
+                <!-- NOTA: Escribe aquí tu correo electrónico de contacto -->
+                <strong>✉️ E-mail elérhetőség:</strong> ...<br>
+                
+                <!-- NOTA: Escribe aquí tu horario de apertura -->
+                <strong>🌙 Nyitvatartás:</strong> ...
             </p>
         </div>
     </div>
@@ -493,15 +500,19 @@
     <div class="pesta-footer-transparente" style="padding-top: 24px !important; margin-top: 30px !important; background: rgba(246, 242, 236, 0.85) !important; border-top: 1px solid rgba(154, 116, 44, 0.35) !important;">
         <div class="footer-legal-propio" style="margin-top: 10px !important; padding-top: 10px !important; text-align: center !important; width: 100% !important; padding-bottom: 45px !important;">
             <p style="margin: 0 0 16px 0 !important; color: #26211d !important; font-size: 0.95rem !important; font-weight: 600 !important; line-height: 1.6;">
+                <!-- NOTA: Cambia el nombre de la pizzería aquí si lo deseas -->
                 © 2026 2NIGHT Pizzéria. Minden jog fenntartva. &nbsp;|&nbsp; 
                 <a href="javascript:void(0)" onclick="abrirModalLegal('impresszum')" style="color: #9a742c !important; text-decoration: underline !important; font-weight: 700;">Impresszum</a> &nbsp;|&nbsp; 
                 <a href="javascript:void(0)" onclick="abrirModalLegal('adatkezeles')" style="color: #9a742c !important; text-decoration: underline !important; font-weight: 700;">Adatkezelés</a> &nbsp;|&nbsp;
                 <a href="javascript:void(0)" onclick="mostrarBannerCookies()" style="color: #9a742c !important; text-decoration: underline !important; font-weight: 700;">Süti (Cookie) beállítások</a>
             </p>
+            <!-- NOTA: Reemplaza el enlace href="..." por el link directo a tus reseñas de Google -->
             <a href="https://google.com" target="_blank" class="btn-velemenyek-fijo-derecha" style="margin-top: 5px !important; display: inline-flex !important; margin-bottom: 18px !important; background: #9a742c !important;">★ Vélemények</a>
             <div style="width: 70px; height: 1.5px; background: rgba(154, 116, 44, 0.4); margin: 0 auto; border-radius: 2px;"></div>
         </div>
     </div>
+
+
 <!-- BLOQUE_17_DE_35 -->
     <div id="pestaModalExtrasIndependiente" onclick="if(event.target === this) this.style.display='none';" style="display:none; position:fixed; inset:0; width:100vw; height:100dvh; background:rgba(38, 33, 29, 0.72); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); z-index:2147483647; align-items:center; justify-content:center; padding:16px; box-sizing:border-box;">
         <div class="caja-extras-dinamica" style="position:relative; width:100%; max-width:450px; max-height:85dvh; overflow-y:auto; background:#f7f4ef; border:2px solid #9a742c; border-radius:20px; padding:26px 22px; box-shadow:0 25px 60px rgba(0,0,0,0.45); box-sizing:border-box; margin:0 auto;">
@@ -553,12 +564,26 @@
         if (tipo === 'impresszum') {
             titulo.innerText = "Impresszum";
             cuerpo.innerHTML = `
-                <p><strong>Szolgáltató neve:</strong> 2NIGHT Pizzéria</p>
-                <p><strong>Székhely és üzlet:</strong> 1085 Budapest, Kőfaragó u. 15.</p>
-                <p><strong>Telefonszám:</strong> (06 1) 781 0538</p>
-                <p><strong>E-mail elérhetőség:</strong> ciao@pestabudapest.hu</p>
-                <p><strong>Nyitvatartás:</strong> Hétfő - Vasárnap: 18:00 - 04:00</p>
-                <p><strong>Tárhelyszolgáltató:</strong> Supabase / Felhő infrastruktúra (EU régió)</p>
+                <!-- NOTA: Escribe aquí el nombre legal de tu empresa o autónomo (ej. Nombre Kft.) -->
+                <p><strong>Szolgáltató neve:</strong> ...</p>
+                
+                <!-- NOTA: Escribe aquí la dirección fiscal y del local -->
+                <p><strong>Székhely és üzlet:</strong> ...</p>
+                
+                <!-- NOTA: Escribe aquí tu número de identificación fiscal (Adószám) -->
+                <p><strong>Adószám:</strong> ...</p>
+                
+                <!-- NOTA: Escribe aquí tu teléfono de contacto -->
+                <p><strong>Telefonszám:</strong> ...</p>
+                
+                <!-- NOTA: Escribe aquí tu correo electrónico oficial -->
+                <p><strong>E-mail elérhetőség:</strong> ...</p>
+                
+                <!-- NOTA: Escribe aquí tu horario de atención -->
+                <p><strong>Nyitvatartás:</strong> ...</p>
+                
+                <!-- NOTA: Escribe aquí tu proveedor de hosting (ej. GitHub Pages / Supabase) -->
+                <p><strong>Tárhelyszolgáltató:</strong> ...</p>
             `;
         } else {
             titulo.innerText = "Adatkezelési Tájékoztató";
@@ -567,7 +592,8 @@
                 <p><strong>2. Kezelt adatok köre:</strong> E-mail cím, szállítási cím, telefonszám és a rendeléshez fűzött megjegyzés.</p>
                 <p><strong>3. Adattárolás és biztonság:</strong> Az adatokat titkosított kapcsolaton keresztül kezeljük, harmadik félnek marketing célból nem adjuk át.</p>
                 <p><strong>4. Sütik (Cookies):</strong> Az oldal kizárólag a kosár tartalmának és a munkamenetnek a megőrzéséhez szükséges technikai sütiket használja.</p>
-                <p><strong>5. Érintetti jogok:</strong> Ön bármikor kérheti adatai törlését vagy módosítását a <em>ciao@pestabudapest.hu</em> e-mail címen.</p>
+                <!-- NOTA: Escribe aquí tu correo electrónico para solicitudes de privacidad GDPR -->
+                <p><strong>5. Érintetti jogok:</strong> Ön bármikor kérheti adatai törlését vagy módosítását a következő e-mail címen: <em>...</em></p>
             `;
         }
         overlay.style.display = 'flex';
@@ -590,6 +616,8 @@
         }
     });
 </script>
+
+
 <!-- BLOQUE_19_DE_35 -->
 <script>
     const ID_PROYECTO_SB = "kpxcpkzmquqyduadnahz";
