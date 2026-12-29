@@ -55,10 +55,22 @@
 /* BLOQUE_03_DE_35 */
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
         @keyframes rotarCarruselInfinito {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(calc(-50% - 7.5px)); }
+            0% { transform: translate3d(0, 0, 0); }
+            100% { transform: translate3d(-50%, 0, 0); }
         }
-        .wrapper-carrusel:hover { animation-play-state: paused; }
+        .wrapper-carrusel {
+            display: flex !important;
+            width: max-content !important;
+            will-change: transform;
+            animation: rotarCarruselInfinito 26s linear infinite !important;
+        }
+        .wrapper-carrusel:hover { animation-play-state: paused !important; }
+        .grupo-carrusel {
+            display: flex !important;
+            gap: 16px !important;
+            padding-right: 16px !important;
+            flex-shrink: 0 !important;
+        }
         body { color: var(--text-dark-main); background-color: var(--bg-light-primary); min-height: 100vh; overflow-x: hidden; position: relative; }
         body::before {
             content: "" !important; position: fixed !important; top: 0 !important; left: 0 !important; width: 100vw !important; height: 100vh !important; z-index: -4 !important;
@@ -74,6 +86,7 @@
             .ocultar-en-movil { display: none !important; }
             .solo-movil-menu { display: block !important; }
         }
+
 /* BLOQUE_04_DE_35 */
         .btn-tres-rayas-css { width: 38px !important; height: 38px !important; display: flex !important; flex-direction: column !important; justify-content: center !important; align-items: center !important; gap: 5px !important; cursor: pointer !important; border-radius: 10px !important; border: 1px solid rgba(154,116,44,0.35) !important; background: #f7f4ef !important; }
         .btn-tres-rayas-css div { width: 20px !important; height: 2px !important; background: #26211d !important; border-radius: 2px !important; }
@@ -255,14 +268,25 @@
             </button>
         </div>
 
+        <!-- CARRUSEL INFINITO SIN INTERRUPCIONES -->
         <div style="width:100%; max-width:1060px; overflow:hidden; position:relative; margin-bottom:48px; -webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);">
-            <div class="wrapper-carrusel" style="display:flex; gap:15px; width:max-content; animation:rotarCarruselInfinito 28s linear infinite;">
-                <img src="foto.jpg" alt="2NIGHT Pizza 1" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
-                <img src="M.jpg" alt="2NIGHT Pizza 2" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
-                <img src="pppp.jpg" alt="2NIGHT Pizza 3" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
-                <img src="foto.jpg" alt="2NIGHT Pizza 4" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
-                <img src="M.jpg" alt="2NIGHT Pizza 5" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
-                <img src="pppp.jpg" alt="2NIGHT Pizza 6" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+            <div class="wrapper-carrusel">
+                <div class="grupo-carrusel">
+                    <img src="foto.jpg" alt="2NIGHT Pizza 1" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="M.jpg" alt="2NIGHT Pizza 2" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="pppp.jpg" alt="2NIGHT Pizza 3" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="foto.jpg" alt="2NIGHT Pizza 4" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="M.jpg" alt="2NIGHT Pizza 5" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="pppp.jpg" alt="2NIGHT Pizza 6" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                </div>
+                <div class="grupo-carrusel" aria-hidden="true">
+                    <img src="foto.jpg" alt="2NIGHT Pizza 1" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="M.jpg" alt="2NIGHT Pizza 2" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="pppp.jpg" alt="2NIGHT Pizza 3" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="foto.jpg" alt="2NIGHT Pizza 4" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="M.jpg" alt="2NIGHT Pizza 5" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                    <img src="pppp.jpg" alt="2NIGHT Pizza 6" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
+                </div>
             </div>
         </div>
 
