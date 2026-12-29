@@ -535,7 +535,8 @@
 </script>
 <!-- BLOQUE_19_DE_35 -->
 <script>
-    const SUPABASE_URL = "https://supabase.co";
+    const ID_PROYECTO_SB = "kpxcpkzmquqyduadnahz";
+    const SUPABASE_URL = "https://" + ID_PROYECTO_SB + ".supabase.co";
     const SUPABASE_KEY = "sb_publishable_XMm1hlrSBzm8iyLWM1iqCA__qBE79B3";
     const supabase = window.supabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY) : null;
 
@@ -552,6 +553,7 @@
     function obtenerRutaImagenProducto(idProducto) {
         return "imagen/" + idProducto + ".jpg";
     }
+
 // BLOQUE_20_DE_35
     const CATALOGO_PIZZAS_BASE = [
         { id: "5kivansag", nombre: "5 kívánság Pizza", alergenos: "", desc: "Rakd össze a saját pizzád! Válassz méretet és 5 feltétet!", p30: 3499, p32: 3999, p36: 6099, p46: 11099, img: "imagen/5kivansag.jpg", es5Kivansag: true },
