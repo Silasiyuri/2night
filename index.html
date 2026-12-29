@@ -1,39 +1,32 @@
-<!-- BLOQUE_01_DE_20 | INCISO_1_DE_2: PALETA PIEDRA CÁLIDA Y CUADRO PROMO -->
+<!-- BLOQUE_01_DE_35 -->
 <!DOCTYPE html>
 <html lang="hu">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>2NIGHT</title>
-    
-    <!-- TIPOGRAFÍA EDITORIAL Y MODERNA -->
+    <title>2NIGHT Pizzéria</title>
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://googleapis.com" rel="stylesheet">
-    
-    <!-- CARGA ASÍNCRONA DE ALTA VELOCIDAD -->
     <script src="https://jsdelivr.net" async></script>
-    
     <style>
-        /* PALETA GLOBAL GOURMET: PIEDRA CÁLIDA, PERGAMINO Y BRONCE DORADO */
         :root {
-            --bg-light-primary: #eae4dc;       /* Piedra caliza cálida (sin brillo excesivo) */
+            --bg-light-primary: #eae4dc;
             --bg-glass-light: rgba(246, 242, 236, 0.92);
-            --text-dark-main: #26211d;         /* Marrón espresso profundo */
-            --text-dark-muted: #5e554d;        /* Topo cálido elegante */
-            --accent-gold: #9a742c;            /* Bronce dorado viejo */
+            --text-dark-main: #26211d;
+            --text-dark-muted: #5e554d;
+            --accent-gold: #9a742c;
             --accent-gold-soft: rgba(154, 116, 44, 0.14);
             --border-elegant: rgba(154, 116, 44, 0.38);
             --shadow-soft: 0 20px 40px -15px rgba(38, 33, 29, 0.16);
         }
-
-        /* DISEÑO PREMIUM FLOTANTE PARA EL CUADRO DE PROMOCIÓN */
+/* BLOQUE_02_DE_35 */
         #box-pizza-gourmet {
             position: fixed !important;
             top: 50% !important;
             left: 50% !important;
             transform: translate(-50%, -50%) !important;
-            background: rgba(246, 242, 236, 0.96) !important;
+            background: rgba(246, 242, 236, 0.97) !important;
             border: 1.5px solid var(--accent-gold) !important;
             border-radius: 20px !important;
             padding: 36px 30px !important;
@@ -43,11 +36,9 @@
             text-align: center !important;
             backdrop-filter: blur(16px) !important;
             -webkit-backdrop-filter: blur(16px) !important;
-            box-shadow: 0 25px 50px -12px rgba(38, 33, 29, 0.25), 0 0 0 1px rgba(255,255,255,0.5) inset !important;
+            box-shadow: 0 25px 50px -12px rgba(38, 33, 29, 0.25) !important;
             box-sizing: border-box !important;
         }
-
-        /* BOTÓN DE CIERRE (X) EN LA ESQUINA SUPERIOR DERECHA */
         #close-promo {
             position: absolute !important;
             top: 14px !important;
@@ -55,680 +46,82 @@
             color: var(--text-dark-muted) !important;
             font-size: 1.6rem !important;
             cursor: pointer !important;
-            font-weight: 400 !important;
             line-height: 1 !important;
-            transition: color 0.25s ease, transform 0.2s ease !important;
         }
-        #close-promo:hover { 
-            color: var(--accent-gold) !important; 
-            transform: scale(1.1) !important;
-        }
-
-        /* ESTILIZACIÓN INTERNA DE LOS TEXTOS PROMO */
-        .txt-gourmet-top { 
-            color: var(--text-dark-muted) !important; 
-            font-size: 11px !important; 
-            font-weight: 700 !important; 
-            letter-spacing: 2.5px !important; 
-            text-transform: uppercase !important; 
-            margin-bottom: 6px !important; 
-        }
-        .txt-gourmet-num { 
-            font-family: 'Playfair Display', Georgia, serif !important;
-            color: var(--accent-gold) !important; 
-            font-size: 3.6rem !important; 
-            font-weight: 900 !important; 
-            margin: 4px 0 8px 0 !important; 
-            line-height: 1 !important; 
-        }
-        .txt-gourmet-sub { 
-            color: var(--text-dark-main) !important; 
-            font-size: 15px !important; 
-            font-weight: 600 !important; 
-            margin-bottom: 18px !important; 
-        }
-        .txt-gourmet-code { 
-            display: inline-block !important; 
-            background: var(--accent-gold-soft) !important; 
-            border: 1.5px dashed var(--accent-gold) !important; 
-            color: var(--accent-gold) !important; 
-            padding: 10px 24px !important; 
-            font-size: 15px !important; 
-            font-weight: 800 !important; 
-            border-radius: 10px !important; 
-            letter-spacing: 1.5px !important; 
-        }
-
-/* BLOQUE_01_DE_20 | INCISO_2_DE_2: BASE BODY Y VELO PIEDRA CÁLIDA */
-        * { 
-            box-sizing: border-box; 
-            margin: 0; 
-            padding: 0; 
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
-        }
-
+        .txt-gourmet-top { color: var(--text-dark-muted) !important; font-size: 11px !important; font-weight: 700 !important; letter-spacing: 2.5px !important; text-transform: uppercase !important; margin-bottom: 6px !important; }
+        .txt-gourmet-num { font-family: 'Playfair Display', Georgia, serif !important; color: var(--accent-gold) !important; font-size: 3.6rem !important; font-weight: 900 !important; margin: 4px 0 8px 0 !important; line-height: 1 !important; }
+        .txt-gourmet-sub { color: var(--text-dark-main) !important; font-size: 15px !important; font-weight: 600 !important; margin-bottom: 18px !important; }
+        .txt-gourmet-code { display: inline-block !important; background: var(--accent-gold-soft) !important; border: 1.5px dashed var(--accent-gold) !important; color: var(--accent-gold) !important; padding: 10px 24px !important; font-size: 15px !important; font-weight: 800 !important; border-radius: 10px !important; letter-spacing: 1.5px !important; }
+/* BLOQUE_03_DE_35 */
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
         @keyframes rotarCarruselInfinito {
             0% { transform: translateX(0); }
             100% { transform: translateX(calc(-50% - 7.5px)); }
         }
-
-        .wrapper-carrusel:hover {
-            animation-play-state: paused;
-        }
-
-        body { 
-            color: var(--text-dark-main); 
-            background-color: var(--bg-light-primary);
-            min-height: 100vh; 
-            overflow-x: hidden; 
-            position: relative;
-        }
-
+        .wrapper-carrusel:hover { animation-play-state: paused; }
+        body { color: var(--text-dark-main); background-color: var(--bg-light-primary); min-height: 100vh; overflow-x: hidden; position: relative; }
         body::before {
-            content: "" !important;
-            position: fixed !important;
-            top: 0 !important;
-            left: 0 !important;
-            width: 100vw !important;
-            height: 100vh !important;
-            z-index: -4 !important;
-            background-size: cover !important;
-            background-position: center center !important;
-            background-repeat: no-repeat !important;
-            display: block !important;
-            background-image: var(--fondo-dinamico-gourmet) !important;
-            transform: scale(1.03) !important;
-            transition: background-image 1.5s ease-in-out !important;
+            content: "" !important; position: fixed !important; top: 0 !important; left: 0 !important; width: 100vw !important; height: 100vh !important; z-index: -4 !important;
+            background-size: cover !important; background-position: center center !important; background-repeat: no-repeat !important; display: block !important;
+            background-image: var(--fondo-dinamico-gourmet) !important; transform: scale(1.03) !important; transition: background-image 1.5s ease-in-out !important;
         }
-
-        /* VELO CREMA PIEDRA QUE EQUILIBRA LAS FOTOS DE FONDO */
         body::after {
-            content: "" !important;
-            position: fixed !important;
-            top: 0 !important;
-            left: 0 !important;
-            width: 100vw !important;
-            height: 100vh !important;
-            z-index: -3 !important;
-            background: linear-gradient(180deg, rgba(234, 228, 220, 0.84) 0%, rgba(226, 218, 208, 0.78) 100%) !important;
-            backdrop-filter: blur(5px) !important;
-            pointer-events: none !important;
+            content: "" !important; position: fixed !important; top: 0 !important; left: 0 !important; width: 100vw !important; height: 100vh !important; z-index: -3 !important;
+            background: linear-gradient(180deg, rgba(234, 228, 220, 0.84) 0%, rgba(226, 218, 208, 0.78) 100%) !important; backdrop-filter: blur(5px) !important; pointer-events: none !important;
         }
-
-
-<!-- BLOQUE_02_DE_20 (MEJORADO - ESTILO CLARO Y ELEGANTE) -->
-        header { 
-            display: flex !important; 
-            justify-content: space-between !important; 
-            align-items: center !important; 
-            padding: 0 24px !important; 
-            width: 100% !important; 
-            box-sizing: border-box !important; 
-            background: rgba(255, 255, 255, 0.90) !important; 
-            position: sticky !important; 
-            top: 0; 
-            z-index: 999999999 !important; 
-            backdrop-filter: blur(14px) !important; 
-            -webkit-backdrop-filter: blur(14px) !important;
-            border-bottom: 1px solid var(--border-elegant) !important; 
-            box-shadow: 0 4px 20px -5px rgba(15, 23, 42, 0.06) !important;
-            min-height: 72px !important; 
-            height: 72px !important;
-        }
-        .btn-tres-rayas-css { 
-            display: flex !important; 
-            flex-direction: column !important; 
-            justify-content: center !important; 
-            align-items: center !important; 
-            gap: 5px !important; 
-            cursor: pointer !important; 
-            padding: 0 !important; 
-            background: var(--bg-light-primary) !important; 
-            border-radius: 10px !important; 
-            border: 1px solid rgba(15, 23, 42, 0.12) !important; 
-            height: 42px !important; 
-            width: 44px !important; 
-            box-sizing: border-box !important;
-            transition: all 0.25s ease !important; 
-        }
-        .btn-tres-rayas-css:hover { 
-            background: var(--accent-gold-soft) !important; 
-            border-color: var(--accent-gold) !important; 
-            transform: translateY(-1px) !important;
-        }
-        .btn-tres-rayas-css div { 
-            width: 20px !important; 
-            height: 2px !important; 
-            background-color: var(--text-dark-main) !important; 
-            display: block !important; 
-            border-radius: 2px !important; 
-            transition: background-color 0.25s ease !important;
-        }
-        .btn-tres-rayas-css:hover div {
-            background-color: var(--accent-gold) !important;
-        }
-<!-- BLOQUE_03_DE_20 (MEJORADO - ESTILO CLARO Y ELEGANTE) -->
-        .contenedor-bloque-lateral {
-            display: flex !important;
-            align-items: center !important;
-            width: 100px !important; /* Ancho idéntico en ambos extremos para forzar el centrado del título */
-            box-sizing: border-box !important;
-        }
-        .redes-sociales { 
-            display: flex !important; 
-            gap: 10px !important; 
-            align-items: center !important; 
-            justify-content: flex-end !important; 
-            width: 100% !important; 
-        }
-        .redes-sociales a { 
-            text-decoration: none !important; 
-            display: inline-flex !important; 
-            align-items: center !important; 
-            justify-content: center !important; 
-            height: 42px !important; 
-            width: 42px !important; 
-            background-color: var(--bg-light-primary) !important; 
-            border: 1px solid rgba(15, 23, 42, 0.12) !important; 
-            border-radius: 10px !important; 
-            cursor: pointer !important; 
-            transition: all 0.25s ease-in-out !important; 
-            box-sizing: border-box !important; 
-        }
-        .redes-sociales a:hover { 
-            background-color: var(--accent-gold) !important; 
-            border-color: var(--accent-gold) !important; 
-            transform: translateY(-2px) !important; 
-            box-shadow: 0 6px 15px -3px rgba(184, 134, 11, 0.35) !important;
-        }
-        .icon-svg { 
-            width: 19px !important; 
-            height: 19px !important; 
-            fill: var(--text-dark-main) !important; 
-            transition: fill 0.25s ease !important; 
-            display: block !important; 
-        }
-        .redes-sociales a:hover .icon-svg { 
-            fill: #ffffff !important; 
-        }
-
-        /* MENÚ LATERAL DESPLEGABLE CLARO Y SOFISTICADO */
-        .menu-lateral-css { 
-            position: fixed !important; 
-            top: 0 !important; 
-            left: -290px !important; 
-            width: 280px !important; 
-            height: 100vh !important; 
-            background: rgba(255, 255, 255, 0.96) !important; 
-            backdrop-filter: blur(16px) !important;
-            -webkit-backdrop-filter: blur(16px) !important;
-            border-right: 1px solid var(--border-elegant) !important;
-            box-shadow: 10px 0 35px rgba(15, 23, 42, 0.12) !important; 
-            transition: left 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important; 
-            padding: 32px 22px !important; 
-            box-sizing: border-box !important; 
-            z-index: 2147483645 !important; 
-        }
-        .menu-lateral-css.open { 
-            left: 0px !important; 
-        }
-        .menu-lateral-css a { 
-            cursor: pointer !important; 
-            display: block !important; 
-            padding: 15px 14px !important; 
-            text-decoration: none !important; 
-            color: var(--text-dark-main) !important; 
-            font-weight: 600 !important; 
-            font-size: 15px !important;
-            border-radius: 8px !important;
-            border-bottom: 1px solid rgba(15, 23, 42, 0.06) !important; 
-            transition: all 0.2s ease !important;
-        }
-        .menu-lateral-css a:hover { 
-            color: var(--accent-gold) !important; 
-            background-color: var(--accent-gold-soft) !important;
-            padding-left: 20px !important;
-        }
-<!-- BLOQUE_04_DE_20 (MEJORADO - ESTILO CLARO Y ELEGANTE) -->
-        .tabs-productos { 
-            display: flex; 
-            gap: 12px; 
-            margin: 24px auto; 
-            overflow-x: auto; 
-            padding: 4px 15px 12px 15px; 
-            max-width: 1200px; 
-            width: 100%; 
-        }
-        .tabs-productos::-webkit-scrollbar { 
-            height: 4px; 
-        }
-        .tabs-productos::-webkit-scrollbar-thumb { 
-            background: rgba(184, 134, 11, 0.35); 
-            border-radius: 4px; 
-        }
-        .tab-btn { 
-            background: rgba(255, 255, 255, 0.85); 
-            color: var(--text-dark-main); 
-            border: 1px solid rgba(15, 23, 42, 0.12); 
-            padding: 0.75rem 1.5rem; 
-            border-radius: 30px; 
-            cursor: pointer; 
-            font-weight: 600; 
-            font-size: 14px;
-            letter-spacing: 0.3px;
-            white-space: nowrap; 
-            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-            transition: all 0.25s ease; 
-        }
-        .tab-btn:hover { 
-            background: var(--accent-gold-soft); 
-            color: var(--accent-gold); 
-            border-color: var(--accent-gold); 
-            transform: translateY(-1px);
-        }
-        .tab-btn.active { 
-            background: var(--accent-gold); 
-            color: #ffffff; 
-            border-color: var(--accent-gold); 
-            box-shadow: 0 6px 16px -4px rgba(184, 134, 11, 0.4);
-        }
-        .tab-content { 
-            display: none; 
-            width: 100%; 
-        }
-        .tab-content.active { 
-            display: grid; 
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
-            gap: 1.5rem; 
-            width: 100%; 
-            padding: 0 15px; 
-            max-width: 1200px; 
-            margin: 0 auto; 
-        }
-
-<!-- BLOQUE_05_DE_20 | COMPLETO: TARJETAS DE PRODUCTO EN PERGAMINO SUAVE -->
-        .producto-card { 
-            background: #f7f4ef !important; 
-            border: 1px solid rgba(154, 116, 44, 0.22) !important; 
-            border-radius: 16px !important; 
-            overflow: hidden !important; 
-            display: flex !important; 
-            flex-direction: column !important; 
-            width: 100% !important; 
-            box-sizing: border-box !important; 
-            box-shadow: 0 12px 28px -10px rgba(38, 33, 29, 0.12) !important;
-            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease !important;
-        }
-        .producto-card:hover {
-            transform: translateY(-4px) !important;
-            box-shadow: 0 18px 35px -12px rgba(38, 33, 29, 0.18) !important;
-            border-color: var(--accent-gold) !important;
-        }
-        .producto-card-img { 
-            width: 100% !important; 
-            height: 190px !important; 
-            object-fit: cover !important; 
-            display: block; 
-            background: #e2dad0; 
-        }
-        .producto-info { 
-            padding: 1.35rem !important; 
-            display: flex !important; 
-            flex-direction: column !important; 
-            flex-grow: 1 !important; 
-            background: #f7f4ef !important; 
-            text-align: left; 
-        }
-        .producto-info h3 { 
-            margin: 0 0 0.5rem 0 !important; 
-            font-size: 1.15rem !important; 
-            color: var(--text-dark-main) !important; 
-            font-weight: 700; 
-            letter-spacing: -0.2px;
-        }
-        .producto-info p { 
-            margin: 0 0 1.1rem 0 !important; 
-            font-size: 0.9rem !important; 
-            color: var(--text-dark-muted) !important; 
-            flex-grow: 1; 
-            line-height: 1.5; 
-        }
-        .producto-meta { 
-            display: flex; 
-            justify-content: space-between; 
-            align-items: center; 
-            padding-top: 0.75rem;
-            border-top: 1px solid rgba(38, 33, 29, 0.08);
-        }
-        .producto-precio { 
-            font-weight: 800; 
-            color: var(--accent-gold) !important; 
-            font-size: 1.15rem; 
-        }
-
-
-<!-- BLOQUE_06_DE_20 (MEJORADO - ESTILO CLARO Y ELEGANTE) -->
-        .sc { 
-            width: 100%; 
-            max-width: 440px; 
-            margin: 40px auto; 
-            padding: 0 20px; 
-            box-sizing: border-box; 
-        }
-        .b-contenido { 
-            background: #ffffff; 
-            padding: 32px 28px; 
-            border-radius: 20px; 
-            border: 1px solid var(--border-elegant); 
-            box-shadow: var(--shadow-soft);
-            width: 100%; 
-            box-sizing: border-box; 
-        }
-        .form-kosar { 
-            display: flex; 
-            flex-direction: column; 
-            width: 100%; 
-        }
-        .form-kosar label { 
-            display: block; 
-            margin-bottom: 6px; 
-            color: var(--text-dark-muted); 
-            font-size: 11px; 
-            font-weight: 700; 
-            letter-spacing: 0.8px;
-            text-transform: uppercase; 
-            text-align: left; 
-        }
-        .form-kosar input { 
-            width: 100%; 
-            padding: 14px 16px; 
-            margin-bottom: 18px; 
-            border: 1.5px solid rgba(15, 23, 42, 0.12); 
-            border-radius: 12px; 
-            background: var(--bg-light-primary); 
-            color: var(--text-dark-main); 
-            font-size: 15px; 
-            outline: none; 
-            box-sizing: border-box; 
-            transition: all 0.25s ease;
-        }
-        .form-kosar input:focus { 
-            background: #ffffff;
-            border-color: var(--accent-gold); 
-            box-shadow: 0 0 0 3px var(--accent-gold-soft);
-        }
-        .btn-flotante-kosar { 
-            position: fixed !important; 
-            bottom: 24px !important; 
-            right: 24px !important; 
-            background: var(--accent-gold) !important; 
-            color: #ffffff !important; 
-            border: none !important; 
-            padding: 1rem 2rem !important; 
-            font-weight: 700 !important; 
-            font-size: 15px !important;
-            border-radius: 50px !important; 
-            box-shadow: 0 12px 28px -6px rgba(184, 134, 11, 0.45) !important;
-            cursor: pointer !important;
-            transition: transform 0.25s ease, box-shadow 0.25s ease !important;
-            z-index: 999999 !important; 
-            display: none; 
-        }
-        .btn-flotante-kosar:hover {
-            transform: translateY(-2px) !important;
-            box-shadow: 0 16px 32px -6px rgba(184, 134, 11, 0.55) !important;
-        }
-        .bloque-kupon { 
-            display: flex !important; 
-            gap: 10px !important; 
-            margin-bottom: 1rem !important; 
-        }
-        .msg-supabase { 
-            margin-top: 8px; 
-            padding: 14px 16px; 
-            border-radius: 12px; 
-            font-size: 14px; 
-            display: none; 
-            text-align: left; 
-            font-weight: 600; 
-        }
-        .msg-supabase.error { 
-            display: block !important; 
-            background: #fef2f2; 
-            color: #b91c1c; 
-            border: 1px solid #fecaca; 
-        }
-        .msg-supabase.success { 
-            display: block !important; 
-            background: #ecfdf5; 
-            color: #047857; 
-            border: 1px solid #a7f3d0; 
-        }
-<!-- BLOQUE_07_DE_20 (MEJORADO - ESTILO CLARO Y ELEGANTE) -->
-        .pesta-footer-transparente { 
-            background: rgba(255, 255, 255, 0.75) !important; 
-            backdrop-filter: blur(10px) !important;
-            -webkit-backdrop-filter: blur(10px) !important;
-            border-top: 1px solid var(--border-elegant) !important; 
-            padding: 45px 20px 25px 20px !important; 
-            margin-top: 60px !important; 
-            width: 100% !important; 
-            box-sizing: border-box !important; 
-        }
-        .footer-fila-perfecta { 
-            display: flex !important; 
-            flex-direction: row !important; 
-            justify-content: space-around !important; 
-            align-items: flex-start !important; 
-            flex-wrap: wrap !important; 
-            gap: 24px !important; 
-            margin-bottom: 30px !important; 
-            width: 100% !important; 
-            max-width: 1200px !important; 
-            margin-left: auto !important; 
-            margin-right: auto !important; 
-        }
-        .footer-columna-limpia { 
-            flex: 1 !important; 
-            min-width: 200px !important; 
-            text-align: center !important; 
-            color: var(--text-dark-main) !important; 
-            font-size: 0.95rem !important; 
-            line-height: 1.6 !important; 
-        }
-        .footer-columna-limpia strong { 
-            color: var(--accent-gold) !important; 
-            display: block !important; 
-            margin-top: 5px !important; 
-            margin-bottom: 6px !important; 
-            font-size: 1.05rem !important; 
-            font-weight: 700 !important;
-        }
-        .footer-legal-propio { 
-            width: 100% !important; 
-            text-align: center !important; 
-            color: var(--text-dark-muted) !important; 
-            font-size: 1rem !important; 
-            margin-top: 30px !important; 
-            padding-top: 22px !important; 
-            border-top: 1px solid rgba(15, 23, 42, 0.08) !important; 
-            position: relative !important; 
-            box-sizing: border-box !important; 
-        }
-        .btn-velemenyek-fijo-derecha { 
-            background: var(--accent-gold) !important; 
-            color: #ffffff !important; 
-            text-decoration: none !important; 
-            padding: 10px 20px !important; 
-            border-radius: 10px !important; 
-            font-weight: 700 !important; 
-            font-size: 0.9rem !important; 
-            display: inline-flex !important; 
-            align-items: center !important; 
-            gap: 6px !important; 
-            margin-top: 15px !important; 
-            box-shadow: 0 6px 15px -3px rgba(184, 134, 11, 0.35) !important;
-            transition: transform 0.2s ease, box-shadow 0.2s ease !important;
-        }
-        .btn-velemenyek-fijo-derecha:hover {
-            transform: translateY(-2px) !important;
-            box-shadow: 0 10px 20px -4px rgba(184, 134, 11, 0.45) !important;
-        }
-        @media (min-width: 768px) { 
-            .btn-velemenyek-fijo-derecha { 
-                position: absolute !important; 
-                right: 10px !important; 
-                bottom: 0px !important; 
-                margin-top: 0 !important; 
-            } 
-        }
-
-        /* MODAL DE EXTRAS EN ESTILO CLARO Y CRISTALINO */
-        .pesta-modal-extras-independiente { 
-            display: none; 
-            position: fixed !important; 
-            top: 0 !important; 
-            left: 0 !important; 
-            width: 100% !important; 
-            height: 100vh !important; 
-            background: rgba(15, 23, 42, 0.45) !important; 
-            backdrop-filter: blur(8px) !important;
-            -webkit-backdrop-filter: blur(8px) !important;
-            z-index: 999999999 !important; 
-            align-items: center !important; 
-            justify-content: center !important; 
-        }
-        .caja-extras-dinamica { 
-            background: #ffffff !important; 
-            border: 1.5px solid var(--accent-gold) !important; 
-            border-radius: 20px !important; 
-            width: 92% !important; 
-            max-width: 440px !important; 
-            padding: 28px !important; 
-            box-sizing: border-box !important; 
-            color: var(--text-dark-main) !important; 
-            box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.25) !important;
-            position: relative !important; 
-        }
-        .titulo-pizza-modal { 
-            font-family: 'Playfair Display', Georgia, serif !important;
-            margin: 0 0 8px 0 !important; 
-            font-size: 1.5rem !important; 
-            color: var(--accent-gold) !important; 
-            text-align: center !important; 
-            font-weight: 800 !important;
-        }
-        .item-extra-linea { 
-            display: flex !important; 
-            justify-content: space-between !important; 
-            align-items: center !important; 
-            padding: 13px 0 !important; 
-            border-bottom: 1px solid rgba(15, 23, 42, 0.08) !important; 
-            color: var(--text-dark-main) !important;
-            font-weight: 500 !important;
-        }
-        .btn-nyito-extras-basilico { 
-            background: var(--accent-gold) !important; 
-            color: #ffffff !important; 
-            border: none !important; 
-            width: 36px !important; 
-            height: 36px !important; 
-            border-radius: 50% !important; 
-            font-size: 1.35rem !important; 
-            font-weight: 700 !important; 
-            cursor: pointer !important; 
-            display: inline-flex !important; 
-            align-items: center !important; 
-            justify-content: center !important; 
-            padding: 0 !important; 
-            margin: 0 !important; 
-            box-shadow: 0 4px 12px rgba(184, 134, 11, 0.3) !important;
-            transition: transform 0.2s ease, background-color 0.2s, box-shadow 0.2s !important; 
-        }
-        .btn-nyito-extras-basilico:hover { 
-            background-color: var(--text-dark-main) !important; 
-            color: #ffffff !important;
-            transform: scale(1.08) !important; 
-        }
-        .btn-torles-item { 
-            background: #fee2e2 !important; 
-            color: #dc2626 !important; 
-            border: 1px solid #fecaca !important; 
-            padding: 6px 11px !important; 
-            font-weight: 700 !important; 
-            font-size: 0.85rem !important; 
-            border-radius: 8px !important; 
-            cursor: pointer !important; 
-            transition: all 0.2s ease !important; 
-        }
-        .btn-torles-item:hover { 
-            background: #dc2626 !important; 
-            color: #ffffff !important;
-        }
-
-        /* CONTENEDOR SUPREMO: Rompe los márgenes de cualquier plantilla y toca los bordes del dispositivo */
-        .contenedor-carrusel {
-            position: relative !important;
-            width: 100vw !important;
-            max-width: 100vw !important;
-            overflow: hidden !important;
-            padding: 28px 0 !important;
-            left: 50% !important;
-            transform: translateX(-50%) !important;
-            background: transparent !important;
-            box-sizing: border-box !important;
-        }
-
-        /* TIRA INTERNA ALINEADA AL MILÍMETRO */
-        .wrapper-carrusel {
-            display: flex !important;
-            width: max-content !important;
-            gap: 0px !important;
-            animation: rotarCarruselInfinito 32s linear infinite !important;
-        }
-
-        /* FOTOS TOTALMENTE FLUIDAS Y CUADRADAS */
-        .carrusel-img {
-            width: 25vw !important;
-            aspect-ratio: 1 / 1 !important;
-            height: auto !important;
-            object-fit: cover !important;
-            flex-shrink: 0 !important;
-            cursor: pointer !important;
-            padding: 0 10px !important;
-            box-sizing: border-box !important;
-            border-radius: 24px !important;
-            filter: drop-shadow(0 10px 18px rgba(15, 23, 42, 0.12)) !important;
-        }
-
-        /* ANULACIÓN DE PAUSA: El carrusel se mantendrá rodando de forma fluida e imparable */
-        .wrapper-carrusel:hover {
-            animation-play-state: running !important;
-        }
-
-        /* MATEMÁTICA EXACTA ANTI-SALTOS */
-        @keyframes rotarCarruselInfinito {
-            0% {
-                transform: translateX(0);
-            }
-            100% {
-                transform: translateX(-125vw);
-            }
-        }
-
-        /* ADAPTACIÓN AUTOMÁTICA PARA MÓVILES */
+        .solo-movil-menu { display: none; }
         @media (max-width: 768px) {
-            .carrusel-img {
-                width: 50vw !important;
-            }
-            @keyframes rotarCarruselInfinito {
-                0% { transform: translateX(0); }
-                100% { transform: translateX(-250vw); }
-            }
+            .ocultar-en-movil { display: none !important; }
+            .solo-movil-menu { display: block !important; }
         }
+/* BLOQUE_04_DE_35 */
+        .btn-tres-rayas-css { width: 38px !important; height: 38px !important; display: flex !important; flex-direction: column !important; justify-content: center !important; align-items: center !important; gap: 5px !important; cursor: pointer !important; border-radius: 10px !important; border: 1px solid rgba(154,116,44,0.35) !important; background: #f7f4ef !important; }
+        .btn-tres-rayas-css div { width: 20px !important; height: 2px !important; background: #26211d !important; border-radius: 2px !important; }
+        #menu-lateral-css {
+            position: fixed !important; top: 0 !important; left: -310px !important; width: 290px !important; height: 100vh !important;
+            background: rgba(247, 244, 239, 0.98) !important; backdrop-filter: blur(18px) !important; z-index: 2147483647 !important;
+            transition: left 0.32s cubic-bezier(0.4, 0, 0.2, 1) !important; border-right: 1.5px solid var(--accent-gold) !important;
+            box-shadow: 15px 0 40px rgba(38, 33, 29, 0.2) !important; padding-top: 56px !important; display: flex !important; flex-direction: column !important;
+        }
+        #menu-lateral-css.open { left: 0 !important; }
+        #menu-lateral-css a { padding: 12px 24px !important; text-decoration: none !important; color: #26211d !important; font-weight: 700 !important; font-size: 14.5px !important; border-bottom: 1px solid rgba(38, 33, 29, 0.06) !important; transition: background 0.2s, color 0.2s !important; }
+        #menu-lateral-css a:hover { background: var(--accent-gold-soft) !important; color: var(--accent-gold) !important; }
+        .btn-cerrar-menu { position: absolute !important; top: 12px !important; right: 18px !important; font-size: 2rem !important; color: #5e554d !important; cursor: pointer !important; line-height: 1 !important; }
+        .redes-sociales a { width: 34px !important; height: 34px !important; border-radius: 50% !important; background: #f7f4ef !important; border: 1px solid rgba(154,116,44,0.35) !important; display: flex !important; align-items: center !important; justify-content: center !important; transition: transform 0.2s !important; }
+        .redes-sociales a:hover { transform: scale(1.08) !important; }
+        .icon-svg { width: 16px !important; height: 16px !important; fill: #26211d !important; }
+/* BLOQUE_05_DE_35 */
+        .tab-btn { padding: 10px 18px !important; border-radius: 12px !important; border: 1px solid rgba(154, 116, 44, 0.35) !important; background: #f7f4ef !important; color: #26211d !important; font-weight: 700 !important; font-size: 13.5px !important; cursor: pointer !important; transition: all 0.2s ease !important; }
+        .tab-btn.active, .tab-btn:hover { background: var(--accent-gold) !important; color: #ffffff !important; border-color: var(--accent-gold) !important; box-shadow: 0 8px 18px -5px rgba(154, 116, 44, 0.45) !important; }
+        .tab-content { display: none !important; max-width: 1160px !important; margin: 0 auto !important; padding: 0 15px !important; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)) !important; gap: 20px !important; }
+        .tab-content.active { display: grid !important; }
+        .producto-card { background: #f7f4ef !important; border: 1px solid rgba(154, 116, 44, 0.25) !important; border-radius: 18px !important; overflow: hidden !important; display: flex !important; flex-direction: column !important; width: 100% !important; box-sizing: border-box !important; box-shadow: 0 12px 28px -10px rgba(38, 33, 29, 0.14) !important; transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease !important; }
+        .producto-card:hover { transform: translateY(-4px) !important; box-shadow: 0 20px 38px -12px rgba(38, 33, 29, 0.2) !important; border-color: var(--accent-gold) !important; }
+        .producto-card-img { width: 100% !important; height: 200px !important; object-fit: cover !important; display: block !important; background: #e2dad0 !important; }
+        .producto-info { padding: 1.25rem !important; display: flex !important; flex-direction: column !important; flex-grow: 1 !important; background: #f7f4ef !important; text-align: left; }
+        .producto-info h3 { margin: 0 0 0.4rem 0 !important; font-size: 1.15rem !important; color: var(--text-dark-main) !important; font-weight: 800; }
+        .producto-info p { margin: 0 0 1rem 0 !important; font-size: 0.88rem !important; color: var(--text-dark-muted) !important; flex-grow: 1; line-height: 1.48; }
+        .producto-meta { display: flex; justify-content: space-between; align-items: center; padding-top: 0.75rem; border-top: 1px solid rgba(38, 33, 29, 0.08); }
+        .producto-precio { font-weight: 800; color: var(--accent-gold) !important; font-size: 1.15rem; }
+/* BLOQUE_06_DE_35 */
+        .btn-nyito-extras-basilico { width: 38px !important; height: 38px !important; border-radius: 12px !important; border: none !important; background: var(--accent-gold) !important; color: #ffffff !important; font-size: 1.35rem !important; font-weight: 800 !important; cursor: pointer !important; display: flex !important; align-items: center !important; justify-content: center !important; box-shadow: 0 6px 14px -3px rgba(154, 116, 44, 0.4) !important; transition: transform 0.2s !important; }
+        .btn-nyito-extras-basilico:hover { transform: scale(1.08) !important; }
+        .btn-flotante-kosar { position: fixed !important; bottom: 22px !important; right: 22px !important; z-index: 999999 !important; background: #26211d !important; color: #ffffff !important; border: 1.5px solid var(--accent-gold) !important; padding: 14px 24px !important; border-radius: 30px !important; font-weight: 800 !important; font-size: 14px !important; cursor: pointer !important; box-shadow: 0 14px 30px rgba(38, 33, 29, 0.35) !important; }
+        .b-contenido { max-width: 520px; width: 92%; margin: 28px auto; background: rgba(247, 244, 239, 0.96); border: 1.5px solid rgba(154, 116, 44, 0.35); border-radius: 22px; padding: 28px 24px; position: relative; box-shadow: var(--shadow-soft); text-align: center; }
+        .btn-cerrar-ventana { position: absolute; top: 14px; right: 18px; font-size: 1.8rem; color: #5e554d; cursor: pointer; line-height: 1; }
+        input[type="text"], input[type="email"], input[type="password"], input[type="tel"], textarea { width: 100%; padding: 12px 15px; margin-bottom: 12px; border-radius: 10px; border: 1px solid rgba(38, 33, 29, 0.18); background: #ffffff; color: #26211d; font-size: 14px; outline: none; }
+        input:focus, textarea:focus { border-color: var(--accent-gold); }
+        .btn-d { width: 100%; padding: 13px; background: var(--accent-gold); color: #ffffff; border: none; border-radius: 12px; font-weight: 800; font-size: 14px; text-transform: uppercase; cursor: pointer; letter-spacing: 0.6px; }
+<!-- BLOQUE_07_DE_35 -->
+        .pesta-modal-extras-independiente { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: rgba(38, 33, 29, 0.58); backdrop-filter: blur(8px); z-index: 2147483647; align-items: center; justify-content: center; padding: 16px; }
+        .caja-extras-dinamica { background: #f7f4ef; border: 1.5px solid var(--accent-gold); border-radius: 20px; width: 100%; max-width: 460px; padding: 26px 22px; position: relative; box-shadow: 0 25px 50px rgba(0, 0, 0, 0.28); }
+        .titulo-pizza-modal { font-family: 'Playfair Display', serif; font-size: 1.4rem; text-align: center; margin-bottom: 6px; color: var(--accent-gold); }
+        .item-extra-linea { display: flex; justify-content: space-between; align-items: center; padding: 9px 10px; border-bottom: 1px solid rgba(38, 33, 29, 0.08); font-size: 0.9rem; color: #26211d; }
+        .btn-torles-item { background: #fee2e2; color: #b91c1c; border: none; padding: 6px 12px; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; }
+        .btn-velemenyek-fijo-derecha { display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; border-radius: 20px; background: var(--accent-gold); color: #ffffff !important; text-decoration: none !important; font-weight: 700; font-size: 13px; }
     </style>
 </head>
-<!-- BLOQUE_08_DE_20 | COMPLETO: HEADER EN PERGAMINO ESMERILADO -->
+<!-- BLOQUE_08_DE_35 -->
 <body>
     <div id="box-pizza-gourmet" style="display:none;">
         <span id="close-promo" onclick="event.stopPropagation(); this.parentElement.style.setProperty('display','none','important');">&times;</span>
@@ -737,11 +130,8 @@
     </div>
     <div class="cc" id="cc"></div>
     
-    <!-- HEADER CON ALINEACIÓN SIMÉTRICA PERFECTA Y LOGO AL CENTRO -->
-    <header style="display: flex !important; justify-content: space-between !important; align-items: center !important; padding: 0 24px !important; width: 100% !important; box-sizing: border-box !important; background: rgba(246, 242, 236, 0.92) !important; position: sticky !important; top: 0; z-index: 999999999 !important; backdrop-filter: blur(14px) !important; -webkit-backdrop-filter: blur(14px) !important; border-bottom: 1px solid rgba(154, 116, 44, 0.35) !important; box-shadow: 0 4px 20px -5px rgba(38, 33, 29, 0.08) !important; min-height: 72px !important; height: 72px !important;">
-        
-        <!-- Columna Izquierda (Ancho Fijo): Botón de Menú -->
-        <div style="display: flex !important; align-items: center !important; justify-content: flex-start !important; width: 100px !important; box-sizing: border-box !important;">
+    <header style="display: flex !important; justify-content: space-between !important; align-items: center !important; padding: 0 20px !important; width: 100% !important; box-sizing: border-box !important; background: rgba(246, 242, 236, 0.94) !important; position: sticky !important; top: 0; z-index: 999999999 !important; backdrop-filter: blur(14px) !important; -webkit-backdrop-filter: blur(14px) !important; border-bottom: 1px solid rgba(154, 116, 44, 0.35) !important; box-shadow: 0 4px 20px -5px rgba(38, 33, 29, 0.08) !important; min-height: 72px !important; height: 72px !important;">
+        <div style="display: flex !important; align-items: center !important; justify-content: flex-start !important; width: 85px !important;">
             <div class="btn-tres-rayas-css" onclick="event.stopPropagation(); const ml = document.getElementById('menu-lateral-css'); if(ml) ml.classList.toggle('open');">
                 <div></div>
                 <div></div>
@@ -749,14 +139,17 @@
             </div>
         </div>
         
-        <!-- Columna Central: Foto del Logo en Tamaño Grande y Centrada -->
-        <div style="display: flex !important; align-items: center !important; justify-content: center !important; flex-grow: 1 !important; height: 72px !important; box-sizing: border-box !important; padding: 5px 0 !important;">
-            <img src="logo.png" alt="2NIGHT Logo" style="height: 82px !important; width: auto !important; object-fit: contain !important; display: block !important; max-width: 100% !important; filter: drop-shadow(0px 3px 8px rgba(38, 33, 29, 0.16));">
+        <div id="tituloHeaderPizzeria" style="display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center !important; flex-grow: 1 !important; cursor: pointer !important; user-select: none !important; text-align: center !important;">
+            <span style="font-family: 'Playfair Display', Georgia, serif !important; font-size: clamp(1.45rem, 4vw, 1.95rem) !important; font-weight: 900 !important; color: #26211d !important; letter-spacing: 2px !important; line-height: 1 !important;">
+                2NIGHT <span style="color: #9a742c !important;">PIZZÉRIA</span>
+            </span>
+            <span style="font-size: 9.5px !important; font-weight: 700 !important; color: #5e554d !important; letter-spacing: 2.2px !important; text-transform: uppercase !important; margin-top: 3px !important;">
+                Budapest • Kézműves Pizza
+            </span>
         </div>
 
-        <!-- Columna Derecha (Ancho Fijo): Redes Sociales pegadas a la Esquina -->
-        <div style="display: flex !important; align-items: center !important; justify-content: flex-end !important; width: 100px !important; box-sizing: border-box !important;">
-            <div class="redes-sociales" style="display: flex !important; gap: 10px !important; align-items: center !important; justify-content: flex-end !important; width: 100% !important;">
+        <div style="display: flex !important; align-items: center !important; justify-content: flex-end !important; width: 85px !important;">
+            <div class="redes-sociales" style="display: flex !important; gap: 10px !important; align-items: center !important; justify-content: flex-end !important;">
                 <a href="https://instagram.com" target="_blank" onclick="event.stopPropagation(); window.open(this.href, '_blank'); return false;">
                     <svg class="icon-svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
                 </a>
@@ -766,57 +159,42 @@
             </div>
         </div>
 
+<!-- BLOQUE_09_DE_35 -->
+        <nav id="menu-lateral-css" style="overflow-y: auto !important; max-height: 100vh !important; padding-bottom: 40px !important;">
+            <span class="btn-cerrar-menu" onclick="event.stopPropagation(); forzarCierreMenu();">&times;</span>
+            
+            <a href="#" id="lnk-m-home">🏠 Főoldal</a>
+            <a href="#" id="lnk-m-carrito-directo">🛒 Kosár</a>
+            <a href="#" id="lnk-m-cont">📞 Kapcsolat</a>
 
-<!-- BLOQUE_09_DE_20 (MEJORADO - ESTILO CLARO Y ELEGANTE) -->
-    <div id="menu-lateral-css" class="menu-lateral-css">
-        <div style="text-align: right; margin-bottom: 20px;">
-            <span style="color: var(--accent-gold); font-size: 2rem; cursor: pointer; font-weight: 400; line-height: 1;" onclick="event.stopPropagation(); const ml = document.getElementById('menu-lateral-css'); if(ml) ml.classList.remove('open');">&times;</span>
-        </div>
-        <div style="display:flex; flex-direction:column; gap:6px;">
-            <a id="lnk-m-home">🏠 Kezdőlap</a>
-            <a id="lnk-m-pizzas">🍕 Pizzák</a>
-            <a id="lnk-m-edito">🥤 Üdítők</a>
-            <a id="lnk-m-etelek">🍝 Ételek</a>
-            <a id="lnk-m-deszertek">🍰 Deszertek</a>
-            <a id="lnk-m-cont" onclick="
-    event.preventDefault(); 
-    
-    /* 1. Limpieza estricta de pantallas */
-    ['vp', 's-login', 's-tienda', 's-ventana-carrito', 's-cont'].forEach(id => {
-        const el = document.getElementById(id);
-        if (el) el.style.setProperty('display', 'none', 'important');
-    });
+            <div style="padding: 12px 24px 4px 24px; font-size: 11px; font-weight: 800; color: #9a742c; letter-spacing: 1.5px; text-transform: uppercase;">
+                Kategóriák &amp; Méretek
+            </div>
+            <a href="javascript:void(0)" onclick="abrirCategoriaDesdeMenu('pizzas30')">🍕 Pizzák (30cm)</a>
+            <a href="javascript:void(0)" onclick="abrirCategoriaDesdeMenu('pizzas32')">🍕 Pizzák (32cm)</a>
+            <a href="javascript:void(0)" onclick="abrirCategoriaDesdeMenu('pizzas36')">🍕 Pizzák (36cm)</a>
+            <a href="javascript:void(0)" onclick="abrirCategoriaDesdeMenu('pizzas46')">🍕 Pizzák (46cm)</a>
+            <a href="javascript:void(0)" onclick="abrirCategoriaDesdeMenu('edito')">🥤 Üdítők</a>
+            <a href="javascript:void(0)" onclick="abrirCategoriaDesdeMenu('etelek')">🍝 Ételek</a>
+            <a href="javascript:void(0)" onclick="abrirCategoriaDesdeMenu('deszertek')">🍰 Deszertek</a>
 
-    /* 2. Forzado de visualización de contactos */
-    const boxCont = document.getElementById('s-cont');
-    if (boxCont) {
-        boxCont.style.setProperty('display', 'block', 'important');
-        boxCont.style.setProperty('visibility', 'visible', 'important');
-        boxCont.style.setProperty('opacity', '1', 'important');
-    }
+            <div class="solo-movil-menu">
+                <div style="padding: 14px 24px 4px 24px; font-size: 11px; font-weight: 800; color: #9a742c; letter-spacing: 1.5px; text-transform: uppercase;">
+                    Gyors Szűrők
+                </div>
+                <a href="javascript:void(0)" onclick="aplicarFiltroDesdeMenu('')">✨ Összes</a>
+                <a href="javascript:void(0)" onclick="aplicarFiltroDesdeMenu('csípős|erős|jalapeno|pepperoni')">🌶️ Csípős</a>
+                <a href="javascript:void(0)" onclick="aplicarFiltroDesdeMenu('sajt|gorgonzola|camembert|feta|juhtúró')">🧀 Sajtos</a>
+                <a href="javascript:void(0)" onclick="aplicarFiltroDesdeMenu('sonka|bacon|szalámi|kolbász|csirke')">🥓 Húsos</a>
+                <a href="javascript:void(0)" onclick="aplicarFiltroDesdeMenu('vegetarian|madona|brokkoli|padlizsán')">🌱 Vegetáriánus</a>
+            </div>
 
-    /* 3. Cierre del panel */
-    const ml = document.getElementById('menu-lateral-css');
-    if (ml) ml.classList.remove('open');
-" style="cursor: pointer !important;">
-    📞 Kapcsolat
-</a>
-
-            <a id="lnk-m-carrito-directo" style="color: var(--accent-gold) !important; font-weight: 700 !important; border-top: 1px solid var(--border-elegant) !important; margin-top: 6px !important;">🛒 Kosár megtekintése</a>
-            <a id="lnk-m-logout" style="color: #dc2626 !important; display: none;">🚪 Kijelentkezés</a>
-        </div>
-    </div>
-    
-    
-        </div>
-        
-        
+            <a href="#" id="lnk-m-logout" style="display:none; color:#b91c1c !important; margin-top: 10px;">🚪 Kijelentkezés</a>
+        </nav>
     </header>
 
-    <main class="h">
-<!-- BLOQUE_10_DE_20 | PORTADA ESTRUCTURAL PROFESIONAL -->
+<!-- BLOQUE_10_DE_35 -->
     <div id="vp" class="sc" style="display:flex; flex-direction:column; align-items:center; justify-content:center; width:100%; padding: 36px 20px 55px 20px; box-sizing:border-box;">
-        
         <span style="display:inline-block; background:rgba(154,116,44,0.12); border:1px solid rgba(154,116,44,0.35); color:#9a742c; font-size:11px; font-weight:800; letter-spacing:2.5px; text-transform:uppercase; padding:6px 16px; border-radius:30px; margin-bottom:14px;">
             Kézműves Éjszakai Pizzéria • Budapest
         </span>
@@ -829,7 +207,6 @@
             Válogatott alapanyagokból, 30, 32, 36 és 46 cm-es méretben, forrón az ajtódig vagy személyes átvétellel.
         </p>
 
-        <!-- BARRA DE CONFIANZA PROFESIONAL (TRUST BAR) -->
         <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:14px; background:rgba(247,244,239,0.92); border:1px solid rgba(154,116,44,0.28); padding:10px 22px; border-radius:16px; margin-bottom:28px; box-shadow:0 8px 20px -8px rgba(38,33,29,0.12); font-size:13px; font-weight:700; color:#26211d;">
             <span>⏱️ Kiszállítás: 35–45 perc</span>
             <span style="color:rgba(154,116,44,0.4);">|</span>
@@ -838,18 +215,16 @@
             <span style="color:#9a742c;">★ 4.9 Értékelés</span>
         </div>
 
-        <!-- BOTONES PRINCIPALES DE ACCIÓN -->
-        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:14px; width:100%; max-width:460px; margin-bottom:38px;">
-            <button onclick="evaluarFlujoAcceso('delivery')" style="flex:1; min-width:190px; padding:16px 24px; background:#9a742c; color:#ffffff; border:none; border-radius:14px; font-size:14px; font-weight:800; letter-spacing:0.8px; text-transform:uppercase; cursor:pointer; box-shadow:0 12px 24px -6px rgba(154,116,44,0.45); transition:transform 0.2s ease;">
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:14px; width:100%; max-width:480px; margin-bottom:40px;">
+            <button onclick="evaluarFlujoAcceso('delivery')" style="flex:1; min-width:200px; padding:16px 24px; background:#9a742c; color:#ffffff; border:none; border-radius:14px; font-size:14px; font-weight:800; letter-spacing:0.8px; text-transform:uppercase; cursor:pointer; box-shadow:0 12px 24px -6px rgba(154,116,44,0.45);">
                 🛵 Delivery Rendelés
             </button>
-            <button onclick="evaluarFlujoAcceso('szemelyes')" style="flex:1; min-width:190px; padding:16px 24px; background:#f7f4ef; color:#26211d; border:1.5px solid #9a742c; border-radius:14px; font-size:14px; font-weight:800; letter-spacing:0.8px; text-transform:uppercase; cursor:pointer; box-shadow:0 8px 20px -6px rgba(38,33,29,0.1); transition:transform 0.2s ease;">
+            <button onclick="evaluarFlujoAcceso('szemelyes')" style="flex:1; min-width:200px; padding:16px 24px; background:#f7f4ef; color:#26211d; border:1.5px solid #9a742c; border-radius:14px; font-size:14px; font-weight:800; letter-spacing:0.8px; text-transform:uppercase; cursor:pointer; box-shadow:0 8px 20px -6px rgba(38,33,29,0.1);">
                 🏪 Személyes Átvétel
             </button>
         </div>
 
-        <!-- CARRUSEL CON BORDES SUAVIZADOS (FADE LATERAL) -->
-        <div style="width:100%; max-width:1060px; overflow:hidden; position:relative; -webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);">
+        <div style="width:100%; max-width:1060px; overflow:hidden; position:relative; margin-bottom:48px; -webkit-mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image:linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);">
             <div class="wrapper-carrusel" style="display:flex; gap:15px; width:max-content; animation:rotarCarruselInfinito 28s linear infinite;">
                 <img src="foto.jpg" alt="2NIGHT Pizza 1" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
                 <img src="M.jpg" alt="2NIGHT Pizza 2" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
@@ -859,186 +234,235 @@
                 <img src="pppp.jpg" alt="2NIGHT Pizza 6" style="width:280px; height:185px; object-fit:cover; border-radius:16px; border:1.5px solid rgba(154,116,44,0.35);">
             </div>
         </div>
-    </div>
 
-<!-- BLOQUE_11_DE_20 (MEJORADO - ESTILO CLARO Y ELEGANTE) -->
-        <!-- PANEL DE AUTENTICACIÓN PREMIUM Y ELEGANTE -->
-<div id="s-login" class="sc" style="display:none; max-width: 420px; margin: 45px auto; padding: 0 20px; box-sizing: border-box;">
-    <div class="b-contenido" style="background: rgba(255, 255, 255, 0.95) !important; padding: 42px 32px !important; border-radius: 22px !important; border: 1px solid rgba(184, 134, 11, 0.35) !important; backdrop-filter: blur(16px) !important; -webkit-backdrop-filter: blur(16px) !important; box-shadow: 0 20px 45px -15px rgba(15, 23, 42, 0.14) !important; width: 100%; box-sizing: border-box;">
-        
-        <!-- TÍTULO PREMIUM CON TIPOGRAFÍA ESTILIZADA -->
-        <h2 id="supaCardTitle" style="font-family: 'Playfair Display', Georgia, serif !important; text-align: center !important; width: 100%; font-size: 26px !important; font-weight: 800 !important; color: #1e293b !important; letter-spacing: 0.5px !important; margin-bottom: 28px !important; text-transform: uppercase !important;">Vásárlói Belépés</h2>
-        
-        <div class="form-kosar" id="supaForm" style="display: flex; flex-direction: column; width: 100%;">
-            
-            <!-- CAMPO E-MAIL -->
-            <label style="display: block; margin-bottom: 8px; color: #64748b !important; font-size: 11px !important; font-weight: 700 !important; text-transform: uppercase !important; letter-spacing: 1px !important; text-align: left;">E-mail cím</label>
-            <input type="email" id="supaEmail" placeholder="name@example.com" autocomplete="email" required style="width: 100%; padding: 14px 16px; margin-bottom: 22px; border: 1.5px solid rgba(15, 23, 42, 0.12) !important; border-radius: 12px !important; background: #faf9f6 !important; color: #1e293b !important; font-size: 15px !important; outline: none; box-sizing: border-box; transition: all 0.2s ease-in-out;">
-            
-            <!-- CAMPO PASSWORD -->
-            <label style="display: block; margin-bottom: 8px; color: #64748b !important; font-size: 11px !important; font-weight: 700 !important; text-transform: uppercase !important; letter-spacing: 1px !important; text-align: left;">Jelszó</label>
-            <input type="password" id="supaPassword" placeholder="••••••••" autocomplete="current-password" required style="width: 100%; padding: 14px 16px; margin-bottom: 26px; border: 1.5px solid rgba(15, 23, 42, 0.12) !important; border-radius: 12px !important; background: #faf9f6 !important; color: #1e293b !important; font-size: 15px !important; outline: none; box-sizing: border-box; transition: all 0.2s ease-in-out;">
-            
-            <!-- BOTÓN ACCIÓN PRINCIPAL (DORADO CHAMPÁN) -->
-            <button id="btnSupaPrimary" style="width: 100%; padding: 15px; background: #b8860b !important; color: #ffffff !important; font-weight: 700 !important; font-size: 14px !important; text-transform: uppercase !important; letter-spacing: 1.2px !important; border: none !important; border-radius: 12px !important; cursor: pointer !important; transition: all 0.2s ease-in-out; box-shadow: 0 8px 20px -4px rgba(184, 134, 11, 0.35) !important;">Belépés</button>
-            
-            <!-- BOTÓN CONMUTADOR DE MODO (MINIMALISTA) -->
-            <button id="btnSupaToggle" style="width: 100%; padding: 12px; margin-top: 14px; background: transparent !important; color: #64748b !important; border: none !important; cursor: pointer !important; font-weight: 600 !important; font-size: 13px !important; transition: color 0.2s ease;">Nincs még fiókod? Regisztrálj</button>
-            
-            <div id="supaStatusMessage" class="msg-supabase" style="margin-top: 15px; border-radius: 12px;"></div>
+<!-- BLOQUE_11_DE_35 -->
+        <div style="width:100%; max-width:1040px; margin-bottom:14px; text-align:center;">
+            <h2 style="font-family:'Playfair Display',Georgia,serif; color:#26211d; font-size:1.65rem; margin:0 0 20px 0;">Így működik / Miért a 2NIGHT?</h2>
         </div>
-    </div>
-</div>
-<!-- BLOQUE_12_DE_20 | TIENDA CON BUSCADOR Y FILTROS RÁPIDOS -->
-<div id="s-tienda" class="sc" style="display:none; max-width: 100%; margin: 20px 0; width: 100% !important;">
-    <div class="b-contenido" style="max-width:1200px; width:100%; margin: 0 auto; background: transparent !important; border: none !important; box-shadow: none !important; padding: 0 !important;">
-        
-        <!-- BUSCADOR -->
-        <div style="max-width: 520px; margin: 10px auto 14px auto; padding: 0 15px;">
-            <input type="text" id="buscadorProductos" onkeyup="filtrarProductosEnVivo()" placeholder="🔍 Keresés név vagy feltét alapján (pl. sonka, csípős, sajt)..." 
-            style="width: 100%; padding: 13px 20px; border-radius: 30px; border: 1.5px solid rgba(154, 116, 44, 0.45); background: #f7f4ef; color: #26211d; font-size: 14px; outline: none; box-shadow: 0 6px 18px rgba(38, 33, 29, 0.08);">
-        </div>
-
-        <!-- PÍLDORAS DE FILTRO RÁPIDO POR INGREDIENTE -->
-        <div style="display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin:0 auto 20px auto; padding:0 15px;">
-            <button onclick="aplicarFiltroRapido('')" style="padding:6px 14px; border-radius:20px; border:1px solid #9a742c; background:#f7f4ef; color:#26211d; font-size:12px; font-weight:700; cursor:pointer;">Összes</button>
-            <button onclick="aplicarFiltroRapido('csípős|erős|jalapeno|pepperoni')" style="padding:6px 14px; border-radius:20px; border:1px solid rgba(154,116,44,0.35); background:#f7f4ef; color:#5e554d; font-size:12px; font-weight:700; cursor:pointer;">🌶️ Csípős</button>
-            <button onclick="aplicarFiltroRapido('sajt|gorgonzola|camembert|feta|juhtúró')" style="padding:6px 14px; border-radius:20px; border:1px solid rgba(154,116,44,0.35); background:#f7f4ef; color:#5e554d; font-size:12px; font-weight:700; cursor:pointer;">🧀 Sajtos</button>
-            <button onclick="aplicarFiltroRapido('sonka|bacon|szalámi|kolbász|csirke')" style="padding:6px 14px; border-radius:20px; border:1px solid rgba(154,116,44,0.35); background:#f7f4ef; color:#5e554d; font-size:12px; font-weight:700; cursor:pointer;">🥓 Húsos</button>
-            <button onclick="aplicarFiltroRapido('vegetarian|madona|brokkoli|padlizsán')" style="padding:6px 14px; border-radius:20px; border:1px solid rgba(154,116,44,0.35); background:#f7f4ef; color:#5e554d; font-size:12px; font-weight:700; cursor:pointer;">🌱 Vegetáriánus</button>
-        </div>
-
-        <!-- PESTAÑAS DE TAMAÑOS Y CATEGORÍAS -->
-        <div class="tabs-productos" style="display: flex !important; justify-content: center !important; flex-wrap: wrap !important; gap: 10px !important; margin: 10px auto 25px auto !important; width: 100% !important; padding: 0 15px !important;">
-            <button class="tab-btn active" id="tab-pizzas30" onclick="cambiarTab('pizzas30')">🍕 Pizzák (30cm)</button>
-            <button class="tab-btn" id="tab-pizzas32" onclick="cambiarTab('pizzas32')">🍕 Pizzák (32cm)</button>
-            <button class="tab-btn" id="tab-pizzas36" onclick="cambiarTab('pizzas36')">🍕 Pizzák (36cm)</button>
-            <button class="tab-btn" id="tab-pizzas46" onclick="cambiarTab('pizzas46')">🍕 Pizzák (46cm)</button>
-            <button class="tab-btn" id="tab-edito" onclick="cambiarTab('edito')">🥤 Üdítők</button>
-            <button class="tab-btn" id="tab-etelek" onclick="cambiarTab('etelek')">🍝 Ételek</button>
-            <button class="tab-btn" id="tab-deszertek" onclick="cambiarTab('deszertek')">🍰 Deszertek</button>
-        </div>
-
-        <div id="cat-pizzas30" class="tab-content active"></div>
-        <div id="cat-pizzas32" class="tab-content"></div>
-        <div id="cat-pizzas36" class="tab-content"></div>
-        <div id="cat-pizzas46" class="tab-content"></div>
-
-<!-- BLOQUE_13_DE_20 | COMPLETO -->
-                <div id="cat-edito" class="tab-content"></div>
-
-                <div id="cat-etelek" class="tab-content">
-                    <div class="producto-card"><div class="producto-info"><h3>Lasagne</h3><p>Kemencében sült tészta hússal.</p><div class="producto-meta"><span class="producto-precio">3200 Ft</span><button class="btn-nyito-extras-basilico" data-name="Lasagne" data-price="3200">+</button></div></div></div>
-                    <div class="producto-card"><div class="producto-info"><h3>Spaghetti Carbonara</h3><p>Tejszínes tészta ropogós baconnel és sajttal.</p><div class="producto-meta"><span class="producto-precio">2900 Ft</span><button class="btn-nyito-extras-basilico" data-name="Spaghetti Carbonara" data-price="2900">+</button></div></div></div>
-                </div>
-
-                <div id="cat-deszertek" class="tab-content">
-                    <div class="producto-card"><div class="producto-info"><h3>Tiramisu</h3><p>Eredeti olasz házi recept.</p><div class="producto-meta"><span class="producto-precio">1450 Ft</span><button class="btn-nyito-extras-basilico" data-name="Tiramisu" data-price="1450">+</button></div></div></div>
-                    <div class="producto-card"><div class="producto-info"><h3>Panna Cotta</h3><p>Tejszínes desszert erdei gyümölcs öntettel.</p><div class="producto-meta"><span class="producto-precio">1350 Ft</span><button class="btn-nyito-extras-basilico" data-name="Panna Cotta" data-price="1350">+</button></div></div></div>
-                </div>
+        <div style="width:100%; max-width:1040px; display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:18px; margin-bottom:36px;">
+            <div style="background:rgba(247,244,239,0.92); border:1px solid rgba(154,116,44,0.25); border-radius:18px; padding:24px; text-align:center; box-shadow:0 10px 25px -10px rgba(38,33,29,0.1);">
+                <div style="font-size:28px; margin-bottom:8px;">🍕</div>
+                <h3 style="font-family:'Playfair Display',serif; color:#26211d; font-size:1.15rem; margin:0 0 6px 0;">1. Válassz méretet és feltéteket</h3>
+                <p style="color:#5e554d; font-size:0.88rem; line-height:1.5; margin:0;">30, 32, 36 vagy 46 cm-es pizzák, vagy saját 5 kívánság pizza.</p>
             </div>
-            <button class="btn-flotante-kosar" id="btnIrAlCarrito">Kosár megtekintése</button>
+            <div style="background:rgba(247,244,239,0.92); border:1px solid rgba(154,116,44,0.25); border-radius:18px; padding:24px; text-align:center; box-shadow:0 10px 25px -10px rgba(38,33,29,0.1);">
+                <div style="font-size:28px; margin-bottom:8px;">🔥</div>
+                <h3 style="font-family:'Playfair Display',serif; color:#26211d; font-size:1.15rem; margin:0 0 6px 0;">2. Frissen kemencében sütjük</h3>
+                <p style="color:#5e554d; font-size:0.88rem; line-height:1.5; margin:0;">Minden rendelést friss tésztából és válogatott alapanyagokból sütünk.</p>
+            </div>
+            <div style="background:rgba(247,244,239,0.92); border:1px solid rgba(154,116,44,0.25); border-radius:18px; padding:24px; text-align:center; box-shadow:0 10px 25px -10px rgba(38,33,29,0.1);">
+                <div style="font-size:28px; margin-bottom:8px;">🚀</div>
+                <h3 style="font-family:'Playfair Display',serif; color:#26211d; font-size:1.15rem; margin:0 0 6px 0;">3. Éjszakai gyors kiszállítás</h3>
+                <p style="color:#5e554d; font-size:0.88rem; line-height:1.5; margin:0;">Hajnali 4 óráig forrón az ajtódig szállítjuk vagy átveheted személyesen.</p>
+            </div>
         </div>
 
-<!-- BLOQUE_14_DE_20 (MEJORADO - ESTILO CLARO Y ELEGANTE) -->
-        <div id="s-ventana-carrito" class="sc" style="display:none; max-width: 640px;">
-    <div class="b-contenido" style="max-width:600px; width:100%; margin:0 auto;">
-        <div style="text-align: left; margin-bottom: 1.2rem;">
-            <button onclick="regresarAProductos()" style="background: #ffffff; color: #b8860b; border: 1.5px solid #b8860b; padding: 0.55rem 1.1rem; border-radius: 10px; font-weight: 700; cursor: pointer; transition: all 0.2s ease;">&larr; Vissza a termékekhez</button>
-        </div>
-        <div style="background: #faf9f6; padding: 2rem 1.75rem; border-radius: 16px; border: 1px solid rgba(184, 134, 11, 0.25);">
-            <h2 style="font-family: 'Playfair Display', Georgia, serif; text-align:center; margin-top:0; color: #1e293b; font-weight: 800; letter-spacing: 0.5px;">🛒 RENDELÉSI KOSÁR</h2>
-            <div id="itCar" style="margin: 1.5rem 0; color: #64748b; font-size: 1rem; text-align: center;">A kosár üres.</div>
-            
-            <label style="display:block !important; margin-top:14px !important; font-size:12px !important; font-weight:700 !important; color:#64748b !important; text-transform: uppercase !important; letter-spacing: 0.8px !important; text-align:left !important;">Kuponkód:</label>
-            <div class="bloque-kupon">
-                <input type="text" id="inpKupon" placeholder="KÓD..." autocomplete="off" style="flex: 1; padding: 12px 14px; background: #ffffff; border: 1.5px solid rgba(15, 23, 42, 0.14); color: #b8860b; font-size: 15px; font-weight: 700; border-radius: 10px; text-transform: uppercase; outline: none;">
-                <button class="btn-kupon" id="btnAplicarKupon" style="padding: 0 20px; background: #1e293b; color: #ffffff; font-weight: 700; border: none; border-radius: 10px; cursor: pointer;">Aktivál</button>
+        <div id="tarjetaOfertaPortada" style="width:100%; max-width:1040px; background:linear-gradient(135deg, #26211d 0%, #3a312a 100%); border:1.5px solid #9a742c; border-radius:20px; padding:24px 28px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; box-shadow:0 18px 35px -12px rgba(38,33,29,0.28); box-sizing:border-box;">
+            <div style="text-align:left; flex:1; min-width:240px;">
+                <span id="ofertaPortadaBadge" style="color:#e0c078; font-size:11px; font-weight:800; letter-spacing:2px; text-transform:uppercase;">Éjszakai Különleges Ajánlat</span>
+                <h3 id="ofertaPortadaTitulo" style="font-family:'Playfair Display',serif; color:#ffffff; font-size:1.38rem; margin:5px 0;">10% kedvezmény minden éjszakai rendelésre!</h3>
+                <p id="ofertaPortadaDesc" style="color:#d6cec4; font-size:0.88rem; margin:0;">Érvényes minden 30, 32, 36 és 46 cm-es kézműves pizzára a készlet erejéig.</p>
             </div>
-
-            <h3 style="border-top: 1px solid rgba(15, 23, 42, 0.08); padding-top: 1.1rem; text-align: left; color: #1e293b; font-weight: 800; font-size: 1.25rem;">Összesen: <span id="tp" style="color: #b8860b;">0</span> Ft</h3>
-
-            <div style="margin: 1.5rem 0 1rem 0; text-align: left;">
-                <label style="display:block; margin-bottom:8px; color:#1e293b; font-weight:700; font-size: 13px;">Átvétel módja (Kötelező):</label>
-                <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
-                    <button type="button" id="btnModoDelivery" onclick="definirEnvioFinal('delivery')" style="padding:0.85rem; background: #ffffff; color: #1e293b; font-weight:700; font-size: 12px; border: 1.5px solid rgba(184, 134, 11, 0.45); border-radius: 10px; cursor:pointer; text-transform:uppercase; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);">Délibáb (Szállítás)</button>
-                    <button type="button" id="btnModoPickup" onclick="definirEnvioFinal('szemelyes')" style="padding:0.85rem; background: #ffffff; color: #1e293b; font-weight:700; font-size: 12px; border: 1.5px solid rgba(184, 134, 11, 0.45); border-radius: 10px; cursor:pointer; text-transform:uppercase; box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);">Személyes átvétel</button>
-                </div>
-            </div>
-
-            <div class="form-kosar" style="margin-top:1.5rem;">
-                <label>Vásárló:</label>
-                <input type="text" id="inpNev" readonly style="background: #f1f5f9; color: #64748b; border-color: rgba(15, 23, 42, 0.08);">
-
-                <!-- CAMPO LIBERADO: Se eliminó 'readonly' y se agregó un placeholder indicativo -->
-                <label>Cím / Átvételi Mód:</label>
-                <input type="text" id="inpCim" placeholder="Írja ide a szállítási címet..." required style="background: #ffffff;">
-
-                <label style="color: #1e293b; font-weight: 700;">Telefonszám (Kötelező):</label>
-                <!-- input optimizado: solo permite números, signos + y restringe la longitud -->
-                <input type="tel" id="inpTel" placeholder="+36301234567" required maxlength="15" oninput="this.value = this.value.replace(/[^0-9+]/g, '');" style="background: #ffffff; border: 1.5px solid #b8860b;">
-
-                <div style="margin-top:0.5rem; text-align:left;">
-                    <label style="display:block; margin-bottom:6px; color:#64748b; font-weight:700;">Megjegyzés a rendeléshez (opcionális):</label>
-                    <textarea id="inpMegjegyzes" placeholder="Írd ide a megjegyzést..." rows="3" style="width:100%; padding:0.75rem; background:#ffffff !important; color:#1e293b !important; border: 1.5px solid rgba(15, 23, 42, 0.14); border-radius: 12px; resize:vertical; font-family:inherit; box-sizing:border-box; font-size:14px; font-weight:500; outline: none;"></textarea>
-                </div>
-                <button id="be" type="button" onclick="event.preventDefault(); ejecutarEnvioFinal();" style="width:100%; padding:1rem; margin-top:1.25rem; background:#b8860b; color:#ffffff; font-weight:700; font-size: 14px; letter-spacing: 1px; border:none; border-radius:12px; cursor:pointer; text-transform: uppercase; box-shadow: 0 8px 20px -4px rgba(184, 134, 11, 0.4);">Rendelés elküldése</button>
+            <div style="background:rgba(247,244,239,0.12); border:1px solid #9a742c; color:#e0c078; padding:12px 22px; border-radius:12px; font-size:13px; font-weight:800; letter-spacing:1.2px; text-transform:uppercase; user-select:none;">
+                🌙 <span id="ofertaPortadaEtiqueta">Aktív Ajánlat</span>
             </div>
         </div>
     </div>
-</div>
 
-       <!-- 🛠️ ENVOLTORIO DE SEGURIDAD PARA RESPALDAR CUALQUIER DIV ABIERTO PREVIO -->
-</div></div></div></div>
-
-<div id="s-cont" class="sc" style="display: none !important; visibility: hidden;">
-    <div class="b-contenido" style="display: block !important;">
-        <h2 style="font-family: 'Playfair Display', Georgia, serif !important; text-align: center !important; width: 100% !important; color: #1e293b !important; font-weight: 800 !important; margin-bottom: 22px !important; text-transform: uppercase;">KAPCSOLAT</h2>
-        <div class="ci" style="text-align: center !important; width: 100% !important;">
-            <p style="text-align: center !important; font-size: 1.15rem !important; margin-top: 1rem !important; color: #1e293b !important; font-weight: 600 !important;">
-                📧 E-mail: <a href="mailto:ciao@pestabudapest.hu" style="color: #b8860b !important; text-decoration: none !important; font-weight: 700 !important;">ciao@pestabudapest.hu</a>
-            </p>
-            <p style="text-align: center !important; font-size: 1.15rem !important; margin-top: 12px !important; color: #1e293b !important; font-weight: 600 !important;">
-                📞 Telefon: <span style="color: #b8860b !important; font-weight: 700 !important;">(06 1) 781 0538</span>
+<!-- BLOQUE_12_DE_35 -->
+    <div id="s-login" class="sc" style="display:none;">
+        <div class="b-contenido">
+            <span class="btn-cerrar-ventana" onclick="ocultarTodasLasSecciones(); const vp=document.getElementById('vp'); if(vp){vp.style.setProperty('display','flex','important');}">&times;</span>
+            <h2 id="loginTitulo" style="font-family:'Playfair Display',serif; color:#9a742c; margin-bottom:6px;">Bejelentkezés</h2>
+            <p id="loginSub" style="font-size:0.9rem; color:#5e554d; margin-bottom:18px;">Lépjen be a rendelés megkezdéséhez</p>
+            <input type="email" id="logEmail" placeholder="E-mail cím">
+            <input type="password" id="logPass" placeholder="Jelszó">
+            <button id="btnAccionAuth" class="btn-d" style="margin-bottom:12px;">Belépés</button>
+            <p style="font-size:0.85rem; color:#5e554d;">
+                <span id="txtSwitchAuth">Még nincs fiókja?</span> 
+                <a href="javascript:void(0)" id="lnkSwitchAuth" style="color:#9a742c; font-weight:700;">Regisztráció</a>
             </p>
         </div>
     </div>
-</div>
 
-</main>
-<!-- BLOQUE_16_DE_20 | INCISO_1_DE_2: FOOTER LEGAL, MODALES LEGALES Y AVISO DE COOKIES -->
+<!-- BLOQUE_13_DE_35 -->
+    <div id="s-tienda" class="sc" style="display:none; max-width: 100%; margin: 15px 0 30px 0; width: 100% !important;">
+        <div class="b-contenido" style="max-width:1200px; width:100%; margin: 0 auto; background: transparent !important; border: none !important; box-shadow: none !important; padding: 0 !important;">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; max-width:1160px; margin:0 auto 16px auto; padding:0 15px;">
+                <button onclick="ocultarTodasLasSecciones(); const vp=document.getElementById('vp'); if(vp){vp.style.setProperty('display','flex','important');}" style="background:#f7f4ef; color:#26211d; border:1px solid rgba(154,116,44,0.4); padding:8px 16px; border-radius:10px; font-size:13px; font-weight:700; cursor:pointer;">
+                    ← Vissza a főoldalra
+                </button>
+                <span id="contadorResultadosTienda" style="font-size:12.5px; font-weight:700; color:#5e554d; background:rgba(247,244,239,0.9); padding:6px 14px; border-radius:20px; border:1px solid rgba(154,116,44,0.25);">
+                    🍕 32 termék megjelenítve
+                </span>
+            </div>
+
+            <div style="max-width: 520px; margin: 6px auto 14px auto; padding: 0 15px;">
+                <input type="text" id="buscadorProductos" onkeyup="filtrarProductosEnVivo()" placeholder="🔍 Keresés név vagy feltét alapján (pl. sonka, csípős, sajt)..." 
+                style="width: 100%; padding: 13px 20px; border-radius: 30px; border: 1.5px solid rgba(154, 116, 44, 0.45); background: #f7f4ef; color: #26211d; font-size: 14px; outline: none; box-shadow: 0 6px 18px rgba(38, 33, 29, 0.08);">
+            </div>
+
+            <div class="ocultar-en-movil" style="display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin:0 auto 20px auto; padding:0 15px;">
+                <button onclick="aplicarFiltroRapido('')" style="padding:6px 14px; border-radius:20px; border:1px solid #9a742c; background:#f7f4ef; color:#26211d; font-size:12px; font-weight:700; cursor:pointer;">Összes</button>
+                <button onclick="aplicarFiltroRapido('csípős|erős|jalapeno|pepperoni')" style="padding:6px 14px; border-radius:20px; border:1px solid rgba(154,116,44,0.35); background:#f7f4ef; color:#5e554d; font-size:12px; font-weight:700; cursor:pointer;">🌶️ Csípős</button>
+                <button onclick="aplicarFiltroRapido('sajt|gorgonzola|camembert|feta|juhtúró')" style="padding:6px 14px; border-radius:20px; border:1px solid rgba(154,116,44,0.35); background:#f7f4ef; color:#5e554d; font-size:12px; font-weight:700; cursor:pointer;">🧀 Sajtos</button>
+                <button onclick="aplicarFiltroRapido('sonka|bacon|szalámi|kolbász|csirke')" style="padding:6px 14px; border-radius:20px; border:1px solid rgba(154,116,44,0.35); background:#f7f4ef; color:#5e554d; font-size:12px; font-weight:700; cursor:pointer;">🥓 Húsos</button>
+                <button onclick="aplicarFiltroRapido('vegetarian|madona|brokkoli|padlizsán')" style="padding:6px 14px; border-radius:20px; border:1px solid rgba(154,116,44,0.35); background:#f7f4ef; color:#5e554d; font-size:12px; font-weight:700; cursor:pointer;">🌱 Vegetáriánus</button>
+            </div>
+
+            <div class="tabs-productos ocultar-en-movil" style="display: flex !important; justify-content: center !important; flex-wrap: wrap !important; gap: 10px !important; margin: 10px auto 25px auto !important; width: 100% !important; padding: 0 15px !important;">
+                <button class="tab-btn active" id="tab-pizzas30" onclick="cambiarTab('pizzas30')">🍕 Pizzák (30cm)</button>
+                <button class="tab-btn" id="tab-pizzas32" onclick="cambiarTab('pizzas32')">🍕 Pizzák (32cm)</button>
+                <button class="tab-btn" id="tab-pizzas36" onclick="cambiarTab('pizzas36')">🍕 Pizzák (36cm)</button>
+                <button class="tab-btn" id="tab-pizzas46" onclick="cambiarTab('pizzas46')">🍕 Pizzák (46cm)</button>
+                <button class="tab-btn" id="tab-edito" onclick="cambiarTab('edito')">🥤 Üdítők</button>
+                <button class="tab-btn" id="tab-etelek" onclick="cambiarTab('etelek')">🍝 Ételek</button>
+                <button class="tab-btn" id="tab-deszertek" onclick="cambiarTab('deszertek')">🍰 Deszertek</button>
+            </div>
+
+            <div id="cat-pizzas30" class="tab-content active"></div>
+            <div id="cat-pizzas32" class="tab-content"></div>
+            <div id="cat-pizzas36" class="tab-content"></div>
+            <div id="cat-pizzas46" class="tab-content"></div>
+
+<!-- BLOQUE_14_DE_35 -->
+            <div id="cat-edito" class="tab-content"></div>
+
+            <div id="cat-etelek" class="tab-content">
+                <div class="producto-card" data-search="lasagne kemencében sült tészta hússal">
+                    <img src="imagen/lasagne.jpg" onerror="this.onerror=null; this.src='pppp.jpg';" class="producto-card-img" alt="Lasagne">
+                    <div class="producto-info">
+                        <h3>Lasagne</h3>
+                        <p>Kemencében sült tészta hússal, besamel mártással és olvasztott sajttal.</p>
+                        <div class="producto-meta">
+                            <span class="producto-precio">3 200 Ft</span>
+                            <button class="btn-nyito-extras-basilico" data-name="Lasagne" data-price="3200">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="producto-card" data-search="spaghetti carbonara tejszínes tészta bacon">
+                    <img src="imagen/carbonara.jpg" onerror="this.onerror=null; this.src='foto.jpg';" class="producto-card-img" alt="Spaghetti Carbonara">
+                    <div class="producto-info">
+                        <h3>Spaghetti Carbonara</h3>
+                        <p>Tejszínes tészta ropogós baconnel és sajttal.</p>
+                        <div class="producto-meta">
+                            <span class="producto-precio">2 900 Ft</span>
+                            <button class="btn-nyito-extras-basilico" data-name="Spaghetti Carbonara" data-price="2900">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="cat-deszertek" class="tab-content">
+                <div class="producto-card" data-search="tiramisu eredeti olasz házi recept">
+                    <img src="imagen/tiramisu.jpg" onerror="this.onerror=null; this.src='M.jpg';" class="producto-card-img" alt="Tiramisu">
+                    <div class="producto-info">
+                        <h3>Tiramisu</h3>
+                        <p>Eredeti olasz házi recept.</p>
+                        <div class="producto-meta">
+                            <span class="producto-precio">1 450 Ft</span>
+                            <button class="btn-nyito-extras-basilico" data-name="Tiramisu" data-price="1450">+</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="producto-card" data-search="panna cotta tejszínes desszert erdei gyümölcs">
+                    <img src="imagen/pannacotta.jpg" onerror="this.onerror=null; this.src='pppp.jpg';" class="producto-card-img" alt="Panna Cotta">
+                    <div class="producto-info">
+                        <h3>Panna Cotta</h3>
+                        <p>Tejszínes desszert erdei gyümölcs öntettel.</p>
+                        <div class="producto-meta">
+                            <span class="producto-precio">1 350 Ft</span>
+                            <button class="btn-nyito-extras-basilico" data-name="Panna Cotta" data-price="1350">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="btn-flotante-kosar" id="btnIrAlCarrito">Kosár megtekintése</button>
+    </div>
+
+<!-- BLOQUE_15_DE_35 -->
+    <div id="s-ventana-carrito" class="sc" style="display:none;">
+        <div class="b-contenido">
+            <span class="btn-cerrar-ventana" onclick="regresarAProductos()">&times;</span>
+            <h2 style="font-size:1.5rem; margin-bottom:14px; text-transform:uppercase;">Kosár</h2>
+            
+            <div style="background:#f7f4ef; border:1px solid rgba(154,116,44,0.3); border-radius:12px; padding:12px 14px; margin-bottom:16px; text-align:left;">
+                <div id="txtEnvioGratisProgreso" style="font-size:12.5px; font-weight:700; color:#26211d; margin-bottom:6px;">
+                    🚚 Ingyenes kiszállítás 8 000 Ft felett!
+                </div>
+                <div style="width:100%; height:8px; background:rgba(38,33,29,0.1); border-radius:10px; overflow:hidden;">
+                    <div id="barraEnvioGratisFill" style="width:0%; height:100%; background:#9a742c; transition:width 0.35s ease;"></div>
+                </div>
+            </div>
+
+            <div class="caja-cart">
+                <div id="itCar" style="font-size:0.9rem; color:#5e554d; margin-bottom:15px;">A kosár üres.</div>
+                
+                <div class="kupon-container" style="display: flex; gap: 8px; margin-top: 15px; margin-bottom: 12px; border-top: 1px solid rgba(38,33,29,0.1); padding-top: 15px;">
+                    <input type="text" id="inpKupon" placeholder="Kuponkód megadása..." style="margin:0; flex: 1; text-transform: uppercase; font-weight: bold; color: #9a742c;">
+                    <button id="btnAplicarKupon" class="btn-d" style="width: auto; padding: 0 18px; margin: 0; font-size: 0.85rem; background: #26211d !important;">Beváltás</button>
+                </div>
+
+                <div id="resumenAhorroCarrito" style="display:none; font-size:12.5px; font-weight:700; color:#047857; background:#ecfdf5; padding:8px 12px; border-radius:8px; margin-bottom:10px; text-align:right;"></div>
+
+                <div style="border-top:1px solid rgba(38,33,29,0.1); padding-top:10px; text-align:right; font-weight:bold; font-size:1.15rem; color:#9a742c;">Végösszeg: <span id="tp">0</span> Ft</div>
+            </div>
+
+            <div style="display:flex; gap:10px; margin:16px 0 12px 0;">
+                <button id="btnModoDelivery" onclick="definirEnvioFinal('delivery')" style="flex:1; padding:11px; border-radius:10px; border:1.5px solid #9a742c; background:#ffffff; color:#26211d; font-weight:700; font-size:13px; cursor:pointer;">🛵 Kiszállítás</button>
+                <button id="btnModoPickup" onclick="definirEnvioFinal('pickup')" style="flex:1; padding:11px; border-radius:10px; border:1.5px solid #9a742c; background:#ffffff; color:#26211d; font-weight:700; font-size:13px; cursor:pointer;">🏪 Személyes átvétel</button>
+            </div>
+
+            <input type="text" id="inpNev" placeholder="Név / E-mail">
+            <input type="text" id="inpCim" placeholder="Szállítási cím (Utca, házszám, emelet...)">
+            <input type="tel" id="inpTel" placeholder="Telefonszám (pl. +36301234567)">
+            <textarea id="inpMegjegyzes" rows="2" placeholder="Megjegyzés a futárnak / konyhának (opcionális)..."></textarea>
+            <button onclick="ejecutarEnvioFinal()" class="btn-d">Rendelés Elküldése</button>
+        </div>
+    </div>
+<!-- BLOQUE_16_DE_35 -->
+    <div id="s-cont" class="sc" style="display:none;">
+        <div class="b-contenido">
+            <span class="btn-cerrar-ventana" onclick="ocultarTodasLasSecciones(); const vp=document.getElementById('vp'); if(vp){vp.style.setProperty('display','flex','important');}">&times;</span>
+            <h2 style="font-family:'Playfair Display',serif; color:#9a742c; margin-bottom:12px;">Kapcsolat</h2>
+            <p style="font-size:0.95rem; color:#26211d; line-height:1.7; margin-bottom:14px;">
+                <strong>📍 Cím:</strong> 1085 Budapest, Kőfaragó u. 15.<br>
+                <strong>📞 Telefon:</strong> (06 1) 781 0538<br>
+                <strong>✉️ E-mail:</strong> ciao@pestabudapest.hu<br>
+                <strong>🌙 Nyitvatartás:</strong> Hétfő – Vasárnap: 18:00 – 04:00
+            </p>
+        </div>
+    </div>
+
     <div class="pesta-footer-transparente" style="padding-top: 24px !important; margin-top: 30px !important; background: rgba(246, 242, 236, 0.85) !important; border-top: 1px solid rgba(154, 116, 44, 0.35) !important;">
-        <div class="footer-legal-propio" style="margin-top: 10px !important; padding-top: 10px !important; border-top: none !important; position: relative !important; box-sizing: border-box !important; text-align: center !important; width: 100% !important; padding-bottom: 45px !important;">
-            <p style="margin: 0 0 16px 0 !important; color: #26211d !important; font-size: 0.98rem !important; font-weight: 600 !important; line-height: 1.6;">
+        <div class="footer-legal-propio" style="margin-top: 10px !important; padding-top: 10px !important; text-align: center !important; width: 100% !important; padding-bottom: 45px !important;">
+            <p style="margin: 0 0 16px 0 !important; color: #26211d !important; font-size: 0.95rem !important; font-weight: 600 !important; line-height: 1.6;">
                 © 2026 2NIGHT Pizzéria. Minden jog fenntartva. &nbsp;|&nbsp; 
                 <a href="javascript:void(0)" onclick="abrirModalLegal('impresszum')" style="color: #9a742c !important; text-decoration: underline !important; font-weight: 700;">Impresszum</a> &nbsp;|&nbsp; 
                 <a href="javascript:void(0)" onclick="abrirModalLegal('adatkezeles')" style="color: #9a742c !important; text-decoration: underline !important; font-weight: 700;">Adatkezelés</a> &nbsp;|&nbsp;
                 <a href="javascript:void(0)" onclick="mostrarBannerCookies()" style="color: #9a742c !important; text-decoration: underline !important; font-weight: 700;">Süti (Cookie) beállítások</a>
             </p>
-            
             <a href="https://google.com" target="_blank" class="btn-velemenyek-fijo-derecha" style="margin-top: 5px !important; display: inline-flex !important; margin-bottom: 18px !important; background: #9a742c !important;">★ Vélemények</a>
-            
             <div style="width: 70px; height: 1.5px; background: rgba(154, 116, 44, 0.4); margin: 0 auto; border-radius: 2px;"></div>
         </div>
     </div>
-
-    <!-- MODAL DE EXTRAS (SE MANTIENE INTACTO CON ESTILO PERGAMINO) -->
+<!-- BLOQUE_17_DE_35 -->
     <div id="pestaModalExtrasIndependiente" class="pesta-modal-extras-independiente" onclick="if(event.target === this) this.style.setProperty('display', 'none', 'important');">
-        <div class="caja-extras-dinamica" style="background: #f7f4ef !important; border: 1.5px solid #9a742c !important;">
-            <span onclick="event.stopPropagation(); document.getElementById('pestaModalExtrasIndependiente').style.setProperty('display', 'none', 'important');" style="position: absolute !important; top: 12px !important; right: 16px !important; color: #5e554d; font-size: 1.8rem; cursor: pointer; font-weight: 400; line-height: 1;">&times;</span>
-            <h3 id="txtNombrePizzaModal" class="titulo-pizza-modal" style="color: #9a742c !important;">Pizza</h3>
+        <div class="caja-extras-dinamica">
+            <span onclick="event.stopPropagation(); document.getElementById('pestaModalExtrasIndependiente').style.setProperty('display', 'none', 'important');" style="position: absolute !important; top: 12px !important; right: 16px !important; color: #5e554d; font-size: 1.8rem; cursor: pointer; line-height: 1;">&times;</span>
+            <h3 id="txtNombrePizzaModal" class="titulo-pizza-modal">Pizza</h3>
             <p style="text-align: center; color: #5e554d; font-size: 0.88rem; margin-top: 0; margin-bottom: 20px;">Válasszon extra feltéteket ehhez a termékhez:</p>
             <div id="contenedorListaExtrasDinamicos" style="max-height: 240px; overflow-y: auto; margin-bottom: 20px;"></div>
             <div style="border-top: 1px solid rgba(38, 33, 29, 0.1); padding-top: 16px; display: flex; justify-content: space-between; align-items: center;">
                 <span style="font-size: 1.15rem; font-weight: 800; color: #26211d;">Ár: <span id="txtPrecioPizzaModal" style="color: #9a742c;">0</span> Ft</span>
-                <button onclick="confirmarYAgregarAlCarrito()" style="background: #9a742c; color: #ffffff; border: none; padding: 11px 24px; font-weight: 700; font-size: 13px; letter-spacing: 0.5px; border-radius: 10px; cursor: pointer; text-transform: uppercase; box-shadow: 0 6px 15px -3px rgba(154, 116, 44, 0.35);">Kosárba tesz</button>
+                <button onclick="confirmarYAgregarAlCarrito()" style="background: #9a742c; color: #ffffff; border: none; padding: 11px 24px; font-weight: 700; font-size: 13px; border-radius: 10px; cursor: pointer; text-transform: uppercase;">Kosárba tesz</button>
             </div>
         </div>
     </div>
 
-    <!-- MODAL LEGAL INTERACTIVO (IMPRESSZUM Y ADATKEZELÉS) -->
     <div id="modalLegalOverlay" onclick="if(event.target === this) this.style.display='none'" style="display:none; position:fixed; top:0; left:0; width:100%; height:100vh; background:rgba(38, 33, 29, 0.55); backdrop-filter:blur(8px); z-index:2147483647; align-items:center; justify-content:center; padding:18px; box-sizing:border-box;">
-        <div style="background:#f7f4ef; border:1.5px solid #9a742c; border-radius:20px; width:100%; max-width:520px; max-height:85vh; display:flex; flex-direction:column; padding:28px; box-sizing:border-box; box-shadow:0 25px 50px rgba(0,0,0,0.25); position:relative;">
+        <div style="background:#f7f4ef; border:1.5px solid #9a742c; border-radius:20px; width:100%; max-width:520px; max-height:85vh; display:flex; flex-direction:column; padding:28px; box-sizing:border-box; position:relative;">
             <span onclick="document.getElementById('modalLegalOverlay').style.display='none'" style="position:absolute; top:14px; right:18px; font-size:1.8rem; color:#5e554d; cursor:pointer; line-height:1;">&times;</span>
             <h3 id="tituloModalLegal" style="font-family:'Playfair Display',Georgia,serif; color:#9a742c; font-size:1.45rem; margin:0 0 14px 0; text-transform:uppercase;">Impresszum</h3>
             <div id="contenidoModalLegal" style="overflow-y:auto; color:#26211d; font-size:0.92rem; line-height:1.65; text-align:left; padding-right:6px;"></div>
@@ -1046,7 +470,6 @@
         </div>
     </div>
 
-    <!-- BANNER ELEGANTE DE COOKIES (SÜTI TÁJÉKOZTATÓ) -->
     <div id="bannerCookies2Night" style="display:none; position:fixed; bottom:18px; left:50%; transform:translateX(-50%); width:94%; max-width:680px; background:rgba(247, 244, 239, 0.97); backdrop-filter:blur(16px); border:1.5px solid #9a742c; border-radius:18px; padding:18px 22px; z-index:2147483646; box-shadow:0 20px 40px -10px rgba(38, 33, 29, 0.25); box-sizing:border-box;">
         <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px;">
             <div style="flex:1; min-width:240px; text-align:left;">
@@ -1058,11 +481,11 @@
             </div>
             <div style="display:flex; gap:8px; flex-shrink:0;">
                 <button onclick="aceptarCookies2Night('essential')" style="padding:10px 14px; background:transparent; color:#5e554d; border:1px solid rgba(38,33,29,0.2); border-radius:10px; font-size:12px; font-weight:700; cursor:pointer;">Csak szükségesek</button>
-                <button onclick="aceptarCookies2Night('all')" style="padding:10px 18px; background:#9a742c; color:#ffffff; border:none; border-radius:10px; font-size:12px; font-weight:700; cursor:pointer; box-shadow:0 4px 12px rgba(154,116,44,0.3);">Elfogadom</button>
+                <button onclick="aceptarCookies2Night('all')" style="padding:10px 18px; background:#9a742c; color:#ffffff; border:none; border-radius:10px; font-size:12px; font-weight:700; cursor:pointer;">Elfogadom</button>
             </div>
         </div>
     </div>
-<!-- BLOQUE_16_DE_20 | INCISO_2_DE_2: SCRIPT DE COOKIES Y TEXTOS LEGALES -->
+<!-- BLOQUE_18_DE_35 -->
 <script>
     function abrirModalLegal(tipo) {
         const overlay = document.getElementById('modalLegalOverlay');
@@ -1073,7 +496,7 @@
         if (tipo === 'impresszum') {
             titulo.innerText = "Impresszum";
             cuerpo.innerHTML = `
-                <p><strong>Szolgáltató neve:</strong> 2NIGHT Pizzéria (Basilico Kft.)</p>
+                <p><strong>Szolgáltató neve:</strong> 2NIGHT Pizzéria</p>
                 <p><strong>Székhely és üzlet:</strong> 1085 Budapest, Kőfaragó u. 15.</p>
                 <p><strong>Telefonszám:</strong> (06 1) 781 0538</p>
                 <p><strong>E-mail elérhetőség:</strong> ciao@pestabudapest.hu</p>
@@ -1110,8 +533,7 @@
         }
     });
 </script>
-
-<!-- BLOQUE_17_DE_20 | INCISO_1_DE_4: SUPABASE Y PIZZAS 1 A 16 CON CAMPO IMG -->
+<!-- BLOQUE_19_DE_35 -->
 <script>
     const SUPABASE_URL = "https://supabase.co";
     const SUPABASE_KEY = "sb_publishable_XMm1hlrSBzm8iyLWM1iqCA__qBE79B3";
@@ -1127,9 +549,12 @@
     let tipoDeEnvioSeleccionadoCart = '';
     let OBJETO_PRODUCTO_ACTIVO = { nombre: "", precioBase: 0, precioAcumulado: 0, extras: {}, es5Kivansag: false };
 
-    // AQUÍ PONES EL NOMBRE DE TU FOTO EN CADA PIZZA (Ejemplo: img: "imagen/tu_foto.jpg")
+    function obtenerRutaImagenProducto(idProducto) {
+        return "imagen/" + idProducto + ".jpg";
+    }
+// BLOQUE_20_DE_35
     const CATALOGO_PIZZAS_BASE = [
-        { id: "5kivansag", nombre: "5 kívánság Pizza", alergenos: "", desc: "Rakd össze a saját pizzád! Válassz méretet és 5 feltétet!", p30: 3499, p32: 3999, p36: 6099, p46: 11099, img: "imagen/fondo1.jpg", es5Kivansag: true },
+        { id: "5kivansag", nombre: "5 kívánság Pizza", alergenos: "", desc: "Rakd össze a saját pizzád! Válassz méretet és 5 feltétet!", p30: 3499, p32: 3999, p36: 6099, p46: 11099, img: "imagen/5kivansag.jpg", es5Kivansag: true },
         { id: "amerikai", nombre: "Amerikai pizza", alergenos: "Allergének: 1, 7", desc: "BBQ alap, tejföl, mozzarella, lilahagyma, pritamin paprika, szalámi, pirított csirke csíkok", p30: 3799, p32: 3999, p36: 5799, p46: 10799, img: "imagen/amerikai.jpg" },
         { id: "arizona", nombre: "Arizona Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, gomba, kukorica, sonka", p30: 3699, p32: 3899, p36: 5799, p46: 10799, img: "imagen/arizona.jpg" },
         { id: "bolognai", nombre: "Bolognai Pizza", alergenos: "Allergének: 1, 7", desc: "bolognai ragu, mozzarella, pepperoni paprika", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: "imagen/bolognai.jpg" },
@@ -1145,7 +570,7 @@
         { id: "magyaros", nombre: "Magyaros Pizza", alergenos: "Allergének: 1, 2, 4, 7", desc: "paradicsomos alap, mozzarella, szalámi, kolbász, hegyes erős paprika, bacon, lilahagyma, füstölt sajt", p30: 3799, p32: 3999, p36: 6099, p46: 11099, img: "imagen/magyaros.jpg" },
         { id: "margherita", nombre: "Margherita Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, paradicsomkarika", p30: 3499, p32: 3699, p36: 5499, p46: 10499, img: "imagen/margherita.jpg" },
         { id: "mexikoi", nombre: "Mexikói Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, jalapeno paprika, lilahagyma, pikáns olasz szalámi, kukorica, vörösbab", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: "imagen/mexikoi.jpg" },
-// BLOQUE_17_DE_20 | INCISO_2_DE_4: PIZZAS 17 A 32 CON CAMPO IMG
+// BLOQUE_21_DE_35
         { id: "miami", nombre: "Miami City Pizza", alergenos: "Allergének: 1, 3, 7, 10", desc: "mustáros-tejfölös alap, mozzarella, szalámi, csemege uborka, főtt tojás, lila hagyma, bacon", p30: 3699, p32: 3999, p36: 5799, p46: 10799, img: "imagen/miami.jpg" },
         { id: "new_york", nombre: "New York special Pizza", alergenos: "Allergének: 1, 7", desc: "paradicsomos alap, mozzarella, sonka, zöld olajbogyó, csemege uborka, tejföl, camembert sajt", p30: 3499, p32: 3799, p36: 5799, p46: 10799, img: "imagen/new_york.jpg" },
         { id: "onion", nombre: "Onion pizza", alergenos: "Allergének: 1, 7", desc: "fokhagymás-tejfölös alap, mozzarella, pirított csirke csíkok, csemege uborka, lilahagyma, fetasajt", p30: 3599, p32: 3799, p36: 5799, p46: 10799, img: "imagen/onion.jpg" },
@@ -1163,7 +588,7 @@
         { id: "virslis", nombre: "Virslis Pizza", alergenos: "Allergének: 1, 7", desc: "sajtkrémes alap, mozzarella, virsli, kukorica", p30: 3499, p32: 3699, p36: 5799, p46: 10799, img: "imagen/virslis.jpg" },
         { id: "washington", nombre: "Washington City pizza", alergenos: "Allergének: 1, 7", desc: "fokhagymás-tejfölös alap, mozzarella póréhagyma, pirított csirke csíkok, juhtúró, bacon", p30: 3599, p32: 3899, p36: 5799, p46: 10799, img: "imagen/washington.jpg" }
     ];
-// BLOQUE_17_DE_20 | INCISO_3_DE_4: LOS 39 INGREDIENTES EXTRAS
+// BLOQUE_22_DE_35
     const EXTRAS_PIZZAS_BASE = [
         { id: "ex_ananas", nombre: "Ananász", p30: 990, p32: 990, p36: 1270, p46: 1770 },
         { id: "ex_articsoka", nombre: "Articsóka", p30: 1090, p32: 1090, p36: 1370, p46: 1870 },
@@ -1205,8 +630,8 @@
         { id: "ex_zold_oliva", nombre: "Zöld olívabogyó", p30: 990, p32: 990, p36: 1270, p46: 1770 },
         { id: "ex_zoldborso", nombre: "Zöldborsó", p30: 890, p32: 890, p36: 1170, p46: 1670 }
     ];
-// BLOQUE_17_DE_20 | INCISO_4_DE_4: BEBIDAS CON CAMPO IMG Y NAVEGACIÓN BASE
-    // AQUÍ PONES EL NOMBRE DE TU FOTO EN CADA BEBIDA (Ejemplo: img: "imagen/pepsi.jpg")
+
+// BLOQUE_23_DE_35
     const CATALOGO_BEBIDAS_BASE = [
         { id: "beb_7up_05", cat: "Üdítőital", nombre: "7 Up (0,5l)", desc: "Frissítő, szénsavas üdítő, citromos ízvilággal, tökéletes választás forró napokra.", precio: 1299, img: "imagen/7up.jpg" },
         { id: "beb_canada_05", cat: "Üdítőital", nombre: "Canada Dry (0,5l)", desc: "A Canada Dry Ginger Ale a ropogós, frissítő gyömbér ízével készült páratlan klasszikus.", precio: 1299, img: "imagen/canada_dry.jpg" },
@@ -1227,6 +652,7 @@
         { id: "beb_dreher_05", cat: "Alkoholos ital", nombre: "Dreher (0,5l)", desc: "A tisztán árpamalátából, gondosan válogatott komlókból és kristálytiszta vízből készülő, karakteres ízvilág egyedülálló élményt kínál!", precio: 1299, img: "imagen/dreher.jpg" }
     ];
 
+// BLOQUE_24_DE_35
     const CONFIG_EXTRAS_OTROS = {
         "Lasagne": [{ id: "saj_l", nombre: "Extra Reszelt Sajt", precio: 350, max: 3 }],
         "Spaghetti Carbonara": [{ id: "saj_s", nombre: "Extra Parmezán", precio: 450, max: 3 }],
@@ -1251,101 +677,53 @@
         }
     }
 
-<!-- BLOQUE_18_DE_20 (SIN CAMBIOS VISUALES - LÓGICA INTACTA) -->
-    window.addEventListener('DOMContentLoaded', function() {
-        const cd = document.getElementById('card-delivero'); 
-        const cp = document.getElementById('card-pickup');
-        if (cd) cd.onclick = function(e) { e.preventDefault(); evaluarFlujoAcceso('delivery'); };
-        if (cp) cp.onclick = function(e) { e.preventDefault(); evaluarFlujoAcceso('szemelyes'); };
-        
-        const bToggle = document.getElementById('btnSupaToggle');
-        if (bToggle) {
-            bToggle.addEventListener('click', function(e) {
+// BLOQUE_25_DE_35
+    document.addEventListener('DOMContentLoaded', function() {
+        const lnkSwitch = document.getElementById('lnkSwitchAuth');
+        const btnAuth = document.getElementById('btnAccionAuth');
+
+        if (lnkSwitch) {
+            lnkSwitch.addEventListener('click', function(e) {
                 e.preventDefault();
-                const msgSupa = document.getElementById('supaStatusMessage'); 
-                if(msgSupa) msgSupa.style.display = "none";
-                if (currentMode === 'login') {
-                    currentMode = 'signup'; 
-                    document.getElementById('supaCardTitle').textContent = "Regisztráció";
-                    document.getElementById('btnSupaPrimary').textContent = "Fiók Létrehozása"; 
-                    document.getElementById('btnSupaToggle').textContent = "Van már fiókod? Lépj be";
-                } else {
-                    currentMode = 'login'; 
-                    document.getElementById('supaCardTitle').textContent = "Vásárlói Belépés";
-                    document.getElementById('btnSupaPrimary').textContent = "Belépés"; 
-                    document.getElementById('btnSupaToggle').textContent = "Nincs még fiókod? Regisztrálj";
+                currentMode = (currentMode === 'login') ? 'register' : 'login';
+                document.getElementById('loginTitulo').innerText = (currentMode === 'login') ? 'Bejelentkezés' : 'Regisztráció';
+                document.getElementById('loginSub').innerText = (currentMode === 'login') ? 'Lépjen be a rendelés megkezdéséhez' : 'Hozzon létre új fiókot a gyors rendeléshez';
+                btnAuth.innerText = (currentMode === 'login') ? 'Belépés' : 'Regisztráció';
+                document.getElementById('txtSwitchAuth').innerText = (currentMode === 'login') ? 'Még nincs fiókja?' : 'Már van fiókja?';
+                lnkSwitch.innerText = (currentMode === 'login') ? 'Regisztráció' : 'Bejelentkezés';
+            });
+        }
+
+        if (btnAuth) {
+            btnAuth.addEventListener('click', async function(e) {
+                e.preventDefault();
+                const email = document.getElementById('logEmail').value.trim();
+                const password = document.getElementById('logPass').value.trim();
+                if (!email || !password) { alert('Kérjük, adja meg az e-mail címet és a jelszót!'); return; }
+
+                const endpoint = (currentMode === 'login') ? 'token?grant_type=password' : 'signup';
+                try {
+                    const res = await fetch(`${SUPABASE_URL}/auth/v1/${endpoint}`, {
+                        method: 'POST',
+                        headers: { 'apikey': SUPABASE_KEY, 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ email, password })
+                    });
+                    const data = await res.json();
+                    if (res.ok && (data.access_token || data.user)) {
+                        accessToken = data.access_token || 'session_ok';
+                        userEmail = email;
+                        document.getElementById('lnk-m-logout').style.setProperty('display', 'block', 'important');
+                        mostrarTiendaDeProductos();
+                    } else {
+                        alert(data.error_description || data.msg || 'Hitelesítési hiba!');
+                    }
+                } catch (err) {
+                    alert('Hálózati hiba a bejelentkezés során.');
                 }
             });
         }
 
-        const bPrimary = document.getElementById('btnSupaPrimary');
-        if (bPrimary) {
-            bPrimary.addEventListener('click', async function(e) {
-                e.preventDefault(); 
-                const emailInp = document.getElementById('supaEmail');
-                const passInp = document.getElementById('supaPassword');
-                if (!emailInp || !passInp) return;
-                
-                const email = emailInp.value.trim(); 
-                const password = passInp.value;
-                const msgSupa = document.getElementById('supaStatusMessage'); 
-                const btnPrimary = document.getElementById('btnSupaPrimary');
-                
-                if(!email || !password) { alert('Minden mezőt töltsön ki!'); return; } 
-                if(password.length < 6) { alert('A jelszónak legalább 6 karakterből kell állnia!'); return; }
-                
-                if(msgSupa) msgSupa.style.display = "none"; 
-                btnPrimary.disabled = true; 
-                btnPrimary.textContent = currentMode === 'login' ? "Ellenőrzés..." : "Mentés...";
-                
-                const endpoint = currentMode === 'login' ? '/auth/v1/token?grant_type=password' : '/auth/v1/signup';
-                try {
-                    const response = await fetch(`${SUPABASE_URL}${endpoint}`, { 
-                        method: "POST", 
-                        headers: { "Content-Type": "application/json", "apikey": SUPABASE_KEY, "Authorization": `Bearer ${SUPABASE_KEY}` }, 
-                        body: JSON.stringify({ email, password }) 
-                    });
-                    const result = await response.json(); 
-                    if (!response.ok) { throw new Error(result.error_description || result.msg || result.message || "Hiba történt"); }
-                    
-                    if (currentMode === 'login') {
-                        accessToken = result.access_token; 
-                        userEmail = result.user.email; 
-                        const lOut = document.getElementById('lnk-m-logout');
-                        if(lOut) lOut.style.setProperty('display', 'block', 'important'); 
-                        cargarDatosEnCarrito(); 
-                        mostrarTiendaDeProductos();
-                    } else {
-                        if(msgSupa) { 
-                            msgSupa.innerHTML = "<strong>Sikeres regisztráció!</strong><br>Most már bejelentkezhet."; 
-                            msgSupa.className = "msg-supabase success"; 
-                        }
-                        currentMode = 'login'; 
-                        document.getElementById('supaCardTitle').textContent = "Vásárlói Belépés"; 
-                        document.getElementById('btnSupaPrimary').textContent = "Belépés"; 
-                        document.getElementById('btnSupaToggle').textContent = "Nincs még fiókod? Regisztrálj";
-                    }
-                } catch (err) { 
-                    if(msgSupa) { 
-                        msgSupa.innerHTML = `<strong>Supabase Hiba:</strong><br>${err.message}`; 
-                        msgSupa.className = "msg-supabase error"; 
-                    }
-                } finally { 
-                    btnPrimary.disabled = false; 
-                    btnPrimary.textContent = currentMode === 'login' ? "Belépés" : "Fiók Létrehozása"; 
-                }
-            });
-        }
-        // DISPARADOR DE LA OFERTA: Espera exactamente 3 segundos tras cargar la web y muestra la promo
-        setTimeout(function() {
-            const promoBox = document.getElementById('box-pizza-gourmet');
-            
-            // CONDICIONAL: Solo muestra la promo si el usuario aún no ha iniciado sesión (está en la portada)
-            if (promoBox && !accessToken) {
-                promoBox.style.setProperty('display', 'block', 'important');
-            }
-        }, 3000); // 3000 milisegundos = 3 segundos
-<!-- BLOQUE_19_DE_20 | COMPLETO -->
+// BLOQUE_26_DE_35
         const lLogout = document.getElementById('lnk-m-logout');
         if (lLogout) {
             lLogout.addEventListener('click', async function(e) {
@@ -1390,18 +768,14 @@
         }
     }
 
-    document.getElementById('lnk-m-home').addEventListener('click', function(e) { e.preventDefault(); ocultarTodasLasSecciones(); const vp = document.getElementById('vp'); if (vp) { vp.style.setProperty('display', 'flex', 'important'); vp.style.setProperty('flex-direction', 'column', 'important'); vp.style.setProperty('align-items', 'center', 'important'); vp.style.setProperty('justify-content', 'center', 'important'); } forzarCierreMenu(); });
-    document.getElementById('lnk-m-pizzas').addEventListener('click', function(e) { e.preventDefault(); irACategoriaSoloVer('pizzas30'); });
-    document.getElementById('lnk-m-edito').addEventListener('click', function(e) { e.preventDefault(); irACategoriaSoloVer('edito'); });
-    document.getElementById('lnk-m-etelek').addEventListener('click', function(e) { e.preventDefault(); irACategoriaSoloVer('etelek'); });
-    document.getElementById('lnk-m-deszertek').addEventListener('click', function(e) { e.preventDefault(); irACategoriaSoloVer('deszertek'); });
+    document.getElementById('lnk-m-home').addEventListener('click', function(e) { e.preventDefault(); ocultarTodasLasSecciones(); const vp = document.getElementById('vp'); if (vp) vp.style.setProperty('display', 'flex', 'important'); forzarCierreMenu(); });
     document.getElementById('lnk-m-cont').addEventListener('click', function(e) { e.preventDefault(); ocultarTodasLasSecciones(); const sCont = document.getElementById('s-cont'); if (sCont) sCont.style.setProperty('display', 'block', 'important'); forzarCierreMenu(); });
     document.getElementById('lnk-m-carrito-directo').addEventListener('click', function(e) { e.preventDefault(); verificarEntradaCarritoNativa(e); forzarCierreMenu(); });
     document.getElementById('btnIrAlCarrito').addEventListener('click', function(e) { verificarEntradaCarritoNativa(e); });
 
     function regresarAProductos() { ocultarTodasLasSecciones(); document.getElementById('s-tienda').style.setProperty('display', 'block', 'important'); configurarBotonesTienda(); }
-    function irACategoriaSoloVer(cat) { modoSoloVer = true; ocultarTodasLasSecciones(); document.getElementById('s-tienda').style.setProperty('display', 'block', 'important'); cambiarTab(cat); forzarCierreMenu(); configurarBotonesTienda(); }
-// BLOQUE_20_DE_20 | INCISO_1_DE_7: CONFIGURACIÓN ADMIN Y TARJETAS DE PIZZA
+
+// BLOQUE_27_DE_35
     const CLAVE_ADMIN_DUENO = "2night2026";
 
     function obtenerOcultosAdmin() {
@@ -1470,7 +844,31 @@
         cont46.innerHTML = h46;
         configurarBotonesTienda();
     }
-// BLOQUE_20_DE_20 | INCISO_2_DE_7: RENDERIZADO BEBIDAS, BUSCADOR Y FILTROS RÁPIDOS
+
+// BLOQUE_28_DE_35
+    function actualizarContadorTienda() {
+        const cont = document.getElementById('contadorResultadosTienda');
+        const tabActiva = document.querySelector('.tab-content.active');
+        if (!cont || !tabActiva) return;
+        const visibles = Array.from(tabActiva.querySelectorAll('.producto-card')).filter(c => c.style.display !== 'none').length;
+        cont.innerText = `🍕 ${visibles} termék megjelenítve`;
+    }
+
+    function abrirCategoriaDesdeMenu(cat) {
+        ocultarTodasLasSecciones();
+        document.getElementById('s-tienda').style.setProperty('display', 'block', 'important');
+        cambiarTab(cat);
+        forzarCierreMenu();
+        configurarBotonesTienda();
+    }
+
+    function aplicarFiltroDesdeMenu(patron) {
+        ocultarTodasLasSecciones();
+        document.getElementById('s-tienda').style.setProperty('display', 'block', 'important');
+        aplicarFiltroRapido(patron);
+        forzarCierreMenu();
+    }
+
     function renderizarCatalogoBebidas() {
         const contBebidas = document.getElementById('cat-edito');
         if (!contBebidas) return;
@@ -1485,11 +883,9 @@
                 ? `<span style="display:inline-block; background:#fef2f2; color:#b91c1c; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">🍺 Alkoholos ital (18+)</span>`
                 : `<span style="display:inline-block; background:rgba(154,116,44,0.12); color:#9a742c; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">🥤 Üdítőital</span>`;
 
-            const rutaBebida = obtenerRutaImagenProducto(b.id);
-
             htmlBebidas += `
             <div class="producto-card" data-search="${(b.nombre + ' ' + b.desc + ' ' + b.cat).toLowerCase()}">
-                <img src="${rutaBebida}" onerror="this.onerror=null; this.src='M.jpg';" class="producto-card-img" alt="${b.nombre}" loading="lazy">
+                <img src="${b.img}" onerror="this.onerror=null; this.src='M.jpg';" class="producto-card-img" alt="${b.nombre}" loading="lazy">
                 <div class="producto-info">
                     <h3 style="margin-bottom:4px !important;">${b.nombre}</h3>
                     <div>${badgeCat}</div>
@@ -1512,6 +908,7 @@
             const texto = (card.getAttribute('data-search') || card.innerText).toLowerCase();
             card.style.display = texto.includes(q) ? 'flex' : 'none';
         });
+        actualizarContadorTienda();
     }
 
     function aplicarFiltroRapido(patron) {
@@ -1522,6 +919,7 @@
             const texto = (card.getAttribute('data-search') || card.innerText).toLowerCase();
             card.style.display = (!regex || regex.test(texto)) ? 'flex' : 'none';
         });
+        actualizarContadorTienda();
     }
 
     function configurarBotonesTienda() {
@@ -1537,9 +935,10 @@
                 btn.onclick = function(e) { e.preventDefault(); const name = this.getAttribute('data-name'); const price = this.getAttribute('data-price'); inicializarVentanaExtras(name, price); }; 
             }
         });
+        actualizarContadorTienda();
     }
 
-// BLOQUE_20_DE_20 | INCISO_3_DE_7: MODAL DE EXTRAS Y LÓGICA 5 KÍVÁNSÁG
+// BLOQUE_29_DE_35
     function inicializarVentanaExtras(nombreProducto, precioProducto) {
         const es5Kivansag = nombreProducto.toLowerCase().includes("5 kívánság");
         OBJETO_PRODUCTO_ACTIVO = {
@@ -1573,19 +972,17 @@
         }
 
         if (listaSeleccionada.length === 0) { 
-            htmlLista += `<p style="text-align:center; color:#64748b; font-size:0.9rem; padding:12px 0;">Ehhez a termékhez nincsenek választható extra feltétek.</p>`; 
+            htmlLista += `<p style="text-align:center; color:#5e554d; font-size:0.9rem; padding:12px 0;">Ehhez a termékhez nincsenek választható extra feltétek.</p>`; 
         } else {
             listaSeleccionada.forEach(item => {
                 OBJETO_PRODUCTO_ACTIVO.extras[item.id] = { nombre: item.nombre, precio: item.precio, quantity: 0, max: item.max };
-                htmlLista += `<div class="item-extra-linea"><span>${item.nombre} <strong style="color:#b8860b;">(+${item.precio} Ft)</strong> <span id="badge-nuevo-${item.id}" style="display:none; background:#10b981; color:white; padding:2px 7px; border-radius:10px; font-size:0.75rem; font-weight:700; margin-left:5px;">0</span></span><div style="display:flex; gap:6px;"><button id="btn-restar-nuevo-${item.id}" onclick="event.stopPropagation(); operarExtra('${item.id}', -1)" disabled style="width:30px; height:30px; border-radius:8px; border:1px solid rgba(15,23,42,0.15); background:#faf9f6; color:#1e293b; font-weight:700; cursor:pointer;">-</button><button id="btn-sumar-nuevo-${item.id}" onclick="event.stopPropagation(); operarExtra('${item.id}', 1)" style="width:30px; height:30px; border-radius:8px; border:1px solid #b8860b; background:#fff; color:#b8860b; font-weight:700; cursor:pointer;">+</button></div></div>`;
+                htmlLista += `<div class="item-extra-linea"><span>${item.nombre} <strong style="color:#9a742c;">(+${item.precio} Ft)</strong> <span id="badge-nuevo-${item.id}" style="display:none; background:#10b981; color:white; padding:2px 7px; border-radius:10px; font-size:0.75rem; font-weight:700; margin-left:5px;">0</span></span><div style="display:flex; gap:6px;"><button id="btn-restar-nuevo-${item.id}" onclick="event.stopPropagation(); operarExtra('${item.id}', -1)" disabled style="width:30px; height:30px; border-radius:8px; border:1px solid rgba(38,33,29,0.2); background:#ffffff; color:#26211d; font-weight:700; cursor:pointer;">-</button><button id="btn-sumar-nuevo-${item.id}" onclick="event.stopPropagation(); operarExtra('${item.id}', 1)" style="width:30px; height:30px; border-radius:8px; border:1px solid #9a742c; background:#fff; color:#9a742c; font-weight:700; cursor:pointer;">+</button></div></div>`;
             });
         }
         document.getElementById('contenedorListaExtrasDinamicos').innerHTML = htmlLista; 
         document.getElementById('pestaModalExtrasIndependiente').style.setProperty('display', 'flex', 'important');
     }
 
-    function cerrarVentanaExtras() { document.getElementById('pestaModalExtrasIndependiente').style.setProperty('display', 'none', 'important'); }
-    
     function operarExtra(idItem, c) {
         let ing = OBJETO_PRODUCTO_ACTIVO.extras[idItem]; if (!ing) return; 
         if (c === -1 && ing.quantity === 0) return; 
@@ -1617,11 +1014,13 @@
     function confirmarYAgregarAlCarrito() {
         let ex = []; Object.keys(OBJETO_PRODUCTO_ACTIVO.extras).forEach(k => { let item = OBJETO_PRODUCTO_ACTIVO.extras[k]; if (item.quantity > 0) ex.push(`${item.nombre} (x${item.quantity})`); });
         let finalName = OBJETO_PRODUCTO_ACTIVO.nombre; if (ex.length > 0) finalName += ` (+Feltétek: ${ex.join(', ')})`;
-        carritoItems.push({ nombre: finalName, precio: OBJETO_PRODUCTO_ACTIVO.precioAcumulado }); cerrarVentanaExtras(); actualizarRenderCarrito();
+        carritoItems.push({ nombre: finalName, precio: OBJETO_PRODUCTO_ACTIVO.precioAcumulado }); 
+        document.getElementById('pestaModalExtrasIndependiente').style.setProperty('display', 'none', 'important');
+        actualizarRenderCarrito();
     }
 
     function eliminarDelCarrito(index) { carritoItems.splice(index, 1); actualizarRenderCarrito(); }
-// BLOQUE_20_DE_20 | INCISO_4_DE_7: CUPÓN, MODO DE ENVÍO Y ENVÍO A SUPABASE
+// BLOQUE_30_DE_35
     const bKupon = document.getElementById('btnAplicarKupon');
     if(bKupon) {
         bKupon.addEventListener('click', function(e) {
@@ -1643,18 +1042,17 @@
         const bD = document.getElementById('btnModoDelivery'); 
         const bP = document.getElementById('btnModoPickup'); 
         const inpCim = document.getElementById('inpCim');
-        
         if (!inpCim) return;
 
         if (t === 'delivery') { 
-            if(bD) { bD.style.background = '#b8860b'; bD.style.color = '#ffffff'; } 
-            if(bP) { bP.style.background = '#ffffff'; bP.style.color = '#1e293b'; } 
+            if(bD) { bD.style.background = '#9a742c'; bD.style.color = '#ffffff'; } 
+            if(bP) { bP.style.background = '#ffffff'; bP.style.color = '#26211d'; } 
             inpCim.value = ""; 
             inpCim.placeholder = "Utca, házszám, emelet, ajtó...";
             inpCim.focus(); 
         } else { 
-            if(bP) { bP.style.background = '#b8860b'; bP.style.color = '#ffffff'; } 
-            if(bD) { bD.style.background = '#ffffff'; bD.style.color = '#1e293b'; } 
+            if(bP) { bP.style.background = '#9a742c'; bP.style.color = '#ffffff'; } 
+            if(bD) { bD.style.background = '#ffffff'; bD.style.color = '#26211d'; } 
             inpCim.value = "Személyes átvétel a boltban"; 
         }
     }
@@ -1663,11 +1061,11 @@
         const ID_PROYECTO = "kpxcpkzmquqyduadnahz";
         const SUPABASE_KEY = "sb_publishable_XMm1hlrSBzm8iyLWM1iqCA__qBE79B3";
 
-        if (!tipoDeEnvioSeleccionadoCart) { alert('Kérjük, válassza ki az átvétel módját (Délibáb vagy Személyes átvétel)!'); return; }
+        if (!tipoDeEnvioSeleccionadoCart) { alert('Kérjük, válassza ki az átvétel módját!'); return; }
         const inpCim = document.getElementById('inpCim');
         if (tipoDeEnvioSeleccionadoCart === 'delivery' && (!inpCim || inpCim.value.trim() === "")) { alert('Kérjük, adja meg a pontos szállítási címet!'); if(inpCim) inpCim.focus(); return; }
         const inpTel = document.getElementById('inpTel'); 
-        if (!inpTel || inpTel.value.trim() === "") { alert('Kérjük, adja meg a telefonszámát a rendelés elküldéséhez!'); if(inpTel) inpTel.focus(); return; }
+        if (!inpTel || inpTel.value.trim() === "") { alert('Kérjük, adja meg a telefonszámát!'); if(inpTel) inpTel.focus(); return; }
 
         const regexTelefonoReal = /^\+?[0-9]{9,13}$/;
         if (!regexTelefonoReal.test(inpTel.value.trim())) { alert('Kérjük, valós telefonszámot adjon meg! (Pl: +36301234567)'); inpTel.focus(); return; }
@@ -1690,11 +1088,11 @@
             });
 
             if (respuesta.ok) {
-                alert("¡Misión cumplida! Rendelés sikeresen elküldve!");
+                alert("Rendelés sikeresen elküldve!");
                 carritoItems = []; descuentoAplicado = false; 
                 if(inpMegjegyzes) inpMegjegyzes.value = ""; 
                 const inpKupon = document.getElementById('inpKupon');
-                if(inpKupon) { inpKupon.value = ""; inpKupon.style.color = "#b8860b"; }
+                if(inpKupon) { inpKupon.value = ""; inpKupon.style.color = "#9a742c"; }
                 actualizarRenderCarrito(); ocultarTodasLasSecciones(); 
                 const vp = document.getElementById('vp'); 
                 if (vp) vp.style.setProperty('display', 'flex', 'important');
@@ -1707,22 +1105,9 @@
             alert("Kritikus hálózati hiba lépett fel.");
         }
     }
-// BLOQUE_20_DE_20 | INCISO_5A_DE_7: CARGA DE DATOS Y VISIBILIDAD DE SECCIONES
-    function cargarDatosEnCarrito() { 
-        if(accessToken) { 
-            const inpNev = document.getElementById('inpNev'); 
-            if(inpNev) inpNev.value = userEmail || ''; 
-            if (tipoDeEnvioSeleccionadoCart) definirEnvioFinal(tipoDeEnvioSeleccionadoCart); 
-        } 
-    }
-
-    function mostrarTiendaDeProductos() { 
-        ocultarTodasLasSecciones(); 
-        document.getElementById('s-tienda').style.setProperty('display', 'block', 'important'); 
-        ordenarContadorBoton(); 
-        configuring = false; 
-        configurarBotonesTienda(); 
-    }
+// BLOQUE_31_DE_35
+    function cargarDatosEnCarrito() { if(accessToken) { const inpNev = document.getElementById('inpNev'); if(inpNev) inpNev.value = userEmail || ''; if (tipoDeEnvioSeleccionadoCart) definirEnvioFinal(tipoDeEnvioSeleccionadoCart); } }
+    function mostrarTiendaDeProductos() { ocultarTodasLasSecciones(); document.getElementById('s-tienda').style.setProperty('display', 'block', 'important'); ordenarContadorBoton(); configurarBotonesTienda(); }
     
     function ocultarTodasLasSecciones() { 
         const vp = document.getElementById('vp'); if (vp) vp.style.setProperty('display', 'none', 'important'); 
@@ -1731,77 +1116,144 @@
         const sVentana = document.getElementById('s-ventana-carrito'); if (sVentana) sVentana.style.setProperty('display', 'none', 'important'); 
         const sCont = document.getElementById('s-cont'); if (sCont) sCont.style.setProperty('display', 'none', 'important'); 
     }
-// BLOQUE_20_DE_20 | INCISO_5B_DE_7: PESTAÑAS Y CONTADOR DEL CARRITO
+    
     function cambiarTab(cat) { 
         document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active')); 
         document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active')); 
         const t = document.getElementById('tab-' + cat); if(t) t.classList.add('active'); 
         const ca = document.getElementById('cat-' + cat); if(ca) ca.classList.add('active'); 
+        actualizarContadorTienda();
     }
 
     function ordenarContadorBoton() { 
         const btnFlotante = document.getElementById('btnIrAlCarrito'); 
-        if (btnFlotante) { 
-            btnFlotante.innerText = carritoItems.length > 0 ? `Kosár megtekintése (${carritoItems.length})` : "Kosár megtekintése"; 
-        } 
+        if (btnFlotante) { btnFlotante.innerText = carritoItems.length > 0 ? `Kosár megtekintése (${carritoItems.length})` : "Kosár megtekintése"; } 
     }
-// BLOQUE_20_DE_20 | INCISO_5C_DE_7: RENDERIZADO CARRITO, MODAL FOTO GRANDE Y CIERRE SCRIPT
+
     function actualizarRenderCarrito() {
         const cont = document.getElementById('itCar'); 
         const tot = document.getElementById('tp'); 
+        const txtProgreso = document.getElementById('txtEnvioGratisProgreso');
+        const barraFill = document.getElementById('barraEnvioGratisFill');
+        const boxAhorro = document.getElementById('resumenAhorroCarrito');
         if (!cont || !tot) return; 
+        
         ordenarContadorBoton(); 
-        if (carritoItems.length === 0) { cont.innerHTML = 'A kosár üres.'; tot.innerText = '0'; return; }
+        if (carritoItems.length === 0) { 
+            cont.innerHTML = 'A kosár üres.'; 
+            tot.innerText = '0'; 
+            if (txtProgreso) txtProgreso.innerText = '🚚 Ingyenes kiszállítás 8 000 Ft felett!';
+            if (barraFill) barraFill.style.width = '0%';
+            if (boxAhorro) boxAhorro.style.display = 'none';
+            return; 
+        }
+
         let html = ''; 
         let suma = 0;
         carritoItems.forEach((item, index) => { 
-            html += `<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; background:#ffffff; padding:10px 14px; border-radius:10px; border:1px solid rgba(15,23,42,0.08); box-shadow: 0 2px 6px rgba(15,23,42,0.03);"><div style="display:flex; flex-direction:column; text-align:left;"><span style="color:#1e293b; font-weight:700; font-size:0.95rem;">${item.nombre}</span><span style="color:#b8860b; font-size:0.9rem; font-weight:800; margin-top:2px;">${item.precio} Ft</span></div><button class="btn-torles-item" onclick="eliminarDelCarrito(${index})">Törlés</button></div>`; 
+            html += `<div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; background:#f7f4ef; padding:10px 14px; border-radius:10px; border:1px solid rgba(154,116,44,0.2);"><div style="display:flex; flex-direction:column; text-align:left;"><span style="color:#26211d; font-weight:700; font-size:0.95rem;">${item.nombre}</span><span style="color:#9a742c; font-size:0.9rem; font-weight:800; margin-top:2px;">${item.precio} Ft</span></div><button class="btn-torles-item" onclick="eliminarDelCarrito(${index})">Törlés</button></div>`; 
             suma += item.precio; 
         });
-        if(descuentoAplicado) { suma = Math.round(suma * 0.9); } 
+
+        const metaEnvioGratis = 8000;
+        const porcentaje = Math.min(100, Math.round((suma / metaEnvioGratis) * 100));
+        if (barraFill) {
+            barraFill.style.width = porcentaje + '%';
+            barraFill.style.background = suma >= metaEnvioGratis ? '#047857' : '#9a742c';
+        }
+        if (txtProgreso) {
+            if (suma >= metaEnvioGratis) {
+                txtProgreso.innerHTML = `<span style="color:#047857;">🎉 Gratulálunk! Ingyenes kiszállítást szereztél!</span>`;
+            } else {
+                const falta = metaEnvioGratis - suma;
+                txtProgreso.innerHTML = `🚚 Még <strong>${falta.toLocaleString('hu-HU')} Ft</strong> hiányzik az ingyenes kiszállításhoz!`;
+            }
+        }
+
+        if (descuentoAplicado) { 
+            const ahorro = Math.round(suma * 0.1);
+            suma = suma - ahorro; 
+            if (boxAhorro) {
+                boxAhorro.style.display = 'block';
+                boxAhorro.innerText = `✨ Kupon megtakarítás (-10%): -${ahorro.toLocaleString('hu-HU')} Ft`;
+            }
+        } else if (boxAhorro) {
+            boxAhorro.style.display = 'none';
+        }
+
         cont.innerHTML = html; 
         tot.innerText = suma;
     }
-
-    function abrirFotoGrande(rutaImagen, tituloProducto, descripcionProducto) {
-        const modalFoto = document.getElementById('pestaModalFotoGrande');
-        const imgTarget = document.getElementById('imgModalFotoDinamica');
-        const tituloTarget = document.getElementById('txtTituloFotoModal');
-        const descTarget = document.getElementById('txtDescripcionFotoModal');
-        if (modalFoto && imgTarget && tituloTarget && descTarget) {
-            imgTarget.src = rutaImagen; 
-            tituloTarget.innerText = tituloProducto; 
-            descTarget.innerText = descripcionProducto;
-            modalFoto.style.setProperty('display', 'flex', 'important');
-        }
-    }
+<!-- BLOQUE_32_DE_35 -->
 </script>
-<!-- BLOQUE_20_DE_20 | INCISO_6_DE_7: HTML DEL PANEL PRIVADO DEL DUEÑO -->
-<div id="modalAdminPropietario" style="display:none; position:fixed; top:0; left:0; width:100%; height:100vh; background:rgba(15,23,42,0.6); backdrop-filter:blur(8px); z-index:2147483647; align-items:center; justify-content:center; padding:15px; box-sizing:border-box;">
-    <div style="background:#ffffff; border:2px solid #b8860b; border-radius:20px; width:100%; max-width:560px; max-height:88vh; display:flex; flex-direction:column; padding:24px; box-sizing:border-box; box-shadow:0 25px 50px rgba(0,0,0,0.25);">
-        <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(15,23,42,0.1); padding-bottom:12px; margin-bottom:15px;">
-            <h3 style="font-family:'Playfair Display',serif; color:#b8860b; margin:0; font-size:1.35rem;">⚙️ Gestión de Catálogo (Solo Dueño)</h3>
-            <span onclick="document.getElementById('modalAdminPropietario').style.display='none'" style="font-size:1.8rem; color:#64748b; cursor:pointer; line-height:1;">&times;</span>
-        </div>
-        <p style="font-size:13px; color:#64748b; margin-bottom:15px;">Marca o desmarca los productos y extras que deseas mostrar u ocultar a los clientes:</p>
-        <div style="overflow-y:auto; flex:1; padding-right:6px;">
-            <h4 style="color:#1e293b; font-size:14px; text-transform:uppercase; margin:10px 0 8px 0; border-bottom:1px solid #eee; padding-bottom:4px;">🍕 Pizzas (Aplica a 30, 32, 36 y 46 cm)</h4>
-            <div id="adminListaPizzas" style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:20px;"></div>
-            
-            <h4 style="color:#1e293b; font-size:14px; text-transform:uppercase; margin:10px 0 8px 0; border-bottom:1px solid #eee; padding-bottom:4px;">🥤 Üdítők &amp; Alkoholos italok</h4>
-            <div id="adminListaBebidas" style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:20px;"></div>
 
-            <h4 style="color:#1e293b; font-size:14px; text-transform:uppercase; margin:10px 0 8px 0; border-bottom:1px solid #eee; padding-bottom:4px;">🧀 Ingredientes Extras</h4>
+<div id="modalAdminPropietario" style="display:none; position:fixed; top:0; left:0; width:100%; height:100vh; background:rgba(38,33,29,0.65); backdrop-filter:blur(8px); z-index:2147483647; align-items:center; justify-content:center; padding:15px; box-sizing:border-box;">
+    <div style="background:#f7f4ef; border:2px solid #9a742c; border-radius:20px; width:100%; max-width:580px; max-height:90vh; display:flex; flex-direction:column; padding:24px; box-sizing:border-box; box-shadow:0 25px 50px rgba(0,0,0,0.3);">
+        <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(38,33,29,0.12); padding-bottom:12px; margin-bottom:15px;">
+            <h3 style="font-family:'Playfair Display',serif; color:#9a742c; margin:0; font-size:1.35rem;">⚙️ Gestión Privada (Solo Dueño)</h3>
+            <span onclick="document.getElementById('modalAdminPropietario').style.display='none'" style="font-size:1.8rem; color:#5e554d; cursor:pointer; line-height:1;">&times;</span>
+        </div>
+        
+        <div style="overflow-y:auto; flex:1; padding-right:6px;">
+            <div style="background:#ffffff; border:1px solid rgba(154,116,44,0.35); border-radius:14px; padding:14px; margin-bottom:18px;">
+                <h4 style="color:#9a742c; font-size:13px; text-transform:uppercase; margin:0 0 10px 0;">🏷️ Editar Oferta de la Portada (Solo tú puedes cambiarla)</h4>
+                <label style="display:flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:#26211d; margin-bottom:10px; cursor:pointer;">
+                    <input type="checkbox" id="adminOfertaActiva" checked> Mostrar tarjeta de oferta en portada
+                </label>
+                <input type="text" id="adminOfertaTitulo" placeholder="Título de la oferta..." style="width:100%; padding:9px 12px; border:1px solid #ccc; border-radius:8px; margin-bottom:8px; font-size:13px; box-sizing:border-box;">
+                <input type="text" id="adminOfertaDesc" placeholder="Descripción de la oferta..." style="width:100%; padding:9px 12px; border:1px solid #ccc; border-radius:8px; margin-bottom:8px; font-size:13px; box-sizing:border-box;">
+                <input type="text" id="adminOfertaEtiqueta" placeholder="Etiqueta derecha (ej. Aktív Ajánlat)..." style="width:100%; padding:9px 12px; border:1px solid #ccc; border-radius:8px; font-size:13px; box-sizing:border-box;">
+            </div>
+
+            <h4 style="color:#26211d; font-size:13px; text-transform:uppercase; margin:10px 0 8px 0; border-bottom:1px solid #ddd; padding-bottom:4px;">🍕 Pizzas (30, 32, 36 y 46 cm)</h4>
+            <div id="adminListaPizzas" style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:18px;"></div>
+            
+            <h4 style="color:#26211d; font-size:13px; text-transform:uppercase; margin:10px 0 8px 0; border-bottom:1px solid #ddd; padding-bottom:4px;">🥤 Üdítők &amp; Alkoholos italok</h4>
+            <div id="adminListaBebidas" style="display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:18px;"></div>
+
+            <h4 style="color:#26211d; font-size:13px; text-transform:uppercase; margin:10px 0 8px 0; border-bottom:1px solid #ddd; padding-bottom:4px;">🧀 Ingredientes Extras</h4>
             <div id="adminListaExtras" style="display:grid; grid-template-columns:1fr 1fr; gap:8px;"></div>
         </div>
-        <button onclick="document.getElementById('modalAdminPropietario').style.display='none'" style="margin-top:16px; width:100%; padding:13px; background:#b8860b; color:#fff; border:none; border-radius:12px; font-weight:700; cursor:pointer; text-transform:uppercase;">Guardar y Cerrar</button>
+        <button onclick="guardarOfertaYAdmin()" style="margin-top:16px; width:100%; padding:13px; background:#9a742c; color:#fff; border:none; border-radius:12px; font-weight:700; cursor:pointer; text-transform:uppercase;">Guardar Cambios y Cerrar</button>
     </div>
 </div>
-<!-- BLOQUE_20_DE_20 | INCISO_7_DE_7: LÓGICA ADMIN, FONDOS ARENA CÁLIDA Y CIERRE HTML -->
+<!-- BLOQUE_33_DE_35 -->
 <script>
+    function aplicarOfertaGuardadaEnPortada() {
+        try {
+            const raw = localStorage.getItem('2night_oferta_admin');
+            if (!raw) return;
+            const of = JSON.parse(raw);
+            const box = document.getElementById('tarjetaOfertaPortada');
+            if (box) box.style.display = of.activa === false ? 'none' : 'flex';
+            if (of.titulo) document.getElementById('ofertaPortadaTitulo').innerText = of.titulo;
+            if (of.desc) document.getElementById('ofertaPortadaDesc').innerText = of.desc;
+            if (of.etiqueta) document.getElementById('ofertaPortadaEtiqueta').innerText = of.etiqueta;
+        } catch(e) {}
+    }
+
+    function guardarOfertaYAdmin() {
+        const ofertaData = {
+            activa: document.getElementById('adminOfertaActiva').checked,
+            titulo: document.getElementById('adminOfertaTitulo').value.trim(),
+            desc: document.getElementById('adminOfertaDesc').value.trim(),
+            etiqueta: document.getElementById('adminOfertaEtiqueta').value.trim()
+        };
+        localStorage.setItem('2night_oferta_admin', JSON.stringify(ofertaData));
+        aplicarOfertaGuardadaEnPortada();
+        document.getElementById('modalAdminPropietario').style.display = 'none';
+    }
+// BLOQUE_34_DE_35
     function abrirPanelAdminPropietario() {
         const pass = prompt("🔐 Acceso exclusivo propietario. Ingrese su clave:");
         if (pass !== CLAVE_ADMIN_DUENO) { if (pass !== null) alert("Clave incorrecta."); return; }
+        
+        document.getElementById('adminOfertaTitulo').value = document.getElementById('ofertaPortadaTitulo')?.innerText || "";
+        document.getElementById('adminOfertaDesc').value = document.getElementById('ofertaPortadaDesc')?.innerText || "";
+        document.getElementById('adminOfertaEtiqueta').value = document.getElementById('ofertaPortadaEtiqueta')?.innerText || "";
+        const box = document.getElementById('tarjetaOfertaPortada');
+        document.getElementById('adminOfertaActiva').checked = !box || box.style.display !== 'none';
+
         const ocultos = obtenerOcultosAdmin();
         const divPizzas = document.getElementById('adminListaPizzas');
         const divBebidas = document.getElementById('adminListaBebidas');
@@ -1809,7 +1261,7 @@
 
         divPizzas.innerHTML = CATALOGO_PIZZAS_BASE.map(p => {
             const activo = !ocultos.pizzas.includes(p.id);
-            return `<label style="display:flex; align-items:center; gap:8px; font-size:13px; color:#26211d; background:#f7f4ef; padding:8px 10px; border-radius:8px; border:1px solid rgba(154,116,44,0.2); cursor:pointer;">
+            return `<label style="display:flex; align-items:center; gap:8px; font-size:13px; color:#26211d; background:#ffffff; padding:8px 10px; border-radius:8px; border:1px solid rgba(154,116,44,0.2); cursor:pointer;">
                 <input type="checkbox" ${activo ? 'checked' : ''} onchange="toggleItemAdmin('pizzas', '${p.id}', this.checked)">
                 <span>${p.nombre}</span>
             </label>`;
@@ -1817,7 +1269,7 @@
 
         divBebidas.innerHTML = CATALOGO_BEBIDAS_BASE.map(b => {
             const activo = !ocultos.bebidas.includes(b.id);
-            return `<label style="display:flex; align-items:center; gap:8px; font-size:13px; color:#26211d; background:#f7f4ef; padding:8px 10px; border-radius:8px; border:1px solid rgba(154,116,44,0.2); cursor:pointer;">
+            return `<label style="display:flex; align-items:center; gap:8px; font-size:13px; color:#26211d; background:#ffffff; padding:8px 10px; border-radius:8px; border:1px solid rgba(154,116,44,0.2); cursor:pointer;">
                 <input type="checkbox" ${activo ? 'checked' : ''} onchange="toggleItemAdmin('bebidas', '${b.id}', this.checked)">
                 <span>${b.nombre}</span>
             </label>`;
@@ -1825,7 +1277,7 @@
 
         divExtras.innerHTML = EXTRAS_PIZZAS_BASE.map(e => {
             const activo = !ocultos.extras.includes(e.id);
-            return `<label style="display:flex; align-items:center; gap:8px; font-size:13px; color:#26211d; background:#f7f4ef; padding:8px 10px; border-radius:8px; border:1px solid rgba(154,116,44,0.2); cursor:pointer;">
+            return `<label style="display:flex; align-items:center; gap:8px; font-size:13px; color:#26211d; background:#ffffff; padding:8px 10px; border-radius:8px; border:1px solid rgba(154,116,44,0.2); cursor:pointer;">
                 <input type="checkbox" ${activo ? 'checked' : ''} onchange="toggleItemAdmin('extras', '${e.id}', this.checked)">
                 <span>${e.nombre}</span>
             </label>`;
@@ -1840,26 +1292,26 @@
         else { if (!ocultos[tipo].includes(id)) ocultos[tipo].push(id); }
         guardarOcultosAdmin(ocultos);
     }
-
+<!-- BLOQUE_35_DE_35 -->
     (function() {
         renderizarCatalogoPizzas();
         renderizarCatalogoBebidas();
+        aplicarOfertaGuardadaEnPortada();
         if (window.location.search.includes('admin=1')) abrirPanelAdminPropietario();
 
-        let clicsLogo = 0, timerLogo;
-        const logoHeader = document.querySelector('header img');
-        if (logoHeader) {
-            logoHeader.style.cursor = 'pointer';
-            logoHeader.addEventListener('click', function(e) {
+        let clicsTitulo = 0, timerTitulo;
+        const tituloHeader = document.getElementById('tituloHeaderPizzeria');
+        if (tituloHeader) {
+            tituloHeader.addEventListener('click', function(e) {
                 e.stopPropagation();
-                clicsLogo++;
-                clearTimeout(timerLogo);
-                timerLogo = setTimeout(() => { clicsLogo = 0; }, 1500);
-                if (clicsLogo >= 5) { clicsLogo = 0; abrirPanelAdminPropietario(); }
+                clicsTitulo++;
+                clearTimeout(timerTitulo);
+                timerTitulo = setTimeout(() => { clicsTitulo = 0; }, 1500);
+                if (clicsTitulo >= 5) { clicsTitulo = 0; abrirPanelAdminPropietario(); }
             });
         }
 
-        var listadoFotosGourmet = ['imagen/fondo.jpg', 'imagen/fondo4.jpg', 'imagen/foto.jpg'];
+        var listadoFotosGourmet = ['foto.jpg', 'M.jpg', 'pppp.jpg'];
         var posicionActual = 0;
         var relojFondoInmortal;
 
@@ -1885,4 +1337,3 @@
 </script>
 </body>
 </html>
-
