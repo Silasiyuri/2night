@@ -479,15 +479,15 @@
         </div>
     </div>
 <!-- BLOQUE_17_DE_35 -->
-    <div id="pestaModalExtrasIndependiente" class="pesta-modal-extras-independiente" onclick="if(event.target === this) this.style.setProperty('display', 'none', 'important');">
-        <div class="caja-extras-dinamica">
-            <span onclick="event.stopPropagation(); document.getElementById('pestaModalExtrasIndependiente').style.setProperty('display', 'none', 'important');" style="position: absolute !important; top: 12px !important; right: 16px !important; color: #5e554d; font-size: 1.8rem; cursor: pointer; line-height: 1;">&times;</span>
-            <h3 id="txtNombrePizzaModal" class="titulo-pizza-modal">Pizza</h3>
-            <p style="text-align: center; color: #5e554d; font-size: 0.88rem; margin-top: 0; margin-bottom: 20px;">Válasszon extra feltéteket ehhez a termékhez:</p>
-            <div id="contenedorListaExtrasDinamicos" style="max-height: 240px; overflow-y: auto; margin-bottom: 20px;"></div>
-            <div style="border-top: 1px solid rgba(38, 33, 29, 0.1); padding-top: 16px; display: flex; justify-content: space-between; align-items: center;">
-                <span style="font-size: 1.15rem; font-weight: 800; color: #26211d;">Ár: <span id="txtPrecioPizzaModal" style="color: #9a742c;">0</span> Ft</span>
-                <button onclick="confirmarYAgregarAlCarrito()" style="background: #9a742c; color: #ffffff; border: none; padding: 11px 24px; font-weight: 700; font-size: 13px; border-radius: 10px; cursor: pointer; text-transform: uppercase;">Kosárba tesz</button>
+    <div id="pestaModalExtrasIndependiente" onclick="if(event.target === this) this.style.display='none';" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(38, 33, 29, 0.68); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); z-index:2147483647;">
+        <div class="caja-extras-dinamica" style="position:fixed; top:50%; left:50%; transform:translate(-50%, -50%); width:92%; max-width:460px; max-height:86vh; overflow-y:auto; background:#f7f4ef; border:2px solid #9a742c; border-radius:20px; padding:26px 22px; box-shadow:0 25px 60px rgba(0,0,0,0.45); box-sizing:border-box; z-index:2147483647;">
+            <span onclick="event.stopPropagation(); document.getElementById('pestaModalExtrasIndependiente').style.display='none';" style="position:absolute; top:12px; right:16px; color:#5e554d; font-size:1.8rem; cursor:pointer; line-height:1;">&times;</span>
+            <h3 id="txtNombrePizzaModal" class="titulo-pizza-modal" style="margin-top:4px;">Pizza</h3>
+            <p style="text-align:center; color:#5e554d; font-size:0.88rem; margin-top:0; margin-bottom:16px;">Válasszon extra feltéteket ehhez a termékhez:</p>
+            <div id="contenedorListaExtrasDinamicos" style="max-height:240px; overflow-y:auto; margin-bottom:18px; border-top:1px solid rgba(38,33,29,0.08);"></div>
+            <div style="border-top:1px solid rgba(38, 33, 29, 0.12); padding-top:14px; display:flex; justify-content:space-between; align-items:center;">
+                <span style="font-size:1.15rem; font-weight:800; color:#26211d;">Ár: <span id="txtPrecioPizzaModal" style="color:#9a742c;">0</span> Ft</span>
+                <button onclick="confirmarYAgregarAlCarrito()" style="background:#9a742c; color:#ffffff; border:none; padding:11px 24px; font-weight:700; font-size:13px; border-radius:10px; cursor:pointer; text-transform:uppercase;">Kosárba tesz</button>
             </div>
         </div>
     </div>
@@ -516,6 +516,8 @@
             </div>
         </div>
     </div>
+
+
 <!-- BLOQUE_18_DE_35 -->
 <script>
     function abrirModalLegal(tipo) {
@@ -1019,7 +1021,7 @@
             });
         }
         document.getElementById('contenedorListaExtrasDinamicos').innerHTML = htmlLista; 
-        modal.style.setProperty('display', 'flex', 'important');
+        modal.style.setProperty('display', 'block', 'important');
     }
 
     function operarExtra(idItem, c) {
@@ -1054,7 +1056,7 @@
         let ex = []; Object.keys(OBJETO_PRODUCTO_ACTIVO.extras).forEach(k => { let item = OBJETO_PRODUCTO_ACTIVO.extras[k]; if (item.quantity > 0) ex.push(`${item.nombre} (x${item.quantity})`); });
         let finalName = OBJETO_PRODUCTO_ACTIVO.nombre; if (ex.length > 0) finalName += ` (+Feltétek: ${ex.join(', ')})`;
         carritoItems.push({ nombre: finalName, precio: OBJETO_PRODUCTO_ACTIVO.precioAcumulado }); 
-        document.getElementById('pestaModalExtrasIndependiente').style.setProperty('display', 'none', 'important');
+        document.getElementById('pestaModalExtrasIndependiente').style.display = 'none';
         actualizarRenderCarrito();
     }
 
