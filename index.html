@@ -113,14 +113,45 @@
         input:focus, textarea:focus { border-color: var(--accent-gold); }
         .btn-d { width: 100%; padding: 13px; background: var(--accent-gold); color: #ffffff; border: none; border-radius: 12px; font-weight: 800; font-size: 14px; text-transform: uppercase; cursor: pointer; letter-spacing: 0.6px; }
 <!-- BLOQUE_07_DE_35 -->
-        .pesta-modal-extras-independiente { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background: rgba(38, 33, 29, 0.58); backdrop-filter: blur(8px); z-index: 2147483647; align-items: center; justify-content: center; padding: 16px; }
-        .caja-extras-dinamica { background: #f7f4ef; border: 1.5px solid var(--accent-gold); border-radius: 20px; width: 100%; max-width: 460px; padding: 26px 22px; position: relative; box-shadow: 0 25px 50px rgba(0, 0, 0, 0.28); }
-        .titulo-pizza-modal { font-family: 'Playfair Display', serif; font-size: 1.4rem; text-align: center; margin-bottom: 6px; color: var(--accent-gold); }
-        .item-extra-linea { display: flex; justify-content: space-between; align-items: center; padding: 9px 10px; border-bottom: 1px solid rgba(38, 33, 29, 0.08); font-size: 0.9rem; color: #26211d; }
-        .btn-torles-item { background: #fee2e2; color: #b91c1c; border: none; padding: 6px 12px; border-radius: 8px; font-size: 12px; font-weight: 700; cursor: pointer; }
-        .btn-velemenyek-fijo-derecha { display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; border-radius: 20px; background: var(--accent-gold); color: #ffffff !important; text-decoration: none !important; font-weight: 700; font-size: 13px; }
+        .pesta-modal-extras-independiente { 
+            display: none; 
+            position: fixed !important; 
+            top: 0 !important; 
+            left: 0 !important; 
+            right: 0 !important; 
+            bottom: 0 !important; 
+            width: 100vw !important; 
+            height: 100vh !important; 
+            background: rgba(38, 33, 29, 0.65) !important; 
+            backdrop-filter: blur(8px) !important; 
+            -webkit-backdrop-filter: blur(8px) !important; 
+            z-index: 2147483647 !important; 
+            align-items: center !important; 
+            justify-content: center !important; 
+            padding: 16px !important; 
+            box-sizing: border-box !important; 
+            margin: 0 !important;
+        }
+        .caja-extras-dinamica { 
+            background: #f7f4ef !important; 
+            border: 2px solid var(--accent-gold) !important; 
+            border-radius: 20px !important; 
+            width: 100% !important; 
+            max-width: 460px !important; 
+            padding: 26px 22px !important; 
+            position: relative !important; 
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35) !important; 
+            margin: auto !important;
+            box-sizing: border-box !important;
+            z-index: 2147483647 !important;
+        }
+        .titulo-pizza-modal { font-family: 'Playfair Display', serif !important; font-size: 1.4rem !important; text-align: center !important; margin-bottom: 6px !important; color: var(--accent-gold) !important; }
+        .item-extra-linea { display: flex !important; justify-content: space-between !important; align-items: center !important; padding: 9px 10px !important; border-bottom: 1px solid rgba(38, 33, 29, 0.08) !important; font-size: 0.9rem !important; color: #26211d !important; }
+        .btn-torles-item { background: #fee2e2 !important; color: #b91c1c !important; border: none !important; padding: 6px 12px !important; border-radius: 8px !important; font-size: 12px !important; font-weight: 700 !important; cursor: pointer !important; }
+        .btn-velemenyek-fijo-derecha { display: inline-flex !important; align-items: center !important; gap: 6px !important; padding: 9px 18px !important; border-radius: 20px !important; background: var(--accent-gold) !important; color: #ffffff !important; text-decoration: none !important; font-weight: 700 !important; font-size: 13px !important; }
     </style>
 </head>
+
 <!-- BLOQUE_08_DE_35 -->
 <body>
     <div id="box-pizza-gourmet" style="display:none;">
@@ -942,6 +973,12 @@
 
 // BLOQUE_29_DE_35
     function inicializarVentanaExtras(nombreProducto, precioProducto) {
+        const modal = document.getElementById('pestaModalExtrasIndependiente');
+        if (!modal) return;
+        if (modal.parentElement !== document.body) {
+            document.body.appendChild(modal);
+        }
+
         const es5Kivansag = nombreProducto.toLowerCase().includes("5 kívánság");
         OBJETO_PRODUCTO_ACTIVO = {
             nombre: nombreProducto,
@@ -982,7 +1019,7 @@
             });
         }
         document.getElementById('contenedorListaExtrasDinamicos').innerHTML = htmlLista; 
-        document.getElementById('pestaModalExtrasIndependiente').style.setProperty('display', 'flex', 'important');
+        modal.style.setProperty('display', 'flex', 'important');
     }
 
     function operarExtra(idItem, c) {
@@ -1022,6 +1059,8 @@
     }
 
     function eliminarDelCarrito(index) { carritoItems.splice(index, 1); actualizarRenderCarrito(); }
+
+
 // BLOQUE_30_DE_35
     const bKupon = document.getElementById('btnAplicarKupon');
     if(bKupon) {
