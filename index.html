@@ -977,11 +977,9 @@
                 ? `<span style="display:inline-block; background:#fef2f2; color:#b91c1c; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">🍺 Alkoholos ital (18+)</span>`
                 : `<span style="display:inline-block; background:rgba(154,116,44,0.12); color:#9a742c; font-size:11px; font-weight:700; padding:3px 8px; border-radius:6px; margin-bottom:8px;">🥤 Üdítőital</span>`;
 
-            const rutaBebida = obtenerRutaImagenProducto(b.id);
-
             htmlBebidas += `
             <div class="producto-card" data-search="${(b.nombre + ' ' + b.desc + ' ' + b.cat).toLowerCase()}">
-                <img src="${rutaBebida}" onerror="this.onerror=null; this.src='M.jpg';" class="producto-card-img" alt="${b.nombre}" loading="lazy">
+                <img src="${b.img}" onerror="this.onerror=null; this.src='foto.jpg';" class="producto-card-img" alt="${b.nombre}" loading="lazy">
                 <div class="producto-info">
                     <h3 style="margin-bottom:4px !important;">${b.nombre}</h3>
                     <div>${badgeCat}</div>
@@ -1080,7 +1078,6 @@
 
         actualizarContadorTienda();
     }
-
 
 // BLOQUE_29_DE_35
     function inicializarVentanaExtras(nombreProducto, precioProducto) {
